@@ -19,11 +19,11 @@ Edit on GitHub (or locally), open a pull request, merge: the site rebuilds autom
 ## Automation (GitHub Actions)
 
 - `ci.yml` builds every push and pull request and uploads `dist/` as an artifact.
-- `weekly-publications.yml` queries OpenAlex every Monday and opens a pull request with new candidate papers.
-- `weekly-press.yml` queries Google News RSS every Monday and opens a pull request with new press candidates.
-- `pages.yml` deploys to GitHub Pages (manual until the site goes public).
+- `weekly-publications.yml` queries OpenAlex every Monday (09:00 KST), adds new lab papers to `src/data/publications.json` and commits straight to `main`.
+- `weekly-press.yml` queries Google News RSS every Monday (10:00 KST), adds new coverage to `src/data/press.json` and commits straight to `main`.
+- `pages.yml` deploys to GitHub Pages: manual while the site is private, and called by the two weekly workflows after they commit (bot pushes do not trigger `push` workflows). When Pages is enabled, or the repository variable `SITE_LIVE` is `true`, each bot commit is deployed in the same run.
 
-Policy for merging candidates: only lab co-authored papers; official publisher records count as published, preprint servers as preprints.
+There is no review gate (decided 2026-10-28): wrong matches are fixed after the fact. The run summary and the commit message list what was added; to undo, edit the JSON file or `git revert` the bot commit. Rules applied automatically: only papers with a lab co-author (professor-only papers are left in the summary), official publisher records count as published and preprint servers as preprints; press items must pass the outlet and keyword rules in `scripts/automation/press-rules.json`.
 
 ## Local development
 

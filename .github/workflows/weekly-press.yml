@@ -1,29 +1,88 @@
 name: Weekly press check
 
+# Every Monday: run the Google News RSS queries in press-rules.json, append new coverage to
+# src/data/press.json and commit straight to main (decision 2026-10-28: no review gate;
+# wrong matches are removed after the fact). See weekly-publications.yml for why this
+# workflow builds before committing and calls the Pages deploy itself.
 on:
   schedule:
-    - cron: '0 1 * * 1' # Mondays, KST morning
+    - cron: '0 1 * * 1' # Mondays 10:00 KST
   workflow_dispatch:
 
 permissions:
   contents: write
-  pull-requests: write
+  pages: read
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
 
 jobs:
-  check:
+  update:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+      live: ${{ steps.live.outputs.live }}
     steps:
       - uses: actions/checkout@v4
-      - name: Find candidates
+      - name: Find and apply candidates
         run: |
           mkdir -p .automation
-          python3 -I scripts/automation/fetch_press.py --press src/data/press.json --rules scripts/automation/press-rules.json --out-json .automation/press-candidates.json --out-md .automation/press-summary.md
-          python3 -I scripts/automation/apply_candidates.py press .automation/press-candidates.json src/data/press.json
-      - uses: peter-evans/create-pull-request@v7
+          python3 -I scripts/automation/fetch_press.py --press src/data/press.json --rules scripts/automation/press-rules.json --out-json .automation/candidates.json --out-md .automation/summary.md
+          python3 -I scripts/automation/apply_candidates.py press .automation/candidates.json src/data/press.json | tee .automation/apply.txt
+          cat .automation/summary.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Detect changes
+        id: diff
+        run: |
+          if git diff --quiet -- src/data/press.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Validate data
+        if: steps.diff.outputs.changed == 'true'
+        run: python3 -I scripts/validate_data.py src/data
+      - uses: actions/setup-node@v4
+        if: steps.diff.outputs.changed == 'true'
         with:
-          branch: auto/press
-          title: 'Press: review new coverage candidates'
-          body-path: .automation/press-summary.md
-          commit-message: 'data: press candidates (automated weekly check)'
-          add-paths: src/data/press.json
-          delete-branch: true
+          node-version: lts/*
+          cache: npm
+      - name: Build check
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          npm ci
+          npm run build
+      - name: Commit and push
+        id: commit
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          n=$(sed -n 's/^press: \([0-9]*\) added.*/\1/p' .automation/apply.txt)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/press.json
+          { printf 'data: %s new press item(s) (weekly Google News check)\n\n' "${n:-?}"; cat .automation/summary.md; } | git commit -q -F -
+          git pull --rebase -q origin main
+          git push -q origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Is the site live?
+        id: live
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ vars.SITE_LIVE }}" = "true" ] || gh api "repos/${{ github.repository }}/pages" --silent 2>/dev/null; then
+            echo "live=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "live=false" >> "$GITHUB_OUTPUT"
+          fi
+  deploy:
+    needs: update
+    if: needs.update.outputs.changed == 'true' && needs.update.outputs.live == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: true
+    uses: ./.github/workflows/pages.yml

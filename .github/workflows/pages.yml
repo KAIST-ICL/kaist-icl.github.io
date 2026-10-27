@@ -1,9 +1,12 @@
 name: Deploy to GitHub Pages
 
-# Manual only while the site is private. When the repository goes public and the
-# custom domain is ready, add "push: { branches: [main] }" under "on:".
+# Manual (workflow_dispatch) while the site is private. The weekly data workflows call this
+# workflow after they commit, because pushes made with GITHUB_TOKEN never trigger "push"
+# workflows. When the repository goes public and the custom domain is ready, add
+# "push: { branches: [main] }" under "on:" so that human pushes deploy too.
 on:
   workflow_dispatch:
+  workflow_call:
 
 permissions:
   contents: read
