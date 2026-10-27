@@ -1,0 +1,20 @@
+---
+import { url } from '../lib/site';
+interface Props {
+  person: { name: string; name_ko: string; role: string; topic: string; photo?: string | null };
+}
+const { person } = Astro.props;
+---
+
+<article class="card overflow-hidden">
+  {person.photo ? (
+    <img src={url(person.photo)} alt={person.name} loading="lazy" class="aspect-[3/4] w-full object-cover" />
+  ) : (
+    <div class="aspect-[3/4] w-full bg-accent-soft" />
+  )}
+  <div class="p-4">
+    <p class="font-semibold tracking-tight">{person.name}<span class="ml-1.5 text-sm font-normal text-muted">{person.name_ko}</span></p>
+    {person.role && <p class="mt-0.5 text-sm text-accent-deep">{person.role}</p>}
+    {person.topic && <p class="mt-1 text-sm leading-5 text-muted">{person.topic}</p>}
+  </div>
+</article>

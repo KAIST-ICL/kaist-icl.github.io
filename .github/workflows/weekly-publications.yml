@@ -1,0 +1,29 @@
+name: Weekly publication check
+
+on:
+  schedule:
+    - cron: '0 0 * * 1' # Mondays, KST morning
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find candidates
+        run: |
+          mkdir -p .automation
+          python3 -I scripts/automation/fetch_publications.py --publications src/data/publications.json --people src/data/people.json --out-json .automation/publications-candidates.json --out-md .automation/publications-summary.md
+          python3 -I scripts/automation/apply_candidates.py publications .automation/publications-candidates.json src/data/publications.json
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/publications
+          title: 'Publications: review new candidates (OpenAlex)'
+          body-path: .automation/publications-summary.md
+          commit-message: 'data: publications candidates (automated weekly check)'
+          add-paths: src/data/publications.json
+          delete-branch: true

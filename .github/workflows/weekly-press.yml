@@ -1,0 +1,29 @@
+name: Weekly press check
+
+on:
+  schedule:
+    - cron: '0 1 * * 1' # Mondays, KST morning
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find candidates
+        run: |
+          mkdir -p .automation
+          python3 -I scripts/automation/fetch_press.py --press src/data/press.json --rules scripts/automation/press-rules.json --out-json .automation/press-candidates.json --out-md .automation/press-summary.md
+          python3 -I scripts/automation/apply_candidates.py press .automation/press-candidates.json src/data/press.json
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/press
+          title: 'Press: review new coverage candidates'
+          body-path: .automation/press-summary.md
+          commit-message: 'data: press candidates (automated weekly check)'
+          add-paths: src/data/press.json
+          delete-branch: true

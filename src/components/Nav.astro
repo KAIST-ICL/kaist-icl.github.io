@@ -1,0 +1,52 @@
+---
+import { site, url } from '../lib/site';
+const current = Astro.url.pathname;
+const isActive = (href: string) => current.startsWith(url(href));
+---
+
+<header class="sticky top-0 z-40 border-b border-line/80 bg-paper/85 backdrop-blur">
+  <div class="container-x flex h-16 items-center justify-between gap-6">
+    <a href={url('/')} class="flex items-center gap-3">
+      <span class="grid h-8 w-8 place-items-center rounded-lg bg-ink text-sm font-bold text-paper">{site.short}</span>
+      <span class="hidden text-[15px] font-semibold tracking-tight sm:inline">{site.name}</span>
+      <span class="hidden text-sm text-muted md:inline">· {site.university}</span>
+    </a>
+    <nav class="hidden items-center gap-1 md:flex" aria-label="Main">
+      {site.nav.map((item) => (
+        <a
+          href={url(item.href)}
+          class:list={[
+            'rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors',
+            isActive(item.href) ? 'bg-ink text-paper' : 'text-ink/80 hover:bg-ink/5 hover:text-ink',
+          ]}
+        >
+          {item.label}
+        </a>
+      ))}
+    </nav>
+    <button
+      id="nav-toggle"
+      class="md:hidden rounded-lg border border-line px-3 py-1.5 text-sm font-medium"
+      aria-expanded="false"
+      aria-controls="nav-mobile"
+    >
+      Menu
+    </button>
+  </div>
+  <nav id="nav-mobile" class="hidden border-t border-line md:hidden" aria-label="Mobile">
+    <div class="container-x flex flex-col py-2">
+      {site.nav.map((item) => (
+        <a href={url(item.href)} class="py-2.5 text-[15px] font-medium text-ink/90">{item.label}</a>
+      ))}
+    </div>
+  </nav>
+</header>
+
+<script>
+  const toggle = document.getElementById('nav-toggle');
+  const menu = document.getElementById('nav-mobile');
+  toggle?.addEventListener('click', () => {
+    const open = menu?.classList.toggle('hidden') === false;
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+</script>

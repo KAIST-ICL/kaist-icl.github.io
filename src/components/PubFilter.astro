@@ -1,0 +1,27 @@
+<script>
+  const controls = document.getElementById('pub-controls');
+  const search = document.getElementById('pub-search') as HTMLInputElement | null;
+  const empty = document.getElementById('pub-empty');
+  let filter = 'all';
+  const apply = () => {
+    const q = (search?.value ?? '').trim().toLowerCase();
+    let shown = 0;
+    document.querySelectorAll<HTMLElement>('#pub-list li[data-status]').forEach((li) => {
+      const ok = (filter === 'all' || li.dataset.status === filter) && (!q || (li.dataset.text ?? '').includes(q));
+      li.classList.toggle('hidden', !ok);
+      if (ok) shown++;
+    });
+    document.querySelectorAll<HTMLElement>('#pub-list [data-section]').forEach((sec) => {
+      sec.classList.toggle('hidden', !sec.querySelector('li[data-status]:not(.hidden)'));
+    });
+    empty?.classList.toggle('hidden', shown > 0);
+  };
+  controls?.querySelectorAll<HTMLButtonElement>('button[data-filter]').forEach((b) =>
+    b.addEventListener('click', () => {
+      filter = b.dataset.filter ?? 'all';
+      controls.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      apply();
+    }),
+  );
+  search?.addEventListener('input', apply);
+</script>

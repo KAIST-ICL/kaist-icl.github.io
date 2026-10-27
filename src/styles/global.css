@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/newsreader";
+
+@theme {
+  --font-display: "Newsreader Variable", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter Variable", "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --color-paper: #fbfbf9;
+  --color-ink: #14161a;
+  --color-muted: #5f6673;
+  --color-line: #e6e7e3;
+  --color-accent: #0f766e;
+  --color-accent-soft: #e3f3ef;
+  --color-accent-deep: #0b5a54;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-paper text-ink font-sans antialiased;
+  font-feature-settings: "cv11", "ss01", "ss03";
+}
+
+.container-x {
+  @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+}
+
+.eyebrow {
+  @apply text-xs font-semibold uppercase tracking-[0.18em] text-accent;
+}
+
+.prose-lab {
+  @apply text-[17px] leading-8 text-ink/90;
+}
+.prose-lab p { @apply mb-5; }
+.prose-lab a { @apply text-accent underline underline-offset-4 decoration-accent/40 hover:decoration-accent; }
+.prose-lab ul { @apply mb-5 list-disc pl-6; }
+.prose-lab ol { @apply mb-5 list-decimal pl-6; }
+.prose-lab blockquote { @apply my-6 border-l-2 border-accent/60 pl-5 text-muted italic; }
+.prose-lab strong { @apply font-semibold text-ink; }
+
+.card {
+  @apply rounded-2xl border border-line bg-white/70 transition-colors duration-200 hover:border-accent/40;
+}
+
+.link-arrow::after {
+  content: "→";
+  @apply ml-1 inline-block transition-transform duration-200;
+}
+.link-arrow:hover::after {
+  transform: translateX(3px);
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(20, 22, 26, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 22, 26, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at 50% 0%, black 30%, transparent 75%);
+}
+
+.display {
+  @apply font-display font-medium;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  font-variation-settings: "opsz" 72;
+}
+.tab {
+  @apply rounded-full border border-line px-3.5 py-1.5 text-sm font-medium text-ink/80 transition-colors hover:border-accent/50 hover:text-ink;
+}
+.tab[aria-pressed="true"] {
+  @apply border-ink bg-ink text-paper;
+}

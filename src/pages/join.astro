@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import Blocks from '../components/Blocks.astro';
+import { pageBySlug, site } from '../lib/site';
+import type { Block } from '../lib/site';
+const page = pageBySlug('future');
+const blocks = (page?.blocks ?? []) as Block[];
+---
+
+<Base title="Join us">
+  <section class="container-x pt-16 sm:pt-24">
+    <p class="eyebrow">Join us</p>
+    <h1 class="display mt-3 max-w-3xl text-4xl sm:text-5xl md:text-6xl">{page?.title ?? 'Join the lab'}</h1>
+  </section>
+  <section class="container-x grid gap-12 py-16 lg:grid-cols-[minmax(0,1fr)_300px]">
+    <Blocks blocks={blocks} />
+    <aside class="card h-fit p-6 lg:sticky lg:top-24">
+      <p class="eyebrow">Contact</p>
+      <p class="mt-3 text-sm leading-6">{site.address}</p>
+      <ul class="mt-2 space-y-0.5 text-sm text-muted">{site.contact_lines.map((l) => <li>{l}</li>)}</ul>
+    </aside>
+  </section>
+</Base>

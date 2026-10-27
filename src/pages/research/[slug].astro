@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import Blocks from '../../components/Blocks.astro';
+import { topics, url } from '../../lib/site';
+export function getStaticPaths() {
+  return topics.map((t) => ({ params: { slug: t.slug }, props: { topic: t } }));
+}
+const { topic } = Astro.props;
+const others = topics.filter((t) => t.slug !== topic.slug);
+---
+
+<Base title={topic.title}>
+  <section class="container-x pt-16 sm:pt-24">
+    <p class="eyebrow">Research</p>
+    <h1 class="display mt-3 max-w-3xl text-4xl sm:text-5xl md:text-6xl">{topic.title}</h1>
+    {topic.hero && <img src={url(topic.hero)} alt="" class="mt-10 aspect-[21/9] w-full rounded-3xl border border-line object-cover" />}
+  </section>
+  <section class="container-x grid gap-12 py-16 lg:grid-cols-[minmax(0,1fr)_260px]">
+    <Blocks blocks={topic.blocks} skipFirstImage />
+    <aside class="lg:sticky lg:top-24 lg:self-start">
+      <p class="eyebrow">Other topics</p>
+      <ul class="mt-3 space-y-2 text-sm">{others.map((t) => <li><a class="hover:text-accent" href={url(`/research/${t.slug}/`)}>{t.title}</a></li>)}</ul>
+      <a class="link-arrow mt-6 block text-sm font-medium text-accent" href={url('/publications/')}>Publications</a>
+    </aside>
+  </section>
+</Base>

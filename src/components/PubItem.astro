@@ -1,0 +1,26 @@
+---
+interface Props {
+  pub: { number: number | null; status: string; title: string; authors: string; venue: string; year: number | null; url: string | null };
+  compact?: boolean;
+  attrs?: Record<string, string>;
+}
+const { pub, compact = false, attrs = {} } = Astro.props;
+---
+
+<li class:list={['flex gap-4', compact ? 'py-3' : 'py-5']} {...attrs}>
+  <span class="mt-0.5 w-10 shrink-0 text-right text-xs font-semibold tabular-nums text-muted">{pub.number}</span>
+  <div class="min-w-0">
+    <p class:list={['font-medium leading-snug tracking-tight', compact ? 'text-[15px]' : 'text-[17px]']}>
+      {pub.url ? (
+        <a href={pub.url} target="_blank" rel="noopener" class="hover:text-accent">{pub.title}</a>
+      ) : (
+        pub.title
+      )}
+    </p>
+    {!compact && <p class="mt-1 text-sm leading-6 text-muted">{pub.authors}</p>}
+    <p class="mt-1 text-sm text-muted">
+      <span class="text-ink/80">{pub.venue}</span>
+      {pub.status === 'preprint' && <span class="ml-2 rounded-full bg-accent-soft px-2 py-0.5 text-[11px] font-semibold text-accent-deep">Preprint</span>}
+    </p>
+  </div>
+</li>
