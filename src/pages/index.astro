@@ -3,9 +3,27 @@ import Base from '../layouts/Base.astro';
 import SectionHead from '../components/SectionHead.astro';
 import PubItem from '../components/PubItem.astro';
 import NewsCard from '../components/NewsCard.astro';
-import { site, topics, published, preprints, news, press, people, pageBySlug, url, formatDate } from '../lib/site';
+import HeroArt from '../components/HeroArt.astro';
+import TopicArt from '../components/TopicArt.astro';
+import {
+  site,
+  topics,
+  published,
+  preprints,
+  patents,
+  news,
+  press,
+  people,
+  professor,
+  current,
+  alumni,
+  pageBySlug,
+  url,
+  formatDate,
+} from '../lib/site';
 import type { Block } from '../lib/site';
 
+// "Our story": the paragraphs between the first and second heading of the migrated home page.
 const home = pageBySlug('home');
 const blocks = (home?.blocks ?? []) as Block[];
 const firstHeading = blocks.findIndex((b) => b.type === 'heading');
@@ -15,47 +33,59 @@ const seen = new Set<string>();
 const story = blocks
   .slice(firstHeading + 1, nextHeading > 0 ? nextHeading : undefined)
   .filter((b): b is Extract<Block, { type: 'text' }> => b.type === 'text' && !seen.has(b.html) && !!seen.add(b.html));
+
+const latestPress = [...press].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
+const members = people.filter((p) => p.group === 'current');
+const faces = current.filter((p) => p.photo).slice(0, 10);
+const more = Math.max(0, current.length - faces.length);
 const stats = [
-  { value: published.length, label: 'Publications' },
+  { value: published.length, label: 'Papers' },
   { value: preprints.length, label: 'Preprints' },
-  { value: people.filter((p) => p.group === 'current').length, label: 'Members' },
-  { value: people.filter((p) => p.group === 'alumni').length, label: 'Alumni' },
+  { value: patents.length, label: 'Patents' },
+  { value: members.length, label: 'Members' },
+  { value: alumni.length, label: 'Alumni' },
 ];
 ---
 
 <Base>
   <section class="relative overflow-hidden">
     <div class="grid-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
-    <div class="container-x relative py-24 sm:py-32">
-      <p class="eyebrow">{site.department} · {site.university}</p>
-      <h1 class="mt-4 max-w-4xl text-5xl font-semibold leading-[1.05] tracking-tight sm:text-6xl md:text-7xl">{site.name}</h1>
-      <p class="mt-6 max-w-2xl text-xl leading-8 text-muted sm:text-2xl sm:leading-9">{site.tagline}</p>
-      <div class="mt-10 flex flex-wrap gap-3">
-        <a href={url('/research/')} class="rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-paper hover:bg-accent-deep">Explore research</a>
-        <a href={url('/publications/')} class="rounded-full border border-line bg-white/70 px-5 py-2.5 text-sm font-medium hover:border-accent/50">Publications</a>
-        <a href={url('/join/')} class="rounded-full px-5 py-2.5 text-sm font-medium text-accent hover:text-accent-deep">Join the lab →</a>
+    <div class="container-x relative grid items-center gap-12 pt-16 pb-10 sm:pt-24 lg:grid-cols-[1.05fr_0.95fr] lg:pt-24 lg:pb-14">
+      <div>
+        <p class="eyebrow">{site.department} · {site.university}</p>
+        <h1 class="display mt-5 text-[2.75rem] sm:text-6xl md:text-7xl">{site.name}</h1>
+        <p class="mt-6 max-w-xl text-lg leading-8 text-muted sm:text-xl sm:leading-9">{site.tagline}</p>
+        <div class="mt-9 flex flex-wrap items-center gap-3">
+          <a href={url('/research/')} class="btn-primary">Explore research</a>
+          <a href={url('/publications/')} class="btn-secondary">Publications</a>
+          <a href={url('/join/')} class="link-arrow px-2 text-sm font-medium text-accent hover:text-accent-deep">Join the lab</a>
+        </div>
       </div>
-      <dl class="mt-16 grid max-w-3xl grid-cols-2 gap-6 sm:grid-cols-4">
+      <HeroArt />
+    </div>
+    <div class="container-x relative pb-16 sm:pb-20">
+      <ul class="grid grid-cols-2 gap-x-6 gap-y-8 border-t border-line pt-8 sm:grid-cols-3 lg:grid-cols-5">
         {stats.map((s) => (
-          <div class="border-l border-line pl-4">
-            <dt class="text-xs uppercase tracking-wider text-muted">{s.label}</dt>
-            <dd class="mt-1 text-3xl font-semibold tabular-nums tracking-tight">{s.value}</dd>
-          </div>
+          <li>
+            <p class="display text-4xl tabular-nums sm:text-5xl">{s.value}</p>
+            <p class="mt-1.5 text-xs font-medium uppercase tracking-[0.16em] text-muted">{s.label}</p>
+          </li>
         ))}
-      </dl>
+      </ul>
     </div>
   </section>
 
-  <section class="container-x py-20">
+  <section class="container-x py-20 sm:py-24">
     <SectionHead eyebrow="Research" title="Three questions, one toolbox" more={{ href: '/research/', label: 'All research' }} />
     <div class="grid gap-5 md:grid-cols-3">
-      {topics.map((t) => (
+      {topics.map((t, i) => (
         <a href={url(`/research/${t.slug}/`)} class="card group flex flex-col overflow-hidden">
-          {t.hero ? <img src={url(t.hero)} alt="" loading="lazy" class="aspect-[16/10] w-full object-cover" /> : <div class="aspect-[16/10] bg-accent-soft" />}
+          <TopicArt kind={t.slug} />
           <div class="flex flex-1 flex-col p-6">
-            <h3 class="text-xl font-semibold tracking-tight group-hover:text-accent">{t.title}</h3>
+            <p class="text-xs font-semibold tabular-nums text-muted">0{i + 1}</p>
+            <h3 class="mt-2 text-xl font-semibold tracking-tight group-hover:text-accent">{t.title}</h3>
             <p class="mt-3 text-sm leading-6 text-muted">{t.summary}</p>
-            <span class="link-arrow mt-5 text-sm font-medium text-accent">Read more</span>
+            <span class="link-arrow mt-auto pt-5 text-sm font-medium text-accent">Read more</span>
           </div>
         </a>
       ))}
@@ -63,32 +93,39 @@ const stats = [
   </section>
 
   {story.length > 0 && (
-    <section class="border-y border-line bg-white/60">
-      <div class="container-x grid gap-10 py-20 md:grid-cols-[1fr_2fr]">
+    <section id="story" class="scroll-mt-20 border-y border-line bg-white/60">
+      <div class="container-x grid gap-10 py-20 sm:py-24 md:grid-cols-[1fr_2fr]">
         <div>
           <p class="eyebrow">About</p>
-          <h2 class="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">{storyTitle}</h2>
+          <h2 class="display mt-3 text-4xl sm:text-5xl">{storyTitle}</h2>
+          <a href={url('/people/')} class="link-arrow mt-6 inline-block text-sm font-medium text-accent hover:text-accent-deep">Meet the people</a>
         </div>
-        <div class="prose-lab max-w-3xl">{story.map((b) => <div set:html={b.html} />)}</div>
+        <div class="prose-lab max-w-3xl space-y-5">
+          {story.map((b, i) => (
+            <div class:list={[i === 0 && 'story-lead']} set:html={b.html} />
+          ))}
+        </div>
       </div>
     </section>
   )}
 
-  <section class="container-x grid gap-16 py-20 lg:grid-cols-[3fr_2fr]">
+  <section class="container-x grid gap-16 py-20 sm:py-24 lg:grid-cols-[3fr_2fr]">
     <div>
       <SectionHead eyebrow="Latest" title="Recent publications" more={{ href: '/publications/', label: 'All publications' }} />
       <ul class="divide-y divide-line border-y border-line">{published.slice(0, 5).map((pub) => <PubItem pub={pub} compact />)}</ul>
     </div>
     <div>
       <SectionHead eyebrow="In the media" title="Press" more={{ href: '/press/', label: 'All coverage' }} />
-      {press.length === 0 ? (
+      {latestPress.length === 0 ? (
         <p class="text-sm text-muted">No press items yet.</p>
       ) : (
         <ul class="divide-y divide-line border-y border-line">
-          {press.slice(0, 5).map((item) => (
+          {latestPress.map((item) => (
             <li class="py-4">
-              <p class="text-xs text-muted">{item.outlet} · {formatDate(item.date)}</p>
-              <a href={item.url} target="_blank" rel="noopener" class="mt-1 block font-medium leading-snug hover:text-accent">{item.title}</a>
+              <p class="text-xs text-muted">
+                <span class="font-semibold text-ink/80">{item.outlet}</span> · {formatDate(item.date)}
+              </p>
+              <a href={item.url} target="_blank" rel="noopener" class="mt-1 block text-[15px] font-medium leading-snug tracking-tight hover:text-accent">{item.title}</a>
             </li>
           ))}
         </ul>
@@ -96,8 +133,65 @@ const stats = [
     </div>
   </section>
 
-  <section class="container-x pb-8">
+  <section class="border-y border-line bg-white/60">
+    <div class="container-x grid gap-12 py-20 sm:py-24 lg:grid-cols-[1fr_1.15fr] lg:items-center">
+      <div>
+        <p class="eyebrow">People</p>
+        <h2 class="display mt-3 text-4xl sm:text-5xl">The people behind the work</h2>
+        <p class="mt-5 max-w-md text-[17px] leading-7 text-muted">{members.length} current members and {alumni.length} alumni. Profiles, roles and research interests are on the people page.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href={url('/people/')} class="btn-primary">Meet the team</a>
+          <a href={url('/people/alumni/')} class="btn-secondary">Alumni</a>
+        </div>
+      </div>
+      <div class="grid gap-6 sm:grid-cols-[200px_1fr] sm:items-center">
+        <div class="card overflow-hidden">
+          {professor.photo ? (
+            <img src={url(professor.photo)} alt={professor.name} loading="lazy" class="aspect-[3/4] w-full object-cover" />
+          ) : (
+            <div class="aspect-[3/4] bg-accent-soft" />
+          )}
+          <div class="p-4">
+            <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-accent">Principal investigator</p>
+            <p class="mt-1.5 font-semibold tracking-tight">{professor.name} <span class="text-sm font-normal text-muted">{professor.name_ko}</span></p>
+            <p class="mt-0.5 text-sm text-muted">{site.department}, {site.university}</p>
+          </div>
+        </div>
+        <div>
+          <div class="flex flex-wrap gap-2.5">
+            {faces.map((m) => (
+              <img src={url(m.photo!)} alt={m.name} loading="lazy" class="h-14 w-14 rounded-full object-cover ring-2 ring-white" />
+            ))}
+            {more > 0 && <span class="grid h-14 w-14 place-items-center rounded-full bg-accent-soft text-sm font-semibold text-accent-deep">+{more}</span>}
+          </div>
+          <p class="mt-4 text-sm text-muted">Postdoctoral researchers and graduate students.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container-x pt-20 sm:pt-24">
     <SectionHead eyebrow="Lab life" title="News & events" more={{ href: '/news/', label: 'All news' }} />
     <div class="grid gap-5 md:grid-cols-3">{news.slice(0, 3).map((post) => <NewsCard post={post} />)}</div>
+  </section>
+
+  <section class="container-x pt-20 sm:pt-24">
+    <div class="relative overflow-hidden rounded-3xl bg-ink px-8 py-14 text-paper sm:px-14 sm:py-16">
+      <div class="pointer-events-none absolute -right-24 -top-28 h-80 w-80 rounded-full bg-accent/35 blur-3xl" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -bottom-32 left-1/3 h-72 w-72 rounded-full bg-accent-deep/40 blur-3xl" aria-hidden="true"></div>
+      <div class="relative grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-end">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-paper/60">Join us</p>
+          <h2 class="display mt-3 max-w-2xl text-4xl sm:text-5xl">Join the lab</h2>
+          <p class="mt-5 max-w-xl text-lg leading-8 text-paper/75">{site.join_lead}</p>
+          <a href={url('/join/')} class="link-arrow mt-8 inline-flex rounded-full bg-paper px-5 py-2.5 text-sm font-medium text-ink transition-colors hover:bg-accent-soft">Openings and how to apply</a>
+        </div>
+        <div class="text-sm leading-6 text-paper/70">
+          <p class="font-semibold text-paper">{site.name}</p>
+          <p class="mt-1">{site.address}</p>
+          <ul class="mt-2">{site.contact_lines.map((line) => <li>{line}</li>)}</ul>
+        </div>
+      </div>
+    </div>
   </section>
 </Base>

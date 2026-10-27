@@ -1,324 +1,316 @@
 [
-  {
-    "slug": "home",
-    "title": "Home",
-    "blocks": [
-      {
-        "type": "text",
-        "html": "<p><a href=\"#our-story\" target=\"_blank\" rel=\"noopener\">Scroll Down</a></p>"
-      },
-      {
-        "type": "heading",
-        "text": "Our Story"
-      },
-      {
-        "type": "text",
-        "html": "The ultimate goal of chemistry is to design molecules with desired properties and synthesize them on demand. This can be achieved only by being able to freely manipulate matter at the atomic scale. Sounds unrealistic for now, but the dream can come true by continuing efforts toward the ultimate goal. To this end, we apply digital technology to chemistry. Traditional computational chemistry allows us to simulate chemical phenomena on a computer. These tools are based on physical principles such as classical mechanics, quantum mechanics, and statistical thermodynamics. However, they have been regarded as supplementary means of explaining experimental observations and validating intuitive ideas, because only human intelligence can design molecules and propose experiments for synthesis. Thus, intelligence is a key source of scientific creativity."
-      },
-      {
-        "type": "image",
-        "src": "/images/pages/layer-16-c22a96f4.png",
-        "alt": "layer 16"
-      },
-      {
-        "type": "image",
-        "src": "/images/pages/01-d71abe99.png",
-        "alt": "01"
-      },
-      {
-        "type": "text",
-        "html": "Our group challenges integrating artificial intelligence into computational chemistry. AI is transforming industry, science, and even daily life. Chemistry is not an exception. AI as a powerful data-driven approach can be the best complementary of the physics-based approach. We have already developed deep learning models for smart molecular design, especially focused on drug discovery. We expand this approach to designing materials such as OLED. We are also developing digital tools to automatically predict reaction mechanisms and synthetic pathways. Moreover, cloud computing gives unlimited power to the computational approach. In such a way, modern digital technology is changing chemistry. This is just the beginning of intelligent chemistry."
-      },
-      {
-        "type": "text",
-        "html": "Our group challenges integrating artificial intelligence into computational chemistry. AI is transforming industry, science, and even daily life. Chemistry is not an exception. AI as a powerful data-driven approach can be the best complementary of the physics-based approach. We have already developed deep learning models for smart molecular design, especially focused on drug discovery. We expand this approach to designing materials such as OLED. We are also developing digital tools to automatically predict reaction mechanisms and synthetic pathways. Moreover, cloud computing gives unlimited power to the computational approach. In such a way, modern digital technology is changing chemistry. This is just the beginning of intelligent chemistry."
-      },
-      {
-        "type": "heading",
-        "text": "News & Event"
-      },
-      {
-        "type": "heading",
-        "text": "Our research"
-      },
-      {
-        "type": "heading",
-        "text": "Memory"
-      }
-    ]
-  },
-  {
-    "slug": "intelligent-reaction-discovery",
-    "title": "Intelligent Reaction Discovery",
-    "blocks": [
-      {
-        "type": "text",
-        "html": "Intelligent Reaction Discovery",
-        "is_title": true
-      },
-      {
-        "type": "image",
-        "src": "/images/pages/20210506-150439-f43acb5b.png",
-        "alt": "20210506 150439"
-      },
-      {
-        "type": "text",
-        "html": "ACE (Advanced Computational Engine) Team"
-      },
-      {
-        "type": "text",
-        "html": "We are ACE Team who solve chemistry problems using computers!"
-      },
-      {
-        "type": "text",
-        "html": "<p>Main Goals</p>"
-      },
-      {
-        "type": "image",
-        "src": "/images/pages/1-087dedc7.png",
-        "alt": "그림1"
-      },
-      {
-        "type": "text",
-        "html": "<p>Former Developers</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>Yeonjoon Kim, Jin Woo Kim, Zeehyo Kim</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>Current Developers</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>Kyunghoon Lee, Hyeongwoo Kim, Seonghwan Kim, and Woo Youn Kim</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>Reaction Prediction</p>"
-      },
-      {
-        "type": "image",
-        "src": "/images/pages/reaction-prediction-4fa9225d.png",
-        "alt": "Reaction prediction"
-      },
-      {
-        "type": "text",
-        "html": "<p> Accurate reaction prediction based on quantum calculations requires a lot of effort, as those calculations are performed manually. Here, we aim to develop a fast and efficient method which automatically performs quantum calculations for an accurate reaction prediction, minimizing the manual efforts.<br> Our team already developed a software called “ACE-Reaction” which automatically and efficiently explores plausible reaction mechanisms for given reactants and products based on basic chemical heuristics and quantum calculations. We are further trying to improve the software by implementing automated TS search, and using Artificial Intelligence (AI) which predicts chemical reactivity.</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>Synthesis Planning (Retro-synthesis)</p>"
-      },
-      {
-        "type": "image",
-        "src": "/images/pages/synthesis-planning2-e1624952978803-e984c8ed.png",
-        "alt": "synthesis planning2 e1624952978803"
-      },
-      {
-        "type": "text",
-        "html": "<p>One of the main goals of chemistry is to synthesize desired molecules. For such synthesis, planning synthetic pathway is essential which often takes a lot of effort requiring knowledge of chemistry. To reduce such efforts in synthetic chemistry, our team is currently developing a CASP (Computer-Aided Synthesis Planning) for automated synthesis planning.<br>We are adopting machine learning technique to train neural networks to learn chemical knowledge from reported reaction database, searching synthetic pathways quickly and efficiently.</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>Requirements for Joining our Team</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>Representative Publications</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>[1] Efficient prediction of reaction paths through molecular graph and reaction network analysis, Y. Kim, J. W. Kim, Z. Kim, W. Y. Kim, Chem. Sci. 2018, 9, 825–835</p><p>[2] Performance of ACE-Reaction on 26 Organic Reactions for Fully Automated Reaction Network Construction and Microkinetic Analysis, J. W. Kim, Y. Kim, K. Y. Baek, K. Lee, W. Y. Kim, J. Phys. Chem. A 2019, 123, 4796–4805</p><p>[3] Efficient construction of chemical reaction network guided by Monte Carlo tree search, K. Lee, J. W. Kim, Y. W. Kim, ChemSystemsChem, 2020, 2,</p>"
-      }
-    ]
-  },
-  {
-    "slug": "intelligent-drug-discovery",
-    "title": "Intelligent Drug Discovery",
-    "blocks": [
-      {
-        "type": "text",
-        "html": "Intelligent Drug Discovery",
-        "is_title": true
-      },
-      {
-        "type": "image",
-        "src": "/images/pages/20210506-150439-f43acb5b.png",
-        "alt": "20210506 150439"
-      },
-      {
-        "type": "text",
-        "html": "ACE (Advanced Computational Engine) Team"
-      },
-      {
-        "type": "text",
-        "html": "We are ACE Team who solve chemistry problems using computers!"
-      },
-      {
-        "type": "text",
-        "html": "<p>“<em>The Covid-19 pandemic shone a light on the pitfalls of the traditional NCE [new chemical entity] process that takes many years, costs a lot of money, and has a massive failure rate</em>” – Andrew Watson, VP of Artificial Intelligence at Cambridge-based drug discovery firm Healx</p>"
-      },
-      {
-        "type": "text",
-        "html": "<ul><li>One aspect of AI that is still problematic is neural networks and their lack of transparency for health applications. To trust a decision, we need to know why that decision was made.</li><li>Designing a novel molecule against a new target is inherently a small data problem – there is simply less accumulated data available for newly identified targets.</li></ul>"
-      },
-      {
-        "type": "text",
-        "html": "Main Goals"
-      },
-      {
-        "type": "text",
-        "html": "<p>Former Developers</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>Seongok Ryu, Jaechang Lim, Sang-Yeon Hwang, Jeong-eun Park</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>Current Developers</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>Wonho Zhung, Seokhyun Moon, and Woo Youn Kim</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>Drug-target interaction (DTI)</p>"
-      },
-      {
-        "type": "image",
-        "src": "/images/pages/1-44dfc005.jpg",
-        "alt": "1"
-      },
-      {
-        "type": "text",
-        "html": "<p> Predicting a binding affinity of a compound against the target protein, a.k.a. drug-target interaction (DTI), is one of the most essential properties in a drug discovery process.</p><p> Here, we utilize the 3D structure of protein-ligand complexes to predict the drug-target interaction by predicting atom-atom pairwise energy with physics-informed parameterized equations.</p><p> Scoring the binding affinity of drug candidates against the target with our DTI model enables the high-throughput virtual screening scenario for finding novel compounds.</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>Molecular generative model for drug design</p>"
-      },
-      {
-        "type": "image",
-        "src": "/images/pages/2-4d19f2a6.jpg",
-        "alt": "2"
-      },
-      {
-        "type": "text",
-        "html": "<p> The molecular generative model samples highly diverse molecules inferred from the targeted chemical space.</p><p> Thus, the generative model can increase the probability of finding the hit compound with respect to the original chemical space.</p><p> Various fields in drug design such as the hit-to-lead process can take an advantage of the generative model by optimize target properties and preserve desirable characteristics.</p>"
-      }
-    ]
-  },
-  {
-    "slug": "intelligent-materials-discovery",
-    "title": "Intelligent Materials Discovery",
-    "blocks": [
-      {
-        "type": "text",
-        "html": "Intelligent Materials Discovery",
-        "is_title": true
-      },
-      {
-        "type": "image",
-        "src": "/images/pages/20210506-150439-f43acb5b.png",
-        "alt": "20210506 150439"
-      },
-      {
-        "type": "text",
-        "html": "ACE (Advanced Computational Engine) Team"
-      },
-      {
-        "type": "text",
-        "html": "We are ACE Team who solve chemistry problems using computers!"
-      },
-      {
-        "type": "text",
-        "html": "Main Goals"
-      },
-      {
-        "type": "image",
-        "src": "/images/pages/oled-ed98dfb3.png",
-        "alt": "OLED 팀"
-      },
-      {
-        "type": "text",
-        "html": "<p>Developers</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>Jaewook Kim, Sungwoo Kang, Hyeonsu Kim, Yongjun Kim, Yoonsoo Jung, JunHyeong Kim, and Woo Youn Kim</p>"
-      },
-      {
-        "type": "text",
-        "html": "<p>OLED Design</p>"
-      },
-      {
-        "type": "text",
-        "html": "Understanding properties of novel materials using computational chemistry and machine learning methods.<br>Development of computer-aided design method of new materials by optimizing the desirable properties."
-      }
-    ]
-  },
-  {
-    "slug": "future",
-    "title": "Future",
-    "blocks": [
-      {
-        "type": "image",
-        "src": "/images/pages/logo-03-83bfbf2b.svg",
-        "alt": "logo 03"
-      },
-      {
-        "type": "text",
-        "html": "Chemical reactions are complex multiscale phenomena. Quantum mechanics dictates microscopic changes, while kinetics and thermodynamics govern macroscopic changes. This high complexity prohibits prediction of chemical reactions via direct simulations. Here, we develop intelligent simulation tools powered by AI and use them to predict chemical reactions."
-      },
-      {
-        "type": "text",
-        "html": "Chemical reactions are complex multiscale phenomena. Quantum mechanics dictates microscopic changes, while kinetics and thermodynamics govern macroscopic changes. This high complexity prohibits prediction of chemical reactions via direct simulations. Here, we develop intelligent simulation tools powered by AI and use them to predict chemical reactions."
-      }
-    ]
-  },
-  {
-    "slug": "our-research-topics",
-    "title": "Our Research topics",
-    "blocks": [
-      {
-        "type": "heading",
-        "text": "Topics"
-      },
-      {
-        "type": "image",
-        "src": "/images/pages/01-d71abe99.png",
-        "alt": "01"
-      },
-      {
-        "type": "image",
-        "src": "/images/pages/03-31ee01e1.png",
-        "alt": "03"
-      },
-      {
-        "type": "heading",
-        "text": "Published"
-      },
-      {
-        "type": "image",
-        "src": "/images/pages/03-31ee01e1.png",
-        "alt": "03"
-      },
-      {
-        "type": "heading",
-        "text": "Preprints"
-      },
-      {
-        "type": "heading",
-        "text": "Books & Chapters"
-      },
-      {
-        "type": "heading",
-        "text": "Patents"
-      }
-    ]
-  }
+ {
+  "slug": "home",
+  "title": "Home",
+  "blocks": [
+   {
+    "type": "text",
+    "html": "<p><a href=\"#our-story\" target=\"_blank\" rel=\"noopener\">Scroll Down</a></p>"
+   },
+   {
+    "type": "heading",
+    "text": "Our Story"
+   },
+   {
+    "type": "text",
+    "html": "The ultimate goal of chemistry is to design molecules with desired properties and synthesize them on demand. This can be achieved only by being able to freely manipulate matter at the atomic scale. Sounds unrealistic for now, but the dream can come true by continuing efforts toward the ultimate goal. To this end, we apply digital technology to chemistry. Traditional computational chemistry allows us to simulate chemical phenomena on a computer. These tools are based on physical principles such as classical mechanics, quantum mechanics, and statistical thermodynamics. However, they have been regarded as supplementary means of explaining experimental observations and validating intuitive ideas, because only human intelligence can design molecules and propose experiments for synthesis. Thus, intelligence is a key source of scientific creativity."
+   },
+   {
+    "type": "image",
+    "src": "/images/pages/layer-16-c22a96f4.png",
+    "alt": "layer 16"
+   },
+   {
+    "type": "image",
+    "src": "/images/pages/01-d71abe99.png",
+    "alt": "01"
+   },
+   {
+    "type": "text",
+    "html": "Our group challenges integrating artificial intelligence into computational chemistry. AI is transforming industry, science, and even daily life. Chemistry is not an exception. AI as a powerful data-driven approach can be the best complementary of the physics-based approach. We have already developed deep learning models for smart molecular design, especially focused on drug discovery. We expand this approach to designing materials such as OLED. We are also developing digital tools to automatically predict reaction mechanisms and synthetic pathways. Moreover, cloud computing gives unlimited power to the computational approach. In such a way, modern digital technology is changing chemistry. This is just the beginning of intelligent chemistry."
+   },
+   {
+    "type": "heading",
+    "text": "News & Event"
+   },
+   {
+    "type": "heading",
+    "text": "Our research"
+   },
+   {
+    "type": "heading",
+    "text": "Memory"
+   }
+  ]
+ },
+ {
+  "slug": "intelligent-reaction-discovery",
+  "title": "Intelligent Reaction Discovery",
+  "blocks": [
+   {
+    "type": "text",
+    "html": "Intelligent Reaction Discovery",
+    "is_title": true
+   },
+   {
+    "type": "image",
+    "src": "/images/pages/20210506-150439-f43acb5b.png",
+    "alt": "20210506 150439"
+   },
+   {
+    "type": "text",
+    "html": "ACE (Advanced Computational Engine) Team"
+   },
+   {
+    "type": "text",
+    "html": "We are ACE Team who solve chemistry problems using computers!"
+   },
+   {
+    "type": "text",
+    "html": "<p>Main Goals</p>"
+   },
+   {
+    "type": "image",
+    "src": "/images/pages/1-087dedc7.png",
+    "alt": "그림1"
+   },
+   {
+    "type": "text",
+    "html": "<p>Former Developers</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>Yeonjoon Kim, Jin Woo Kim, Zeehyo Kim</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>Current Developers</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>Kyunghoon Lee, Hyeongwoo Kim, Seonghwan Kim, and Woo Youn Kim</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>Reaction Prediction</p>"
+   },
+   {
+    "type": "image",
+    "src": "/images/pages/reaction-prediction-4fa9225d.png",
+    "alt": "Reaction prediction"
+   },
+   {
+    "type": "text",
+    "html": "<p> Accurate reaction prediction based on quantum calculations requires a lot of effort, as those calculations are performed manually. Here, we aim to develop a fast and efficient method which automatically performs quantum calculations for an accurate reaction prediction, minimizing the manual efforts.<br> Our team already developed a software called “ACE-Reaction” which automatically and efficiently explores plausible reaction mechanisms for given reactants and products based on basic chemical heuristics and quantum calculations. We are further trying to improve the software by implementing automated TS search, and using Artificial Intelligence (AI) which predicts chemical reactivity.</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>Synthesis Planning (Retro-synthesis)</p>"
+   },
+   {
+    "type": "image",
+    "src": "/images/pages/synthesis-planning2-e1624952978803-e984c8ed.png",
+    "alt": "synthesis planning2 e1624952978803"
+   },
+   {
+    "type": "text",
+    "html": "<p>One of the main goals of chemistry is to synthesize desired molecules. For such synthesis, planning synthetic pathway is essential which often takes a lot of effort requiring knowledge of chemistry. To reduce such efforts in synthetic chemistry, our team is currently developing a CASP (Computer-Aided Synthesis Planning) for automated synthesis planning.<br>We are adopting machine learning technique to train neural networks to learn chemical knowledge from reported reaction database, searching synthetic pathways quickly and efficiently.</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>Requirements for Joining our Team</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>Representative Publications</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>[1] Efficient prediction of reaction paths through molecular graph and reaction network analysis, Y. Kim, J. W. Kim, Z. Kim, W. Y. Kim, Chem. Sci. 2018, 9, 825–835</p><p>[2] Performance of ACE-Reaction on 26 Organic Reactions for Fully Automated Reaction Network Construction and Microkinetic Analysis, J. W. Kim, Y. Kim, K. Y. Baek, K. Lee, W. Y. Kim, J. Phys. Chem. A 2019, 123, 4796–4805</p><p>[3] Efficient construction of chemical reaction network guided by Monte Carlo tree search, K. Lee, J. W. Kim, Y. W. Kim, ChemSystemsChem, 2020, 2,</p>"
+   }
+  ]
+ },
+ {
+  "slug": "intelligent-drug-discovery",
+  "title": "Intelligent Drug Discovery",
+  "blocks": [
+   {
+    "type": "text",
+    "html": "Intelligent Drug Discovery",
+    "is_title": true
+   },
+   {
+    "type": "image",
+    "src": "/images/pages/20210506-150439-f43acb5b.png",
+    "alt": "20210506 150439"
+   },
+   {
+    "type": "text",
+    "html": "ACE (Advanced Computational Engine) Team"
+   },
+   {
+    "type": "text",
+    "html": "We are ACE Team who solve chemistry problems using computers!"
+   },
+   {
+    "type": "text",
+    "html": "<p>“<em>The Covid-19 pandemic shone a light on the pitfalls of the traditional NCE [new chemical entity] process that takes many years, costs a lot of money, and has a massive failure rate</em>” – Andrew Watson, VP of Artificial Intelligence at Cambridge-based drug discovery firm Healx</p>"
+   },
+   {
+    "type": "text",
+    "html": "<ul><li>One aspect of AI that is still problematic is neural networks and their lack of transparency for health applications. To trust a decision, we need to know why that decision was made.</li><li>Designing a novel molecule against a new target is inherently a small data problem – there is simply less accumulated data available for newly identified targets.</li></ul>"
+   },
+   {
+    "type": "text",
+    "html": "Main Goals"
+   },
+   {
+    "type": "text",
+    "html": "<p>Former Developers</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>Seongok Ryu, Jaechang Lim, Sang-Yeon Hwang, Jeong-eun Park</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>Current Developers</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>Wonho Zhung, Seokhyun Moon, and Woo Youn Kim</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>Drug-target interaction (DTI)</p>"
+   },
+   {
+    "type": "image",
+    "src": "/images/pages/1-44dfc005.jpg",
+    "alt": "1"
+   },
+   {
+    "type": "text",
+    "html": "<p> Predicting a binding affinity of a compound against the target protein, a.k.a. drug-target interaction (DTI), is one of the most essential properties in a drug discovery process.</p><p> Here, we utilize the 3D structure of protein-ligand complexes to predict the drug-target interaction by predicting atom-atom pairwise energy with physics-informed parameterized equations.</p><p> Scoring the binding affinity of drug candidates against the target with our DTI model enables the high-throughput virtual screening scenario for finding novel compounds.</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>Molecular generative model for drug design</p>"
+   },
+   {
+    "type": "image",
+    "src": "/images/pages/2-4d19f2a6.jpg",
+    "alt": "2"
+   },
+   {
+    "type": "text",
+    "html": "<p> The molecular generative model samples highly diverse molecules inferred from the targeted chemical space.</p><p> Thus, the generative model can increase the probability of finding the hit compound with respect to the original chemical space.</p><p> Various fields in drug design such as the hit-to-lead process can take an advantage of the generative model by optimize target properties and preserve desirable characteristics.</p>"
+   }
+  ]
+ },
+ {
+  "slug": "intelligent-materials-discovery",
+  "title": "Intelligent Materials Discovery",
+  "blocks": [
+   {
+    "type": "text",
+    "html": "Intelligent Materials Discovery",
+    "is_title": true
+   },
+   {
+    "type": "image",
+    "src": "/images/pages/20210506-150439-f43acb5b.png",
+    "alt": "20210506 150439"
+   },
+   {
+    "type": "text",
+    "html": "ACE (Advanced Computational Engine) Team"
+   },
+   {
+    "type": "text",
+    "html": "We are ACE Team who solve chemistry problems using computers!"
+   },
+   {
+    "type": "text",
+    "html": "Main Goals"
+   },
+   {
+    "type": "image",
+    "src": "/images/pages/oled-ed98dfb3.png",
+    "alt": "OLED 팀"
+   },
+   {
+    "type": "text",
+    "html": "<p>Developers</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>Jaewook Kim, Sungwoo Kang, Hyeonsu Kim, Yongjun Kim, Yoonsoo Jung, JunHyeong Kim, and Woo Youn Kim</p>"
+   },
+   {
+    "type": "text",
+    "html": "<p>OLED Design</p>"
+   },
+   {
+    "type": "text",
+    "html": "Understanding properties of novel materials using computational chemistry and machine learning methods.<br>Development of computer-aided design method of new materials by optimizing the desirable properties."
+   }
+  ]
+ },
+ {
+  "slug": "future",
+  "title": "Future",
+  "blocks": [
+   {
+    "type": "image",
+    "src": "/images/pages/logo-03-83bfbf2b.svg",
+    "alt": "logo 03"
+   },
+   {
+    "type": "text",
+    "html": "Chemical reactions are complex multiscale phenomena. Quantum mechanics dictates microscopic changes, while kinetics and thermodynamics govern macroscopic changes. This high complexity prohibits prediction of chemical reactions via direct simulations. Here, we develop intelligent simulation tools powered by AI and use them to predict chemical reactions."
+   }
+  ]
+ },
+ {
+  "slug": "our-research-topics",
+  "title": "Our Research topics",
+  "blocks": [
+   {
+    "type": "heading",
+    "text": "Topics"
+   },
+   {
+    "type": "image",
+    "src": "/images/pages/01-d71abe99.png",
+    "alt": "01"
+   },
+   {
+    "type": "image",
+    "src": "/images/pages/03-31ee01e1.png",
+    "alt": "03"
+   },
+   {
+    "type": "heading",
+    "text": "Published"
+   },
+   {
+    "type": "image",
+    "src": "/images/pages/03-31ee01e1.png",
+    "alt": "03"
+   },
+   {
+    "type": "heading",
+    "text": "Preprints"
+   },
+   {
+    "type": "heading",
+    "text": "Books & Chapters"
+   },
+   {
+    "type": "heading",
+    "text": "Patents"
+   }
+  ]
+ }
 ]

@@ -1,0 +1,64 @@
+---
+// Preview-only panel: lets a reviewer switch accent colour and heading typeface without a rebuild.
+// Rendered only when PREVIEW_BASE is set (see Base.astro); never part of the production build.
+const accents = [
+  { id: 'teal', label: 'Teal' },
+  { id: 'blue', label: 'KAIST blue' },
+  { id: 'indigo', label: 'Indigo' },
+  { id: 'graphite', label: 'Graphite' },
+];
+---
+
+<div id="design-panel" class="fixed bottom-4 right-4 z-50 w-[236px] rounded-2xl border border-line bg-white/95 p-3 text-xs shadow-lg backdrop-blur">
+  <div class="flex items-center justify-between">
+    <p class="font-semibold tracking-tight">Preview · design options</p>
+    <button id="design-hide" type="button" class="rounded-md px-1.5 py-0.5 text-muted hover:bg-ink/5" aria-label="Hide panel">×</button>
+  </div>
+  <p class="mt-2.5 text-[11px] uppercase tracking-wider text-muted">Accent</p>
+  <div class="mt-1 flex flex-wrap gap-1" data-group="accent">
+    {accents.map((a) => (
+      <button type="button" class="design-opt" data-value={a.id} aria-pressed={a.id === 'teal' ? 'true' : 'false'}>{a.label}</button>
+    ))}
+  </div>
+  <p class="mt-2.5 text-[11px] uppercase tracking-wider text-muted">Headings</p>
+  <div class="mt-1 flex flex-wrap gap-1" data-group="display">
+    <button type="button" class="design-opt" data-value="serif" aria-pressed="true">Serif</button>
+    <button type="button" class="design-opt" data-value="sans" aria-pressed="false">Sans</button>
+  </div>
+</div>
+<button id="design-toggle" type="button" class="fixed bottom-4 right-4 z-50 hidden rounded-full border border-line bg-white/95 px-3 py-1.5 text-xs font-medium shadow-lg backdrop-blur">Design options</button>
+
+<script>
+  const root = document.documentElement;
+  const panel = document.getElementById('design-panel');
+  const toggle = document.getElementById('design-toggle');
+  const KEY = 'icl-design';
+  const state: Record<string, string> = { accent: root.dataset.accent || 'teal', display: root.dataset.display || 'serif' };
+  const paint = () => {
+    panel?.querySelectorAll<HTMLElement>('[data-group]').forEach((g) => {
+      const group = g.dataset.group ?? '';
+      g.querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.value === state[group])));
+    });
+  };
+  panel?.querySelectorAll<HTMLElement>('[data-group]').forEach((g) => {
+    const group = g.dataset.group ?? '';
+    g.querySelectorAll<HTMLButtonElement>('button').forEach((b) =>
+      b.addEventListener('click', () => {
+        state[group] = b.dataset.value ?? '';
+        root.dataset[group] = state[group];
+        localStorage.setItem(KEY, JSON.stringify(state));
+        document.dispatchEvent(new CustomEvent('design:change'));
+        paint();
+      }),
+    );
+  });
+  const setOpen = (open: boolean) => {
+    panel?.classList.toggle('hidden', !open);
+    toggle?.classList.toggle('hidden', open);
+  };
+  document.getElementById('design-hide')?.addEventListener('click', () => setOpen(false));
+  toggle?.addEventListener('click', () => setOpen(true));
+  // Phones: start collapsed so the panel does not cover the page.
+  setOpen(window.innerWidth >= 640);
+  paint();
+</script>

@@ -56,9 +56,11 @@ export const topics = [
   const page = pageBySlug(t.page);
   const blocks = (page?.blocks ?? []) as Block[];
   const hero = blocks.find((b) => b.type === 'image') as Extract<Block, { type: 'image' }> | undefined;
-  const firstText = blocks.find((b) => b.type === 'text' && !b.is_title && !looksLikeHeading(b.html)) as
-    | Extract<Block, { type: 'text' }>
-    | undefined;
+  // Card summary: the first real paragraph (skip the title, sub-headings, short slogans and quotations).
+  const texts = blocks.filter((b): b is Extract<Block, { type: 'text' }> => b.type === 'text' && !b.is_title);
+  const isQuote = (html: string) => /^["“‘']/.test(stripHtml(html));
+  const firstText =
+    texts.find((b) => stripHtml(b.html).length >= 140 && !isQuote(b.html)) ?? texts.find((b) => !looksLikeHeading(b.html));
   return { ...t, title: page?.title ?? t.short, hero: hero?.src, summary: firstText ? excerpt(firstText.html, 220) : '', blocks };
 });
 

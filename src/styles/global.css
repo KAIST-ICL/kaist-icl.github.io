@@ -14,6 +14,29 @@
   --color-accent-deep: #0b5a54;
 }
 
+/* Preview design options (DesignPanel) and future theming: override the accent trio per html[data-accent]. */
+html[data-accent="blue"] {
+  --color-accent: #0b4f9c;
+  --color-accent-soft: #e5eefb;
+  --color-accent-deep: #083b75;
+}
+html[data-accent="indigo"] {
+  --color-accent: #4338ca;
+  --color-accent-soft: #e9e8fb;
+  --color-accent-deep: #3730a3;
+}
+html[data-accent="graphite"] {
+  --color-accent: #334155;
+  --color-accent-soft: #e8ecf1;
+  --color-accent-deep: #1e293b;
+}
+html[data-display="sans"] .display {
+  font-family: var(--font-sans);
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  font-variation-settings: normal;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -42,7 +65,37 @@ body {
 .prose-lab strong { @apply font-semibold text-ink; }
 
 .card {
-  @apply rounded-2xl border border-line bg-white/70 transition-colors duration-200 hover:border-accent/40;
+  @apply rounded-2xl border border-line bg-white/70 transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/40 hover:shadow-[0_12px_32px_-18px_rgba(20,22,26,0.35)];
+}
+
+.btn-primary {
+  @apply inline-flex items-center rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-paper transition-colors hover:bg-accent-deep;
+}
+.btn-secondary {
+  @apply inline-flex items-center rounded-full border border-line bg-white/70 px-5 py-2.5 text-sm font-medium transition-colors hover:border-accent/50;
+}
+
+.topic-art {
+  @apply flex aspect-[16/10] w-full items-center justify-center p-5 text-accent-deep;
+  background: linear-gradient(135deg, var(--color-accent-soft), #ffffff 88%);
+}
+.topic-art svg {
+  @apply h-full w-full;
+}
+
+.story-lead::first-letter {
+  @apply float-left pr-2 font-display;
+  font-size: 3.4em;
+  line-height: 0.85;
+  margin-top: 0.06em;
+  color: var(--color-accent-deep);
+}
+
+.design-opt {
+  @apply rounded-full border border-line px-2.5 py-1 text-xs font-medium text-ink/80 transition-colors hover:border-accent/50;
+}
+.design-opt[aria-pressed="true"] {
+  @apply border-ink bg-ink text-paper;
 }
 
 .link-arrow::after {

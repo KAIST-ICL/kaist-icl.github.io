@@ -4,6 +4,7 @@
   "university": "KAIST",
   "department": "Department of Chemistry",
   "tagline": "Teaching computers chemistry, so that molecules can be designed and made on demand.",
+  "join_lead": "We are looking for students and researchers who are enthusiastic about both chemistry and digital technology.",
   "description": "Intelligent Chemistry Lab at KAIST develops artificial intelligence for computational chemistry: reaction prediction, molecular design and materials discovery.",
   "address": "Department of Chemistry, 291 Daehak-ro, Yuseong-gu, Daejeon 34141, Republic of Korea",
   "contact_lines": [
@@ -17,6 +18,10 @@
     "legacy_site": "https://wooyoun.kaist.ac.kr/"
   },
   "nav": [
+    {
+      "label": "About",
+      "href": "/#story"
+    },
     {
       "label": "Research",
       "href": "/research/"

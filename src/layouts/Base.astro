@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
+import DesignPanel from '../components/DesignPanel.astro';
 import { site, url } from '../lib/site';
 
 interface Props {
@@ -11,6 +12,8 @@ interface Props {
 }
 const { title, description = site.description } = Astro.props;
 const fullTitle = title ? `${title} · ${site.name}` : `${site.name} · ${site.university}`;
+// The private preview build (PREVIEW_BASE set) carries a small design-options panel; production does not.
+const isPreview = Boolean(process.env.PREVIEW_BASE);
 ---
 
 <!doctype html>
@@ -30,6 +33,15 @@ const fullTitle = title ? `${title} · ${site.name}` : `${site.name} · ${site.u
       crossorigin="anonymous"
     />
     <meta name="generator" content={Astro.generator} />
+    {isPreview && (
+      <script is:inline>
+        try {
+          const s = JSON.parse(localStorage.getItem('icl-design') || '{}');
+          if (s.accent) document.documentElement.dataset.accent = s.accent;
+          if (s.display) document.documentElement.dataset.display = s.display;
+        } catch {}
+      </script>
+    )}
   </head>
   <body class="min-h-screen flex flex-col">
     <Nav />
@@ -37,5 +49,6 @@ const fullTitle = title ? `${title} · ${site.name}` : `${site.name} · ${site.u
       <slot />
     </main>
     <Footer />
+    {isPreview && <DesignPanel />}
   </body>
 </html>

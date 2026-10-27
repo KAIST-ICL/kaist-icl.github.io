@@ -1,1705 +1,1173 @@
 [
-  {
-    "id": "wp-1249",
-    "group": "current",
-    "name": "Woo Youn Kim",
-    "name_ko": "김우연",
-    "topic": "Woo Youn Kim (김우연)",
-    "extra_texts": [],
-    "role": "Vice Director, Convergence AI Institute for Drug Discovery, KPBMA",
-    "timeline": [
-      {
-        "period": "2024.01 – 2024.03",
-        "role": "Vice Director, Convergence AI Institute for Drug Discovery, KPBMA"
-      },
-      {
-        "period": "2022.03 – 2024.01",
-        "role": "Director, Korea AI Center for Drug Discovery and Development, KPBMA"
-      },
-      {
-        "period": "2020 –",
-        "role": "CEO/Cofounder, HITS Inc., https://hits.ai"
-      },
-      {
-        "period": "2011 –",
-        "role": "Assist, Assoc, Full Professor, Chemistry, KAIST"
-      },
-      {
-        "period": "2009 – 2010",
-        "role": "Postdoc, Max-Planck-Institute of Microstructure Physics (advisor: E.K.U. Gross)"
-      },
-      {
-        "period": "2004 – 2009",
-        "role": "Ph.D. Chemistry, POSTECH (advisor: Kwang S. Kim)"
-      },
-      {
-        "period": "1997 – 2004",
-        "role": "B.S. Chemistry (Physics, double major), POSTECH"
-      },
-      {
-        "period": "2024.01 – 2024.03",
-        "role": "Vice Director, Convergence AI Institute for Drug Discovery, KPBMA"
-      },
-      {
-        "period": "2022.03 – 2024.01",
-        "role": "Director, Korea AI Center for Drug Discovery and Development, KPBMA"
-      },
-      {
-        "period": "2020 –",
-        "role": "CEO/Cofounder, HITS Inc., https://hits.ai"
-      },
-      {
-        "period": "2011 –",
-        "role": "Assist, Assoc, Full Professor, Chemistry, KAIST"
-      },
-      {
-        "period": "2009 – 2010",
-        "role": "Postdoc, Max-Planck-Institute of Microstructure Physics (advisor: E.K.U. Gross)"
-      },
-      {
-        "period": "2004 – 2009",
-        "role": "Ph.D. Chemistry, POSTECH (advisor: Kwang S. Kim)"
-      },
-      {
-        "period": "1997 – 2004",
-        "role": "B.S. Chemistry (Physics, double major), POSTECH"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/교수님사진_20231230_small-1024x683.jpg",
-    "photo_alt": "김우연 교수",
-    "links": [
-      "https://goo.gl/LHQcbz",
-      "https://goo.gl/LHQcbz"
-    ],
-    "photo": "/images/people/20231230-small-a75ce057.jpg"
-  },
-  {
-    "id": "wp-2013",
-    "group": "current",
-    "name": "Kyunghoon Lee",
-    "name_ko": "이경훈",
-    "topic": "Automated reaction prediction method",
-    "extra_texts": [
-      "Kyunghoon Lee (이경훈)",
-      "Automated reaction prediction method"
-    ],
-    "role": "Postdoc in KAIST, ICL",
-    "timeline": [
-      {
-        "period": "2024 Mar. –",
-        "role": "Postdoc in KAIST, ICL"
-      },
-      {
-        "period": "2018 Sep. – 2024 Feb.",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2014 – 2018 Aug.",
-        "role": "B.S. in Mathematics (Chemistry, double major), KAIST"
-      },
-      {
-        "period": "2024 Mar. –",
-        "role": "Postdoc in KAIST, ICL"
-      },
-      {
-        "period": "2018 Sep. – 2024 Feb.",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2014 – 2018 Aug.",
-        "role": "B.S. in Mathematics (Chemistry, double major), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_066811f4f6f74c08a3e4ffa54ab07e17_mv2.png",
-    "photo_alt": "63cd38 066811f4f6f74c08a3e4ffa54ab07e17 mv2",
-    "links": [],
-    "photo": "/images/people/63cd38-066811f4f6f74c08a3e4ffa54ab07e17--4388a002.png"
-  },
-  {
-    "id": "wp-2021",
-    "group": "current",
-    "name": "Hyeong Woo Kim",
-    "name_ko": "김형우",
-    "topic": "Reaction prediction method with AI ​",
-    "extra_texts": [
-      "Hyeong Woo Kim (김형우)",
-      "Reaction prediction method with AI ​"
-    ],
-    "role": "Postdoc in KAIST, ICL",
-    "timeline": [
-      {
-        "period": "2026",
-        "role": "Postdoc in KAIST, ICL"
-      },
-      {
-        "period": "2020 Sept. –",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2016 – 2020 Aug.",
-        "role": "B.S. in Chemistry(Physics, minor), KAIST"
-      },
-      {
-        "period": "2026",
-        "role": "Postdoc in KAIST, ICL"
-      },
-      {
-        "period": "2020 Sept. –",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2016 – 2020 Aug.",
-        "role": "B.S. in Chemistry(Physics, minor), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_1c9874f4b8c64edfbbf70588f0a20b88_mv2.jpg",
-    "photo_alt": "63cd38 1c9874f4b8c64edfbbf70588f0a20b88 mv2",
-    "links": [
-      "https://scholar.google.com/citations?user=YpiY1q8AAAAJ&hl=ko&oi=ao",
-      "https://scholar.google.com/citations?user=YpiY1q8AAAAJ&hl=ko&oi=ao"
-    ],
-    "photo": "/images/people/63cd38-1c9874f4b8c64edfbbf70588f0a20b88--aab31b86.jpg"
-  },
-  {
-    "id": "wp-2022",
-    "group": "current",
-    "name": "Seokhyun Moon",
-    "name_ko": "문석현",
-    "topic": "Drug discovery with AI",
-    "extra_texts": [
-      "Seokhyun Moon (문석현)",
-      "Drug discovery with AI"
-    ],
-    "role": "Post Doc, Innocore AI",
-    "timeline": [
-      {
-        "period": "2026 Sept. –",
-        "role": "Post Doc, Innocore AI"
-      },
-      {
-        "period": "2020 Sept. – 2026 Aug.",
-        "role": "Ph.D. in Chemistry, KAIST"
-      },
-      {
-        "period": "2017 – 2020 Aug.",
-        "role": "B.S. in Chemistry (Computer Science, minor), KAIST"
-      },
-      {
-        "period": "2026 Sept. –",
-        "role": "Post Doc, Innocore AI"
-      },
-      {
-        "period": "2020 Sept. – 2026 Aug.",
-        "role": "Ph.D. in Chemistry, KAIST"
-      },
-      {
-        "period": "2017 – 2020 Aug.",
-        "role": "B.S. in Chemistry (Computer Science, minor), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_ed6d398c94c445fcbcebd95d230c13eb_mv2.png",
-    "photo_alt": "63cd38 ed6d398c94c445fcbcebd95d230c13eb mv2",
-    "links": [
-      "https://scholar.google.com/citations?user=U1j8Ip8AAAAJ&hl=ko&oi=ao",
-      "https://scholar.google.com/citations?user=U1j8Ip8AAAAJ&hl=ko&oi=ao"
-    ],
-    "photo": "/images/people/63cd38-ed6d398c94c445fcbcebd95d230c13eb--a6f61aa8.png"
-  },
-  {
-    "id": "wp-3784",
-    "group": "current",
-    "name": "Jun Hyeong Kim",
-    "name_ko": "김준형",
-    "topic": "Material design using deep learning",
-    "extra_texts": [
-      "Jun Hyeong Kim (김준형)",
-      "Material design using deep learning"
-    ],
-    "role": "Ph.D. student in Chemistry, KAIST",
-    "timeline": [
-      {
-        "period": "2021 –",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2016 – 2020",
-        "role": "B.S. in Chemistry, KAIST"
-      },
-      {
-        "period": "2021 –",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2016 – 2020",
-        "role": "B.S. in Chemistry, KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/07/ds-1024x768.jpg",
-    "photo_alt": "ds",
-    "links": [
-      "https://scholar.google.com/citations?user=CnrALnEAAAAJ&hl=ko&oi=ao",
-      "https://scholar.google.com/citations?user=CnrALnEAAAAJ&hl=ko&oi=ao"
-    ],
-    "photo": "/images/people/ds-56624cea.jpg"
-  },
-  {
-    "id": "wp-4146",
-    "group": "current",
-    "name": "Joongwon Lee",
-    "name_ko": "이중원",
-    "topic": "Drug discovery with AI",
-    "extra_texts": [
-      "Joongwon Lee (이중원)",
-      "Drug discovery with AI"
-    ],
-    "role": "Ph.D. student in Chemistry, KAIST",
-    "timeline": [
-      {
-        "period": "2022 Sept. –",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2017 – 2022 Aug.",
-        "role": "B.S. in Chemistry (Chemical and Biomolecular Engineering, double major), KAIST"
-      },
-      {
-        "period": "2022 Sept. –",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2017 – 2022 Aug.",
-        "role": "B.S. in Chemistry (Chemical and Biomolecular Engineering, double major), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2022/10/image-9.jpg",
-    "photo_alt": "image 9",
-    "links": [],
-    "photo": "/images/people/image-9-d9f5a34f.jpg"
-  },
-  {
-    "id": "wp-4145",
-    "group": "current",
-    "name": "Seonghwan Seo",
-    "name_ko": "서성환",
-    "topic": "Drug discovery with AI",
-    "extra_texts": [
-      "Seonghwan Seo (서성환)",
-      "Drug discovery with AI"
-    ],
-    "role": "Ph.D. student in Chemistry, KAIST",
-    "timeline": [
-      {
-        "period": "2022 Sept. –",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2018 – 2022 Aug.",
-        "role": "B.S. in Chemistry (Computer Science, double major), KAIST"
-      },
-      {
-        "period": "2022 Sept. –",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2018 – 2022 Aug.",
-        "role": "B.S. in Chemistry (Computer Science, double major), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2022/10/서성환-1024x1024.jpeg",
-    "photo_alt": "서성환",
-    "links": [
-      "https://scholar.google.com/citations?user=NGc_Z_UAAAAJ&hl=ko",
-      "https://scholar.google.com/citations?user=NGc_Z_UAAAAJ&hl=ko"
-    ],
-    "photo": "/images/people/image-396f1f4b.jpeg"
-  },
-  {
-    "id": "wp-4200",
-    "group": "current",
-    "name": "Songmi Kim",
-    "name_ko": "김성미",
-    "topic": "Computer-aided drug discovery",
-    "extra_texts": [
-      "Songmi Kim (김성미)",
-      "Computer-aided drug discovery"
-    ],
-    "role": "Postdoc in KAIST, ICL",
-    "timeline": [
-      {
-        "period": "2023 Sept. – present",
-        "role": "Postdoc in KAIST, ICL"
-      },
-      {
-        "period": "2022 May – 2023 Aug.",
-        "role": "Technician in KISTI Republic of Korea, VR/AR visualization team"
-      },
-      {
-        "period": "2017 Feb. – 2017 Sept.",
-        "role": "Researcher, in BMDRC, Drug Discovery team, Yonsei University"
-      },
-      {
-        "period": "2014 – 2016",
-        "role": "Research fellow (Postdoc) in KIAS, School of Computational Sciences, Seoul,"
-      },
-      {
-        "period": "2009 – 2014",
-        "role": "Ph.D (Integrated M.S/Ph.D), Applied Life Science, Gyeongsang National University (Computational biology and Bioinformatics Lab, Supervisor: KW Lee"
-      },
-      {
-        "period": "2004 – 2008",
-        "role": "B.S in Biochemistry, Gyeongsang National University"
-      },
-      {
-        "period": "2023 Sept. – present",
-        "role": "Postdoc in KAIST, ICL"
-      },
-      {
-        "period": "2022 May – 2023 Aug.",
-        "role": "Technician in KISTI Republic of Korea, VR/AR visualization team"
-      },
-      {
-        "period": "2017 Feb. – 2017 Sept.",
-        "role": "Researcher, in BMDRC, Drug Discovery team, Yonsei University"
-      },
-      {
-        "period": "2014 – 2016",
-        "role": "Research fellow (Postdoc) in KIAS, School of Computational Sciences, Seoul,"
-      },
-      {
-        "period": "2009 – 2014",
-        "role": "Ph.D (Integrated M.S/Ph.D), Applied Life Science, Gyeongsang National University (Computational biology and Bioinformatics Lab, Supervisor: KW Lee"
-      },
-      {
-        "period": "2004 – 2008",
-        "role": "B.S in Biochemistry, Gyeongsang National University"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2023/12/IMG_6344-e1703501164388.jpeg",
-    "photo_alt": "IMG 6344 e1703501164388",
-    "links": [],
-    "photo": "/images/people/img-6344-e1703501164388-a67e4568.jpeg"
-  },
-  {
-    "id": "wp-4221",
-    "group": "current",
-    "name": "Shinwoo Kim",
-    "name_ko": "김신우",
-    "topic": "Drug discovery with AI",
-    "extra_texts": [
-      "Shinwoo Kim (김신우)",
-      "Drug discovery with AI"
-    ],
-    "role": "M.S.-Ph.D Student in Chemistry, KAIST",
-    "timeline": [
-      {
-        "period": "2024 Mar. –",
-        "role": "M.S.-Ph.D Student in Chemistry, KAIST"
-      },
-      {
-        "period": "2019 Mar. – 2024 Feb.",
-        "role": "B.S. in Chemistry(Computer Science, double major; Chemical and Biomolecular Engineering, minor), KAIST"
-      },
-      {
-        "period": "2024 Mar. –",
-        "role": "M.S.-Ph.D Student in Chemistry, KAIST"
-      },
-      {
-        "period": "2019 Mar. – 2024 Feb.",
-        "role": "B.S. in Chemistry(Computer Science, double major; Chemical and Biomolecular Engineering, minor), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2024/03/증명사진-756x1024.jpg",
-    "photo_alt": "증명사진",
-    "links": [],
-    "photo": "/images/people/image-3eb38659.jpg"
-  },
-  {
-    "id": "wp-4223",
-    "group": "current",
-    "name": "Jisu Seo",
-    "name_ko": "서지수",
-    "topic": "Molecule generation for drug design with AI",
-    "extra_texts": [
-      "Jisu Seo (서지수)",
-      "Molecule generation for drug design with AI"
-    ],
-    "role": "M.S.-Ph.D Student in Chemistry, KAIST",
-    "timeline": [
-      {
-        "period": "2024 Mar. –",
-        "role": "M.S.-Ph.D Student in Chemistry, KAIST"
-      },
-      {
-        "period": "2019 Mar. – 2024 Feb.",
-        "role": "B.S. in Chemistry(Computer Science, minor), KAIST"
-      },
-      {
-        "period": "2024 Mar. –",
-        "role": "M.S.-Ph.D Student in Chemistry, KAIST"
-      },
-      {
-        "period": "2019 Mar. – 2024 Feb.",
-        "role": "B.S. in Chemistry(Computer Science, minor), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2024/03/프로필-사진-1024x683.jpg",
-    "photo_alt": "프로필 사진",
-    "links": [],
-    "photo": "/images/people/image-3164dfc9.jpg"
-  },
-  {
-    "id": "wp-4283",
-    "group": "current",
-    "name": "Minha Park",
-    "name_ko": "박민하",
-    "topic": "Biomolecular representations, AI-driven molecular generation",
-    "extra_texts": [
-      "Minha Park (박민하)",
-      "Biomolecular representations, AI-driven molecular generation"
-    ],
-    "role": "Ph.D. Student in Chemistry, KAIST Mar. – 2024 Feb.",
-    "timeline": [
-      {
-        "period": "2025~",
-        "role": "Ph.D. Student in Chemistry, KAIST Mar. – 2024 Feb."
-      },
-      {
-        "period": "2019~2025",
-        "role": "B.S. in Chemistry (Computer Science, minor; AI, Special Designated Major), KAIST"
-      },
-      {
-        "period": "2025~",
-        "role": "Ph.D. Student in Chemistry, KAIST Mar. – 2024 Feb."
-      },
-      {
-        "period": "2019~2025",
-        "role": "B.S. in Chemistry (Computer Science, minor; AI, Special Designated Major), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2026/03/IMG_5715-1024x769.jpg",
-    "photo_alt": "IMG 5715",
-    "links": [],
-    "photo": "/images/people/img-5715-4ec6424b.jpg"
-  },
-  {
-    "id": "wp-4287",
-    "group": "current",
-    "name": "Minseong Park",
-    "name_ko": "박민성",
-    "topic": "Automated reaction-pathway exploration representations, AI-driven molecular generation",
-    "extra_texts": [
-      "Minseong Park (박민성)",
-      "Automated reaction-pathway exploration representations, AI-driven molecular generation"
-    ],
-    "role": "Ph.D. Student in Chemistry, KAIST Mar. – 2024 Feb.",
-    "timeline": [
-      {
-        "period": "2025~",
-        "role": "Ph.D. Student in Chemistry, KAIST Mar. – 2024 Feb."
-      },
-      {
-        "period": "2022~2025~2025",
-        "role": "B.S. in Chemistry (Computer Science, double major), KAIST"
-      },
-      {
-        "period": "2025~",
-        "role": "Ph.D. Student in Chemistry, KAIST Mar. – 2024 Feb."
-      },
-      {
-        "period": "2022~2025~2025",
-        "role": "B.S. in Chemistry (Computer Science, double major), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2026/03/20258309_박민성.jpg",
-    "photo_alt": "20258309 박민성",
-    "links": [],
-    "photo": "/images/people/20258309-b205e58a.jpg"
-  },
-  {
-    "id": "wp-4293",
-    "group": "current",
-    "name": "Gyuho Jeon",
-    "name_ko": "전규호",
-    "topic": "Drug discovery with AI",
-    "extra_texts": [
-      "Gyuho Jeon (전규호)",
-      "Drug discovery with AI"
-    ],
-    "role": "M.S.-Ph.D. Student in Chemistry, KAIST",
-    "timeline": [
-      {
-        "period": "2026~",
-        "role": "M.S.-Ph.D. Student in Chemistry, KAIST"
-      },
-      {
-        "period": "2021~2025",
-        "role": "B.S. in Chemistry (Computer Science, minor), SKKU"
-      },
-      {
-        "period": "2026~",
-        "role": "M.S.-Ph.D. Student in Chemistry, KAIST"
-      },
-      {
-        "period": "2021~2025",
-        "role": "B.S. in Chemistry (Computer Science, minor), SKKU"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2026/08/IMG_1767.jpg",
-    "photo_alt": "IMG 1767",
-    "links": [],
-    "photo": "/images/people/img-1767-65d13368.jpg"
-  },
-  {
-    "id": "wp-4297",
-    "group": "current",
-    "name": "Eunyoung Cho",
-    "name_ko": "조은영",
-    "topic": "AI4Science",
-    "extra_texts": [
-      "Eunyoung Cho (조은영)",
-      "AI4Science"
-    ],
-    "role": "M.S. Student in AX Department, KAIST",
-    "timeline": [
-      {
-        "period": "2026~",
-        "role": "M.S. Student in AX Department, KAIST"
-      },
-      {
-        "period": "2022~2026",
-        "role": "B.S. in Biotechnology (Computer Science, double major), KU"
-      },
-      {
-        "period": "2026~",
-        "role": "M.S. Student in AX Department, KAIST"
-      },
-      {
-        "period": "2022~2026",
-        "role": "B.S. in Biotechnology (Computer Science, double major), KU"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2026/09/wooyoun-jo-eunyeong-797x1024.jpeg",
-    "photo_alt": "wooyoun jo eunyeong",
-    "links": [
-      "https://scholar.google.com/citations?user=JPbtoywAAAAJ",
-      "https://scholar.google.com/citations?user=JPbtoywAAAAJ"
-    ],
-    "photo": "/images/people/wooyoun-jo-eunyeong-fee728ff.jpeg"
-  },
-  {
-    "id": "wp-4299",
-    "group": "current",
-    "name": "Minkyung Shin",
-    "name_ko": "신민경",
-    "topic": "AI reasoning for therapeutic discovery",
-    "extra_texts": [
-      "Minkyung Shin (신민경)",
-      "AI reasoning for therapeutic discovery"
-    ],
-    "role": "M.S. Student in AX",
-    "timeline": [
-      {
-        "period": "2026. Sept. –",
-        "role": "M.S. Student in AX"
-      },
-      {
-        "period": "2021. Mar. – 2026. Aug.",
-        "role": "B.S. in Environmental Horticulture (Artificial Intelligence, double major), University of Seoul"
-      },
-      {
-        "period": "2026. Sept. –",
-        "role": "M.S. Student in AX"
-      },
-      {
-        "period": "2021. Mar. – 2026. Aug.",
-        "role": "B.S. in Environmental Horticulture (Artificial Intelligence, double major), University of Seoul"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2026/09/wooyoun-shin-min-gyeong.png",
-    "photo_alt": "wooyoun shin min gyeong",
-    "links": [],
-    "photo": "/images/people/wooyoun-shin-min-gyeong-2190037e.png"
-  },
-  {
-    "id": "wp-4099",
-    "group": "alumni",
-    "name": "Jiyu Park",
-    "name_ko": "박지유",
-    "topic": "Automated retrosynthetic analysis",
-    "extra_texts": [
-      "Jiyu Park (박지유)",
-      "Automated retrosynthetic analysis"
-    ],
-    "role": "Ph.D. student in Chemistry, BIOMIMETIC ORGANIC LAB, KAIST",
-    "timeline": [
-      {
-        "period": "2024 Mar.",
-        "role": "Ph.D. student in Chemistry, BIOMIMETIC ORGANIC LAB, KAIST"
-      },
-      {
-        "period": "2022 – 2024 Feb.",
-        "role": "Ph.D. student in Chemistry, ICL Team, KAIST"
-      },
-      {
-        "period": "2017 – 2021",
-        "role": "B.S. in Chemistry (Chemical and Biomolecular Engineering, double major), KAIST"
-      },
-      {
-        "period": "2024 Mar.",
-        "role": "Ph.D. student in Chemistry, BIOMIMETIC ORGANIC LAB, KAIST"
-      },
-      {
-        "period": "2022 – 2024 Feb.",
-        "role": "Ph.D. student in Chemistry, ICL Team, KAIST"
-      },
-      {
-        "period": "2017 – 2021",
-        "role": "B.S. in Chemistry (Chemical and Biomolecular Engineering, double major), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2022/04/KakaoTalk_Photo_2022-05-08-21-55-48.jpeg",
-    "photo_alt": "KakaoTalk Photo 2022 05 08 21 55 48",
-    "links": [],
-    "photo": "/images/people/kakaotalk-photo-2022-05-08-21-55-48-16708b4c.jpeg"
-  },
-  {
-    "id": "wp-2011",
-    "group": "alumni",
-    "name": "Jin Woo Kim",
-    "name_ko": "김진우",
-    "topic": "Automated reaction prediction method, machine learning",
-    "extra_texts": [
-      "Jin Woo Kim (김진우)",
-      "Automated reaction prediction method, machine learning"
-    ],
-    "role": "Samsung, SAIT (Samsung Advanced Institute of Technology)",
-    "timeline": [
-      {
-        "period": "Present",
-        "role": "Samsung, SAIT (Samsung Advanced Institute of Technology)"
-      },
-      {
-        "period": "2015 – 2020",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2010 – 2014",
-        "role": "B.S. in Chemistry (Mathematics, double major), KAIST"
-      },
-      {
-        "period": "Present",
-        "role": "Samsung, SAIT (Samsung Advanced Institute of Technology)"
-      },
-      {
-        "period": "2015 – 2020",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2010 – 2014",
-        "role": "B.S. in Chemistry (Mathematics, double major), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_fdd64e1a45f649a88c638ecde9d76283_mv2.jpg",
-    "photo_alt": "63cd38 fdd64e1a45f649a88c638ecde9d76283 mv2",
-    "links": [],
-    "photo": "/images/people/63cd38-fdd64e1a45f649a88c638ecde9d76283--c4cc50a8.jpg"
-  },
-  {
-    "id": "wp-3783",
-    "group": "alumni",
-    "name": "Jaechang Lim",
-    "name_ko": "임재창",
-    "topic": "Jaechang Lim (임재창)",
-    "extra_texts": [],
-    "role": "Co-founder, HITS Inc.",
-    "timeline": [
-      {
-        "period": "Present",
-        "role": "Co-founder, HITS Inc."
-      },
-      {
-        "period": "2020 Mar – 2020 July",
-        "role": "Postdoc, Departement of Chemistry, Chemistry, KAIST"
-      },
-      {
-        "period": "2019 Jan – 2019 Feb",
-        "role": "Visiting researcher, Kakao Brain"
-      },
-      {
-        "period": "2016 Nov – 2017 Apr",
-        "role": "Visiting student, Supercomputing Service Center, KISTI"
-      },
-      {
-        "period": "2015 – 2020 Feb",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2012 – 2015",
-        "role": "B.S. Chemistry, KAIST"
-      },
-      {
-        "period": "Present",
-        "role": "Co-founder, HITS Inc."
-      },
-      {
-        "period": "2020 Mar – 2020 July",
-        "role": "Postdoc, Departement of Chemistry, Chemistry, KAIST"
-      },
-      {
-        "period": "2019 Jan – 2019 Feb",
-        "role": "Visiting researcher, Kakao Brain"
-      },
-      {
-        "period": "2016 Nov – 2017 Apr",
-        "role": "Visiting student, Supercomputing Service Center, KISTI"
-      },
-      {
-        "period": "2015 – 2020 Feb",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2012 – 2015",
-        "role": "B.S. Chemistry, KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_03e63e5176e24dbeb0ff9b9fedd09d1b_mv2.jpg",
-    "photo_alt": "63cd38 03e63e5176e24dbeb0ff9b9fedd09d1b mv2",
-    "links": [],
-    "photo": "/images/people/63cd38-03e63e5176e24dbeb0ff9b9fedd09d1b--4a05c78b.jpg"
-  },
-  {
-    "id": "wp-3782",
-    "group": "alumni",
-    "name": "Seongok Ryu",
-    "name_ko": "류성옥",
-    "topic": "Development of algorithms for geometry optimization of molecules, Machine learning",
-    "extra_texts": [
-      "Seongok Ryu (류성옥)",
-      "Development of algorithms for geometry optimization of molecules, Machine learning"
-    ],
-    "role": "Galux",
-    "timeline": [
-      {
-        "period": "Present",
-        "role": "Galux"
-      },
-      {
-        "period": "2020-2022",
-        "role": "Research Scientist, AITRICS"
-      },
-      {
-        "period": "2014 – 2020",
-        "role": "Ph.D. in Chemistry, KAIST"
-      },
-      {
-        "period": "2009 – 2014",
-        "role": "B.S. Chemistry (Physics, double major), KAIST"
-      },
-      {
-        "period": "Present",
-        "role": "Galux"
-      },
-      {
-        "period": "2020-2022",
-        "role": "Research Scientist, AITRICS"
-      },
-      {
-        "period": "2014 – 2020",
-        "role": "Ph.D. in Chemistry, KAIST"
-      },
-      {
-        "period": "2009 – 2014",
-        "role": "B.S. Chemistry (Physics, double major), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_c08a28ffc03f4878b003d5f2afc4ddba_mv2.jpg",
-    "photo_alt": "63cd38 c08a28ffc03f4878b003d5f2afc4ddba mv2",
-    "links": [],
-    "photo": "/images/people/63cd38-c08a28ffc03f4878b003d5f2afc4ddba--e4eb638c.jpg"
-  },
-  {
-    "id": "wp-3781",
-    "group": "alumni",
-    "name": "Sang-Yeon Hwang",
-    "name_ko": "황상연",
-    "topic": "Charge transfer theory; Machine learning",
-    "extra_texts": [
-      "Sang-Yeon Hwang (황상연)",
-      "Charge transfer theory; Machine learning"
-    ],
-    "role": "HITS Inc.",
-    "timeline": [
-      {
-        "period": "Present",
-        "role": "HITS Inc."
-      },
-      {
-        "period": "2020 – 2022",
-        "role": "Staff Researcher, Samsung Advanced Institute of Technology"
-      },
-      {
-        "period": "2014 – 2020",
-        "role": "Ph.D. in Chemistry, KAIST"
-      },
-      {
-        "period": "2010 – 2014",
-        "role": "B.S. Chemistry, Korea University"
-      },
-      {
-        "period": "Present",
-        "role": "HITS Inc."
-      },
-      {
-        "period": "2020 – 2022",
-        "role": "Staff Researcher, Samsung Advanced Institute of Technology"
-      },
-      {
-        "period": "2014 – 2020",
-        "role": "Ph.D. in Chemistry, KAIST"
-      },
-      {
-        "period": "2010 – 2014",
-        "role": "B.S. Chemistry, Korea University"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_ff158a92fd5f47858d676461e2bbe6c5_mv2.jpg",
-    "photo_alt": "63cd38 ff158a92fd5f47858d676461e2bbe6c5 mv2",
-    "links": [],
-    "photo": "/images/people/63cd38-ff158a92fd5f47858d676461e2bbe6c5--35acb654.jpg"
-  },
-  {
-    "id": "wp-3779",
-    "group": "alumni",
-    "name": "Jeongeun Park",
-    "name_ko": "박정은",
-    "topic": "Drug discovery using deep learning",
-    "extra_texts": [
-      "Jeongeun Park (박정은)",
-      "Drug discovery using deep learning"
-    ],
-    "role": "BMS Korea",
-    "timeline": [
-      {
-        "period": "Present",
-        "role": "BMS Korea"
-      },
-      {
-        "period": "2019 – 2020",
-        "role": "Ph.D student in Chemistry, KAIST"
-      },
-      {
-        "period": "2012 – 2016",
-        "role": "Doctor of Pharmacy, Seoul National University"
-      },
-      {
-        "period": "2009 – 2011",
-        "role": "Undergraduate in Chemistry, KAIST (2-year completion)"
-      },
-      {
-        "period": "Present",
-        "role": "BMS Korea"
-      },
-      {
-        "period": "2019 – 2020",
-        "role": "Ph.D student in Chemistry, KAIST"
-      },
-      {
-        "period": "2012 – 2016",
-        "role": "Doctor of Pharmacy, Seoul National University"
-      },
-      {
-        "period": "2009 – 2011",
-        "role": "Undergraduate in Chemistry, KAIST (2-year completion)"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_8907f5735c2a4fe29bd15fd2fc3b38ff_mv2.jpg",
-    "photo_alt": "63cd38 8907f5735c2a4fe29bd15fd2fc3b38ff mv2",
-    "links": [],
-    "photo": "/images/people/63cd38-8907f5735c2a4fe29bd15fd2fc3b38ff--95af72df.jpg"
-  },
-  {
-    "id": "wp-2180",
-    "group": "alumni",
-    "name": "Seung Hwan Hong",
-    "name_ko": "홍승환",
-    "topic": "Machine learning, Bioinformatics, Protein-ligand binding affinity​",
-    "extra_texts": [
-      "Seung Hwan Hong (홍승환)",
-      "Machine learning, Bioinformatics, Protein-ligand binding affinity​"
-    ],
-    "role": "Research Scientist, AItrics",
-    "timeline": [
-      {
-        "period": "Present",
-        "role": "Research Scientist, AItrics"
-      },
-      {
-        "period": "2019 – 2020",
-        "role": "Senior Researcher, Arontier"
-      },
-      {
-        "period": "2018 – 2019",
-        "role": "Postdoc, Chemistry, KAIST"
-      },
-      {
-        "period": "2014 – 2017",
-        "role": "Postdoc, Computational Sciences, Korea Institute for Advanced Study (advisor: Prof. Jooyoung Lee)"
-      },
-      {
-        "period": "2009 – 2014",
-        "role": "Ph.D. Physics, SungKyunKwan University (advisor: Prof. Han-Yong Choi)"
-      },
-      {
-        "period": "2007 – 2009",
-        "role": "M.S. Physics, SungKyunKwan University (advisor: Prof. Han-Yong Choi)"
-      },
-      {
-        "period": "2003 – 2007",
-        "role": "B.S. Physics, SungKyunKwan University"
-      },
-      {
-        "period": "Present",
-        "role": "Research Scientist, AItrics"
-      },
-      {
-        "period": "2019 – 2020",
-        "role": "Senior Researcher, Arontier"
-      },
-      {
-        "period": "2018 – 2019",
-        "role": "Postdoc, Chemistry, KAIST"
-      },
-      {
-        "period": "2014 – 2017",
-        "role": "Postdoc, Computational Sciences, Korea Institute for Advanced Study (advisor: Prof. Jooyoung Lee)"
-      },
-      {
-        "period": "2009 – 2014",
-        "role": "Ph.D. Physics, SungKyunKwan University (advisor: Prof. Han-Yong Choi)"
-      },
-      {
-        "period": "2007 – 2009",
-        "role": "M.S. Physics, SungKyunKwan University (advisor: Prof. Han-Yong Choi)"
-      },
-      {
-        "period": "2003 – 2007",
-        "role": "B.S. Physics, SungKyunKwan University"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/제목-없음-1.png",
-    "photo_alt": "제목 없음 1",
-    "links": [],
-    "photo": "/images/people/1-bbc64998.png"
-  },
-  {
-    "id": "wp-2178",
-    "group": "alumni",
-    "name": "Kyung Yup Baek",
-    "name_ko": "백경엽",
-    "topic": "Theoretical investigation on CO2 conversion for highly valuable chemical feedstocks, Reaction dynamics of hydrated biomolecules using MM/QM calculations",
-    "extra_texts": [
-      "Kyung Yup Baek (백경엽)",
-      "Theoretical investigation on CO2 conversion for highly valuable chemical feedstocks, Reaction dynamics of hydrated biomolecules using MM/QM calculations"
-    ],
-    "role": "Postdoc, Chemistry, Chung-Ang Univ. (advisor: Prof. Hye Ran Kho)",
-    "timeline": [
-      {
-        "period": "Present",
-        "role": "Postdoc, Chemistry, Chung-Ang Univ. (advisor: Prof. Hye Ran Kho)"
-      },
-      {
-        "period": "2015 – 2019",
-        "role": "Postdoc, Chemistry, KAIST"
-      },
-      {
-        "period": "2014 – 2015",
-        "role": "Postdoc, Chemistry, Sungkyunkwan Univ. (advisor: Prof. Jin Young Lee)"
-      },
-      {
-        "period": "2004 – 2014",
-        "role": "Ph.D. Chemistry, Seoul National Univ. (advisor: Prof. Seong Keun Kim)"
-      },
-      {
-        "period": "2006 – 2010",
-        "role": "Visiting Researcher, National Taiwan Univ. (advisor: Prof. S. H. Lin and Prof. Y. Fujimura)"
-      },
-      {
-        "period": "2000 – 2002",
-        "role": "M.Sc. Chemistry, Seoul National Univ. (advisor: Prof. Do Yeung Yoon)"
-      },
-      {
-        "period": "1993 – 1999",
-        "role": "B.S. Chemistry, Korea Univ."
-      },
-      {
-        "period": "Present",
-        "role": "Postdoc, Chemistry, Chung-Ang Univ. (advisor: Prof. Hye Ran Kho)"
-      },
-      {
-        "period": "2015 – 2019",
-        "role": "Postdoc, Chemistry, KAIST"
-      },
-      {
-        "period": "2014 – 2015",
-        "role": "Postdoc, Chemistry, Sungkyunkwan Univ. (advisor: Prof. Jin Young Lee)"
-      },
-      {
-        "period": "2004 – 2014",
-        "role": "Ph.D. Chemistry, Seoul National Univ. (advisor: Prof. Seong Keun Kim)"
-      },
-      {
-        "period": "2006 – 2010",
-        "role": "Visiting Researcher, National Taiwan Univ. (advisor: Prof. S. H. Lin and Prof. Y. Fujimura)"
-      },
-      {
-        "period": "2000 – 2002",
-        "role": "M.Sc. Chemistry, Seoul National Univ. (advisor: Prof. Do Yeung Yoon)"
-      },
-      {
-        "period": "1993 – 1999",
-        "role": "B.S. Chemistry, Korea Univ."
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_ce65391ea768496ebe471438136637c7_mv2.png",
-    "photo_alt": "63cd38 ce65391ea768496ebe471438136637c7 mv2",
-    "links": [],
-    "photo": "/images/people/63cd38-ce65391ea768496ebe471438136637c7--4a2956a4.png"
-  },
-  {
-    "id": "wp-2177",
-    "group": "alumni",
-    "name": "Yeonjoon Kim",
-    "name_ko": "김연준",
-    "topic": "Automated prediction of reaction paths, Cheminformatics, Chemical graph theory ​",
-    "extra_texts": [
-      "Yeonjoon Kim (김연준)",
-      "Automated prediction of reaction paths, Cheminformatics, Chemical graph theory ​"
-    ],
-    "role": "Assistant Professor, Chemistry, Pukyung National University",
-    "timeline": [
-      {
-        "period": "Present",
-        "role": "Assistant Professor, Chemistry, Pukyung National University"
-      },
-      {
-        "period": "2018 Jun. – 2023 Aug",
-        "role": "Postdoc, National Renewable Energy Lab (NREL), CO, US"
-      },
-      {
-        "period": "2018 Feb. – 2018 Jun.",
-        "role": "Postdoc, KAIST"
-      },
-      {
-        "period": "2008 Feb. – 2012 Feb.",
-        "role": "B.S. Chemistry, KAIST"
-      },
-      {
-        "period": "Present",
-        "role": "Assistant Professor, Chemistry, Pukyung National University"
-      },
-      {
-        "period": "2018 Jun. – 2023 Aug",
-        "role": "Postdoc, National Renewable Energy Lab (NREL), CO, US"
-      },
-      {
-        "period": "2018 Feb. – 2018 Jun.",
-        "role": "Postdoc, KAIST"
-      },
-      {
-        "period": "2008 Feb. – 2012 Feb.",
-        "role": "B.S. Chemistry, KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_7a2219cf59ee4ef7bc4c37d6dd4ef4ee_mv2_d_1536_2048_s_2.jpg",
-    "photo_alt": "63cd38 7a2219cf59ee4ef7bc4c37d6dd4ef4ee mv2 d 1536 2048 s 2",
-    "links": [
-      "https://goo.gl/ysuwAa",
-      "https://goo.gl/ysuwAa"
-    ],
-    "photo": "/images/people/63cd38-7a2219cf59ee4ef7bc4c37d6dd4ef4ee--5d21ba70.jpg"
-  },
-  {
-    "id": "wp-2079",
-    "group": "alumni",
-    "name": "Zeehyo Kim",
-    "name_ko": "김지효",
-    "topic": "Zeehyo Kim (김지효)",
-    "extra_texts": [],
-    "role": "M.Sc. student, GSCT, KAIST (Motion computing laboratory)",
-    "timeline": [
-      {
-        "period": "Present",
-        "role": "M.Sc. student, GSCT, KAIST (Motion computing laboratory)"
-      },
-      {
-        "period": "2016 Mar. – 2018 Feb.",
-        "role": "M.Sc. Chemistry, KAIST (advisor: Prof. Woo Youn Kim)"
-      },
-      {
-        "period": "2011 – 2016",
-        "role": "B.S. Computer (Chemistry, double major), Korea Univ."
-      },
-      {
-        "period": "Present",
-        "role": "M.Sc. student, GSCT, KAIST (Motion computing laboratory)"
-      },
-      {
-        "period": "2016 Mar. – 2018 Feb.",
-        "role": "M.Sc. Chemistry, KAIST (advisor: Prof. Woo Youn Kim)"
-      },
-      {
-        "period": "2011 – 2016",
-        "role": "B.S. Computer (Chemistry, double major), Korea Univ."
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_6989f4bfb634402cb74b47c7ce22b6bf_mv2.png",
-    "photo_alt": "63cd38 6989f4bfb634402cb74b47c7ce22b6bf mv2",
-    "links": [],
-    "photo": "/images/people/63cd38-6989f4bfb634402cb74b47c7ce22b6bf--88ec8b73.png"
-  },
-  {
-    "id": "wp-2078",
-    "group": "alumni",
-    "name": "Sunghwan Choi",
-    "name_ko": "최성환",
-    "topic": "Sunghwan Choi (최성환)",
-    "extra_texts": [],
-    "role": "Assistant Professor, Dept. of Chemistry, Inha University",
-    "timeline": [
-      {
-        "period": "2024 Mar. –",
-        "role": "Assistant Professor, Dept. of Chemistry, Inha University"
-      },
-      {
-        "period": "2017 Sep. – 2024 Feb.",
-        "role": "Senior Researcher, Supercomputing Service Center, KISTI"
-      },
-      {
-        "period": "2012 Feb. – 2017 Aug.",
-        "role": "Ph.D. Chemistry, KAIST (advisor: Prof. Woo Youn Kim)"
-      },
-      {
-        "period": "2016 Jun.- 2016 Aug.",
-        "role": "Visiting student, MANA, NIMS (advisor: Dr. T. Miyajaki)"
-      },
-      {
-        "period": "2015 Apr. – 2016 Mar.",
-        "role": "Visiting student, Supercomputing Service Center, KISTI"
-      },
-      {
-        "period": "2009 – 2012",
-        "role": "B.S. Chemistry, KAIST"
-      },
-      {
-        "period": "2024 Mar. –",
-        "role": "Assistant Professor, Dept. of Chemistry, Inha University"
-      },
-      {
-        "period": "2017 Sep. – 2024 Feb.",
-        "role": "Senior Researcher, Supercomputing Service Center, KISTI"
-      },
-      {
-        "period": "2012 Feb. – 2017 Aug.",
-        "role": "Ph.D. Chemistry, KAIST (advisor: Prof. Woo Youn Kim)"
-      },
-      {
-        "period": "2016 Jun.- 2016 Aug.",
-        "role": "Visiting student, MANA, NIMS (advisor: Dr. T. Miyajaki)"
-      },
-      {
-        "period": "2015 Apr. – 2016 Mar.",
-        "role": "Visiting student, Supercomputing Service Center, KISTI"
-      },
-      {
-        "period": "2009 – 2012",
-        "role": "B.S. Chemistry, KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_f3bd54acb1e3414da3242ce38742aacb_mv2.jpg",
-    "photo_alt": "63cd38 f3bd54acb1e3414da3242ce38742aacb mv2",
-    "links": [
-      "https://goo.gl/9DVYYr",
-      "https://goo.gl/9DVYYr"
-    ],
-    "photo": "/images/people/63cd38-f3bd54acb1e3414da3242ce38742aacb--e0c68d28.jpg"
-  },
-  {
-    "id": "wp-2077",
-    "group": "alumni",
-    "name": "Kwangwoo Hong",
-    "name_ko": "홍광우",
-    "topic": "Kwangwoo Hong (홍광우)",
-    "extra_texts": [],
-    "role": "Samsung Display",
-    "timeline": [
-      {
-        "period": "Present",
-        "role": "Samsung Display"
-      },
-      {
-        "period": "2016 – 2022",
-        "role": "IPS Patent Corporation"
-      },
-      {
-        "period": "2011 – 2016",
-        "role": "Ph.D. Chemistry, KAIST (advisor: Prof. Woo Youn Kim)"
-      },
-      {
-        "period": "2007 – 2011",
-        "role": "B.S. Chemistry, KAIST"
-      },
-      {
-        "period": "Present",
-        "role": "Samsung Display"
-      },
-      {
-        "period": "2016 – 2022",
-        "role": "IPS Patent Corporation"
-      },
-      {
-        "period": "2011 – 2016",
-        "role": "Ph.D. Chemistry, KAIST (advisor: Prof. Woo Youn Kim)"
-      },
-      {
-        "period": "2007 – 2011",
-        "role": "B.S. Chemistry, KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_936d0db8bbab41a582695e42c069ae8b_mv2.jpg",
-    "photo_alt": "63cd38 936d0db8bbab41a582695e42c069ae8b mv2",
-    "links": [],
-    "photo": "/images/people/63cd38-936d0db8bbab41a582695e42c069ae8b--d17e9669.jpg"
-  },
-  {
-    "id": "wp-2065",
-    "group": "alumni",
-    "name": "Seihwan Ahn",
-    "name_ko": "안세환",
-    "topic": "Seihwan Ahn (안세환)",
-    "extra_texts": [],
-    "role": "Samsung display",
-    "timeline": [
-      {
-        "period": "Present",
-        "role": "Samsung display"
-      },
-      {
-        "period": "2015 – 2019",
-        "role": "Ph.D. student at Mookie Baik’s group, Department of Chemistry, KAIST"
-      },
-      {
-        "period": "2012 – 2015",
-        "role": "Ph.D. student, Department of Chemistry, KAIST"
-      },
-      {
-        "period": "2006 – 2012",
-        "role": "B.S. Chemistry, KNU"
-      },
-      {
-        "period": "Present",
-        "role": "Samsung display"
-      },
-      {
-        "period": "2015 – 2019",
-        "role": "Ph.D. student at Mookie Baik’s group, Department of Chemistry, KAIST"
-      },
-      {
-        "period": "2012 – 2015",
-        "role": "Ph.D. student, Department of Chemistry, KAIST"
-      },
-      {
-        "period": "2006 – 2012",
-        "role": "B.S. Chemistry, KNU"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_09890a7a64514bf297ff5e70d345e78d_mv2.jpg",
-    "photo_alt": "63cd38 09890a7a64514bf297ff5e70d345e78d mv2",
-    "links": [],
-    "photo": "/images/people/63cd38-09890a7a64514bf297ff5e70d345e78d--039c1c91.jpg"
-  },
-  {
-    "id": "wp-2020",
-    "group": "alumni",
-    "name": "Wonho Zhung",
-    "name_ko": "정원호",
-    "topic": "Predicting drug-target interaction using deep learning",
-    "extra_texts": [
-      "Wonho Zhung (정원호)",
-      "Predicting drug-target interaction using deep learning"
-    ],
-    "role": "Researcher, HITS",
-    "timeline": [
-      {
-        "period": "2026",
-        "role": "Researcher, HITS"
-      },
-      {
-        "period": "2020 Sept. –",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2016 – 2020 Aug.",
-        "role": "B.S. in Chemistry(Biology, double major), KAIST"
-      },
-      {
-        "period": "2026",
-        "role": "Researcher, HITS"
-      },
-      {
-        "period": "2020 Sept. –",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2016 – 2020 Aug.",
-        "role": "B.S. in Chemistry(Biology, double major), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_aa34636e2bb541598d09a703055f6d2f_mv2.jpg",
-    "photo_alt": "63cd38 aa34636e2bb541598d09a703055f6d2f mv2",
-    "links": [
-      "https://scholar.google.com/citations?user=VOCxbAoAAAAJ&hl=ko&oi=ao",
-      "https://scholar.google.com/citations?user=VOCxbAoAAAAJ&hl=ko&oi=ao"
-    ],
-    "photo": "/images/people/63cd38-aa34636e2bb541598d09a703055f6d2f--f55f7e8d.jpg"
-  },
-  {
-    "id": "wp-2019",
-    "group": "alumni",
-    "name": "Yoonsoo Jung",
-    "name_ko": "정윤수",
-    "topic": "Yoonsoo Jung (정윤수)",
-    "extra_texts": [],
-    "role": "Hyosung",
-    "timeline": [
-      {
-        "period": "2023-",
-        "role": "Hyosung"
-      },
-      {
-        "period": "2019 – 2022",
-        "role": "Research associate, KAIST"
-      },
-      {
-        "period": "2013 – 2019",
-        "role": "Researcher, LG Chem."
-      },
-      {
-        "period": "2011 – 2013",
-        "role": "M.Sc. in Material Science & Engineering, Seoul National Univ. (advisor : Prof. Cheol Seong Hwang)"
-      },
-      {
-        "period": "2005 – 2011",
-        "role": "B.S. in Material Science & Engineering, Seoul National Univ."
-      },
-      {
-        "period": "2023-",
-        "role": "Hyosung"
-      },
-      {
-        "period": "2019 – 2022",
-        "role": "Research associate, KAIST"
-      },
-      {
-        "period": "2013 – 2019",
-        "role": "Researcher, LG Chem."
-      },
-      {
-        "period": "2011 – 2013",
-        "role": "M.Sc. in Material Science & Engineering, Seoul National Univ. (advisor : Prof. Cheol Seong Hwang)"
-      },
-      {
-        "period": "2005 – 2011",
-        "role": "B.S. in Material Science & Engineering, Seoul National Univ."
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_24d9c51f0ed248c09b04a59a8b707595_mv2.jpg",
-    "photo_alt": "63cd38 24d9c51f0ed248c09b04a59a8b707595 mv2",
-    "links": [],
-    "photo": "/images/people/63cd38-24d9c51f0ed248c09b04a59a8b707595--6c94a7a6.jpg"
-  },
-  {
-    "id": "wp-2018",
-    "group": "alumni",
-    "name": "Seonghwan Kim",
-    "name_ko": "김성환",
-    "topic": "Algorithms and Machine learning for elucidating reaction network",
-    "extra_texts": [
-      "Seonghwan Kim (김성환)",
-      "Algorithms and Machine learning for elucidating reaction network"
-    ],
-    "role": "Postdoc. AI-CRED",
-    "timeline": [
-      {
-        "period": "2025",
-        "role": "Postdoc. AI-CRED"
-      },
-      {
-        "period": "2019 Sept. –",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2013 – 2019",
-        "role": "B.S. in Chemical and Biomolecular Engineering (Mathematics, double major), KAIST"
-      },
-      {
-        "period": "2025",
-        "role": "Postdoc. AI-CRED"
-      },
-      {
-        "period": "2019 Sept. –",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2013 – 2019",
-        "role": "B.S. in Chemical and Biomolecular Engineering (Mathematics, double major), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_d778a16dae6042eaa76da45bba983cc0_mv2.jpg",
-    "photo_alt": "63cd38 d778a16dae6042eaa76da45bba983cc0 mv2",
-    "links": [
-      "https://scholar.google.com/citations?user=qrUHQ90AAAAJ&hl=ko&sortby=pubdate",
-      "https://scholar.google.com/citations?user=qrUHQ90AAAAJ&hl=ko&sortby=pubdate"
-    ],
-    "photo": "/images/people/63cd38-d778a16dae6042eaa76da45bba983cc0--5cae8b23.jpg"
-  },
-  {
-    "id": "wp-2016",
-    "group": "alumni",
-    "name": "Jeheon Woo",
-    "name_ko": "우제헌",
-    "topic": "Density functional theory, AI for science",
-    "extra_texts": [
-      "Jeheon Woo (우제헌)",
-      "Density functional theory, AI for science"
-    ],
-    "role": "Postdoc., KISTI",
-    "timeline": [
-      {
-        "period": "2025-",
-        "role": "Postdoc., KISTI"
-      },
-      {
-        "period": "2019 – 2025",
-        "role": "Ph.D. in Chemistry, KAIST"
-      },
-      {
-        "period": "2015 – 2019",
-        "role": "B.S. Chemistry (Physics, double major), HYU"
-      },
-      {
-        "period": "2025-",
-        "role": "Postdoc., KISTI"
-      },
-      {
-        "period": "2019 – 2025",
-        "role": "Ph.D. in Chemistry, KAIST"
-      },
-      {
-        "period": "2015 – 2019",
-        "role": "B.S. Chemistry (Physics, double major), HYU"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_108264296edd4a40979684c75d96fee4_mv2.jpg",
-    "photo_alt": "63cd38 108264296edd4a40979684c75d96fee4 mv2",
-    "links": [
-      "https://scholar.google.com/citations?user=9conLs4AAAAJ&hl=ko&oi=ao",
-      "https://scholar.google.com/citations?user=9conLs4AAAAJ&hl=ko&oi=ao"
-    ],
-    "photo": "/images/people/63cd38-108264296edd4a40979684c75d96fee4--9a7ed32a.jpg"
-  },
-  {
-    "id": "wp-2014",
-    "group": "alumni",
-    "name": "YongJun Kim",
-    "name_ko": "김용준",
-    "topic": "Catalyst design, Development of Computer Software for DFT.",
-    "extra_texts": [
-      "YongJun Kim (김용준)",
-      "Catalyst design, Development of Computer Software for DFT."
-    ],
-    "role": "Ph.D. in Chemistry, KAIST",
-    "timeline": [
-      {
-        "period": "2025",
-        "role": "Ph.D. in Chemistry, KAIST"
-      },
-      {
-        "period": "2019 –",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2014 – 2019",
-        "role": "B.S. in Chemistry, KAIST"
-      },
-      {
-        "period": "2025",
-        "role": "Ph.D. in Chemistry, KAIST"
-      },
-      {
-        "period": "2019 –",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2014 – 2019",
-        "role": "B.S. in Chemistry, KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_65b2e285f10344ac84f2a3ade85316a0_mv2.jpg",
-    "photo_alt": "63cd38 65b2e285f10344ac84f2a3ade85316a0 mv2",
-    "links": [],
-    "photo": "/images/people/63cd38-65b2e285f10344ac84f2a3ade85316a0--a99e3548.jpg"
-  },
-  {
-    "id": "wp-2012",
-    "group": "alumni",
-    "name": "Hyeonsu Kim",
-    "name_ko": "김현수",
-    "topic": "Catalyst design, Development of Computer Software for DFT.",
-    "extra_texts": [
-      "Hyeonsu Kim (김현수)",
-      "Catalyst design, Development of Computer Software for DFT."
-    ],
-    "role": "Senior research scientist, Samsung SDI",
-    "timeline": [
-      {
-        "period": "2024 03. –",
-        "role": "Senior research scientist, Samsung SDI"
-      },
-      {
-        "period": "2018 – 2024 03.",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2013 – 2018",
-        "role": "B.S. in Chemistry, KAIST"
-      },
-      {
-        "period": "2024 03. –",
-        "role": "Senior research scientist, Samsung SDI"
-      },
-      {
-        "period": "2018 – 2024 03.",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2013 – 2018",
-        "role": "B.S. in Chemistry, KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_12c2f6230c1046059e9218da9d86778d_mv2.png",
-    "photo_alt": "63cd38 12c2f6230c1046059e9218da9d86778d mv2",
-    "links": [],
-    "photo": "/images/people/63cd38-12c2f6230c1046059e9218da9d86778d--bd91e35f.png"
-  },
-  {
-    "id": "wp-2000",
-    "group": "alumni",
-    "name": "Sungwoo Kang",
-    "name_ko": "강성우",
-    "topic": "Quantum Embedding Theory",
-    "extra_texts": [
-      "Sungwoo Kang (강성우)",
-      "Quantum Embedding Theory"
-    ],
-    "role": "Samsung Electronics",
-    "timeline": [
-      {
-        "period": "Present",
-        "role": "Samsung Electronics"
-      },
-      {
-        "period": "2020 Sept. – 2022 Oct.",
-        "role": "Postdoc, Departement of Chemistry, Chemistry, KAIST"
-      },
-      {
-        "period": "2015 – 2020 Aug.",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2010 – 2015",
-        "role": "B.S. Chemistry (Physics, double major), KAIST"
-      },
-      {
-        "period": "Present",
-        "role": "Samsung Electronics"
-      },
-      {
-        "period": "2020 Sept. – 2022 Oct.",
-        "role": "Postdoc, Departement of Chemistry, Chemistry, KAIST"
-      },
-      {
-        "period": "2015 – 2020 Aug.",
-        "role": "Ph.D. student in Chemistry, KAIST"
-      },
-      {
-        "period": "2010 – 2015",
-        "role": "B.S. Chemistry (Physics, double major), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_3deadac878dd48349379ab925e25ecd3_mv2.jpg",
-    "photo_alt": "63cd38 3deadac878dd48349379ab925e25ecd3 mv2",
-    "links": [],
-    "photo": "/images/people/63cd38-3deadac878dd48349379ab925e25ecd3--cee16eba.jpg"
-  },
-  {
-    "id": "wp-1894",
-    "group": "alumni",
-    "name": "Jaewook Kim",
-    "name_ko": "김재욱",
-    "topic": "Self-interaction correction, Excited-state calculation, Organic electronic material design.",
-    "extra_texts": [
-      "Jaewook Kim (김재욱)",
-      "Self-interaction correction, Excited-state calculation, Organic electronic material design."
-    ],
-    "role": "Senior Researcher, KISTI",
-    "timeline": [
-      {
-        "period": "2023 – Present",
-        "role": "Senior Researcher, KISTI"
-      },
-      {
-        "period": "2019 – 2023.Aug",
-        "role": "Present Postdoc, Departement of Chemistry, Chemistry, KAIST"
-      },
-      {
-        "period": "2018",
-        "role": "Visiting student, Departement of Chemistry, Duke University (Advisor: Weitao Yang)"
-      },
-      {
-        "period": "2013 – 2019",
-        "role": "Ph.D. in Chemistry, KAIST (Advisor: Woo Youn Kim)"
-      },
-      {
-        "period": "2009 – 2013",
-        "role": "B.S. Chemistry (Physics, double major), KAIST"
-      },
-      {
-        "period": "2023 – Present",
-        "role": "Senior Researcher, KISTI"
-      },
-      {
-        "period": "2019 – 2023.Aug",
-        "role": "Present Postdoc, Departement of Chemistry, Chemistry, KAIST"
-      },
-      {
-        "period": "2018",
-        "role": "Visiting student, Departement of Chemistry, Duke University (Advisor: Weitao Yang)"
-      },
-      {
-        "period": "2013 – 2019",
-        "role": "Ph.D. in Chemistry, KAIST (Advisor: Woo Youn Kim)"
-      },
-      {
-        "period": "2009 – 2013",
-        "role": "B.S. Chemistry (Physics, double major), KAIST"
-      }
-    ],
-    "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_d1aea5c5e6ee4ba988c7ddcb68238113_mv2.jpg",
-    "photo_alt": "63cd38 d1aea5c5e6ee4ba988c7ddcb68238113 mv2",
-    "links": [
-      "https://goo.gl/ieCsti",
-      "https://goo.gl/ieCsti"
-    ],
-    "photo": "/images/people/63cd38-d1aea5c5e6ee4ba988c7ddcb68238113--71f89740.jpg"
-  }
+ {
+  "id": "wp-1249",
+  "group": "current",
+  "name": "Woo Youn Kim",
+  "name_ko": "김우연",
+  "topic": "",
+  "extra_texts": [],
+  "role": "Vice Director, Convergence AI Institute for Drug Discovery, KPBMA",
+  "timeline": [
+   {
+    "period": "2024.01 – 2024.03",
+    "role": "Vice Director, Convergence AI Institute for Drug Discovery, KPBMA"
+   },
+   {
+    "period": "2022.03 – 2024.01",
+    "role": "Director, Korea AI Center for Drug Discovery and Development, KPBMA"
+   },
+   {
+    "period": "2020 –",
+    "role": "CEO/Cofounder, HITS Inc., https://hits.ai"
+   },
+   {
+    "period": "2011 –",
+    "role": "Assist, Assoc, Full Professor, Chemistry, KAIST"
+   },
+   {
+    "period": "2009 – 2010",
+    "role": "Postdoc, Max-Planck-Institute of Microstructure Physics (advisor: E.K.U. Gross)"
+   },
+   {
+    "period": "2004 – 2009",
+    "role": "Ph.D. Chemistry, POSTECH (advisor: Kwang S. Kim)"
+   },
+   {
+    "period": "1997 – 2004",
+    "role": "B.S. Chemistry (Physics, double major), POSTECH"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/교수님사진_20231230_small-1024x683.jpg",
+  "photo_alt": "김우연 교수",
+  "links": [
+   "https://goo.gl/LHQcbz"
+  ],
+  "photo": "/images/people/20231230-small-a75ce057.jpg"
+ },
+ {
+  "id": "wp-2013",
+  "group": "current",
+  "name": "Kyunghoon Lee",
+  "name_ko": "이경훈",
+  "topic": "Automated reaction prediction method",
+  "extra_texts": [
+   "Kyunghoon Lee (이경훈)",
+   "Automated reaction prediction method"
+  ],
+  "role": "Postdoc in KAIST, ICL",
+  "timeline": [
+   {
+    "period": "2024 Mar. –",
+    "role": "Postdoc in KAIST, ICL"
+   },
+   {
+    "period": "2018 Sep. – 2024 Feb.",
+    "role": "Ph.D. student in Chemistry, KAIST"
+   },
+   {
+    "period": "2014 – 2018 Aug.",
+    "role": "B.S. in Mathematics (Chemistry, double major), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_066811f4f6f74c08a3e4ffa54ab07e17_mv2.png",
+  "photo_alt": "63cd38 066811f4f6f74c08a3e4ffa54ab07e17 mv2",
+  "links": [],
+  "photo": "/images/people/63cd38-066811f4f6f74c08a3e4ffa54ab07e17--4388a002.png"
+ },
+ {
+  "id": "wp-2021",
+  "group": "current",
+  "name": "Hyeong Woo Kim",
+  "name_ko": "김형우",
+  "topic": "Reaction prediction method with AI",
+  "extra_texts": [
+   "Hyeong Woo Kim (김형우)",
+   "Reaction prediction method with AI"
+  ],
+  "role": "Postdoc in KAIST, ICL",
+  "timeline": [
+   {
+    "period": "2026",
+    "role": "Postdoc in KAIST, ICL"
+   },
+   {
+    "period": "2020 Sept. –",
+    "role": "Ph.D. student in Chemistry, KAIST"
+   },
+   {
+    "period": "2016 – 2020 Aug.",
+    "role": "B.S. in Chemistry(Physics, minor), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_1c9874f4b8c64edfbbf70588f0a20b88_mv2.jpg",
+  "photo_alt": "63cd38 1c9874f4b8c64edfbbf70588f0a20b88 mv2",
+  "links": [
+   "https://scholar.google.com/citations?user=YpiY1q8AAAAJ&hl=ko&oi=ao"
+  ],
+  "photo": "/images/people/63cd38-1c9874f4b8c64edfbbf70588f0a20b88--aab31b86.jpg"
+ },
+ {
+  "id": "wp-2022",
+  "group": "current",
+  "name": "Seokhyun Moon",
+  "name_ko": "문석현",
+  "topic": "Drug discovery with AI",
+  "extra_texts": [
+   "Seokhyun Moon (문석현)",
+   "Drug discovery with AI"
+  ],
+  "role": "Post Doc, Innocore AI",
+  "timeline": [
+   {
+    "period": "2026 Sept. –",
+    "role": "Post Doc, Innocore AI"
+   },
+   {
+    "period": "2020 Sept. – 2026 Aug.",
+    "role": "Ph.D. in Chemistry, KAIST"
+   },
+   {
+    "period": "2017 – 2020 Aug.",
+    "role": "B.S. in Chemistry (Computer Science, minor), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_ed6d398c94c445fcbcebd95d230c13eb_mv2.png",
+  "photo_alt": "63cd38 ed6d398c94c445fcbcebd95d230c13eb mv2",
+  "links": [
+   "https://scholar.google.com/citations?user=U1j8Ip8AAAAJ&hl=ko&oi=ao"
+  ],
+  "photo": "/images/people/63cd38-ed6d398c94c445fcbcebd95d230c13eb--a6f61aa8.png"
+ },
+ {
+  "id": "wp-3784",
+  "group": "current",
+  "name": "Jun Hyeong Kim",
+  "name_ko": "김준형",
+  "topic": "Material design using deep learning",
+  "extra_texts": [
+   "Jun Hyeong Kim (김준형)",
+   "Material design using deep learning"
+  ],
+  "role": "Ph.D. student in Chemistry, KAIST",
+  "timeline": [
+   {
+    "period": "2021 –",
+    "role": "Ph.D. student in Chemistry, KAIST"
+   },
+   {
+    "period": "2016 – 2020",
+    "role": "B.S. in Chemistry, KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/07/ds-1024x768.jpg",
+  "photo_alt": "ds",
+  "links": [
+   "https://scholar.google.com/citations?user=CnrALnEAAAAJ&hl=ko&oi=ao"
+  ],
+  "photo": "/images/people/ds-56624cea.jpg"
+ },
+ {
+  "id": "wp-4146",
+  "group": "current",
+  "name": "Joongwon Lee",
+  "name_ko": "이중원",
+  "topic": "Drug discovery with AI",
+  "extra_texts": [
+   "Joongwon Lee (이중원)",
+   "Drug discovery with AI"
+  ],
+  "role": "Ph.D. student in Chemistry, KAIST",
+  "timeline": [
+   {
+    "period": "2022 Sept. –",
+    "role": "Ph.D. student in Chemistry, KAIST"
+   },
+   {
+    "period": "2017 – 2022 Aug.",
+    "role": "B.S. in Chemistry (Chemical and Biomolecular Engineering, double major), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2022/10/image-9.jpg",
+  "photo_alt": "image 9",
+  "links": [],
+  "photo": "/images/people/image-9-d9f5a34f.jpg"
+ },
+ {
+  "id": "wp-4145",
+  "group": "current",
+  "name": "Seonghwan Seo",
+  "name_ko": "서성환",
+  "topic": "Drug discovery with AI",
+  "extra_texts": [
+   "Seonghwan Seo (서성환)",
+   "Drug discovery with AI"
+  ],
+  "role": "Ph.D. student in Chemistry, KAIST",
+  "timeline": [
+   {
+    "period": "2022 Sept. –",
+    "role": "Ph.D. student in Chemistry, KAIST"
+   },
+   {
+    "period": "2018 – 2022 Aug.",
+    "role": "B.S. in Chemistry (Computer Science, double major), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2022/10/서성환-1024x1024.jpeg",
+  "photo_alt": "서성환",
+  "links": [
+   "https://scholar.google.com/citations?user=NGc_Z_UAAAAJ&hl=ko"
+  ],
+  "photo": "/images/people/image-396f1f4b.jpeg"
+ },
+ {
+  "id": "wp-4200",
+  "group": "current",
+  "name": "Songmi Kim",
+  "name_ko": "김성미",
+  "topic": "Computer-aided drug discovery",
+  "extra_texts": [
+   "Songmi Kim (김성미)",
+   "Computer-aided drug discovery"
+  ],
+  "role": "Postdoc in KAIST, ICL",
+  "timeline": [
+   {
+    "period": "2023 Sept. – present",
+    "role": "Postdoc in KAIST, ICL"
+   },
+   {
+    "period": "2022 May – 2023 Aug.",
+    "role": "Technician in KISTI Republic of Korea, VR/AR visualization team"
+   },
+   {
+    "period": "2017 Feb. – 2017 Sept.",
+    "role": "Researcher, in BMDRC, Drug Discovery team, Yonsei University"
+   },
+   {
+    "period": "2014 – 2016",
+    "role": "Research fellow (Postdoc) in KIAS, School of Computational Sciences, Seoul,"
+   },
+   {
+    "period": "2009 – 2014",
+    "role": "Ph.D (Integrated M.S/Ph.D), Applied Life Science, Gyeongsang National University (Computational biology and Bioinformatics Lab, Supervisor: KW Lee"
+   },
+   {
+    "period": "2004 – 2008",
+    "role": "B.S in Biochemistry, Gyeongsang National University"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2023/12/IMG_6344-e1703501164388.jpeg",
+  "photo_alt": "IMG 6344 e1703501164388",
+  "links": [],
+  "photo": "/images/people/img-6344-e1703501164388-a67e4568.jpeg"
+ },
+ {
+  "id": "wp-4221",
+  "group": "current",
+  "name": "Shinwoo Kim",
+  "name_ko": "김신우",
+  "topic": "Drug discovery with AI",
+  "extra_texts": [
+   "Shinwoo Kim (김신우)",
+   "Drug discovery with AI"
+  ],
+  "role": "M.S.-Ph.D Student in Chemistry, KAIST",
+  "timeline": [
+   {
+    "period": "2024 Mar. –",
+    "role": "M.S.-Ph.D Student in Chemistry, KAIST"
+   },
+   {
+    "period": "2019 Mar. – 2024 Feb.",
+    "role": "B.S. in Chemistry(Computer Science, double major; Chemical and Biomolecular Engineering, minor), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2024/03/증명사진-756x1024.jpg",
+  "photo_alt": "증명사진",
+  "links": [],
+  "photo": "/images/people/image-3eb38659.jpg"
+ },
+ {
+  "id": "wp-4223",
+  "group": "current",
+  "name": "Jisu Seo",
+  "name_ko": "서지수",
+  "topic": "Molecule generation for drug design with AI",
+  "extra_texts": [
+   "Jisu Seo (서지수)",
+   "Molecule generation for drug design with AI"
+  ],
+  "role": "M.S.-Ph.D Student in Chemistry, KAIST",
+  "timeline": [
+   {
+    "period": "2024 Mar. –",
+    "role": "M.S.-Ph.D Student in Chemistry, KAIST"
+   },
+   {
+    "period": "2019 Mar. – 2024 Feb.",
+    "role": "B.S. in Chemistry(Computer Science, minor), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2024/03/프로필-사진-1024x683.jpg",
+  "photo_alt": "프로필 사진",
+  "links": [],
+  "photo": "/images/people/image-3164dfc9.jpg"
+ },
+ {
+  "id": "wp-4283",
+  "group": "current",
+  "name": "Minha Park",
+  "name_ko": "박민하",
+  "topic": "Biomolecular representations, AI-driven molecular generation",
+  "extra_texts": [
+   "Minha Park (박민하)",
+   "Biomolecular representations, AI-driven molecular generation"
+  ],
+  "role": "Ph.D. Student in Chemistry, KAIST Mar. – 2024 Feb.",
+  "timeline": [
+   {
+    "period": "2025~",
+    "role": "Ph.D. Student in Chemistry, KAIST Mar. – 2024 Feb."
+   },
+   {
+    "period": "2019~2025",
+    "role": "B.S. in Chemistry (Computer Science, minor; AI, Special Designated Major), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2026/03/IMG_5715-1024x769.jpg",
+  "photo_alt": "IMG 5715",
+  "links": [],
+  "photo": "/images/people/img-5715-4ec6424b.jpg"
+ },
+ {
+  "id": "wp-4287",
+  "group": "current",
+  "name": "Minseong Park",
+  "name_ko": "박민성",
+  "topic": "Automated reaction-pathway exploration representations, AI-driven molecular generation",
+  "extra_texts": [
+   "Minseong Park (박민성)",
+   "Automated reaction-pathway exploration representations, AI-driven molecular generation"
+  ],
+  "role": "Ph.D. Student in Chemistry, KAIST Mar. – 2024 Feb.",
+  "timeline": [
+   {
+    "period": "2025~",
+    "role": "Ph.D. Student in Chemistry, KAIST Mar. – 2024 Feb."
+   },
+   {
+    "period": "2022~2025~2025",
+    "role": "B.S. in Chemistry (Computer Science, double major), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2026/03/20258309_박민성.jpg",
+  "photo_alt": "20258309 박민성",
+  "links": [],
+  "photo": "/images/people/20258309-b205e58a.jpg"
+ },
+ {
+  "id": "wp-4293",
+  "group": "current",
+  "name": "Gyuho Jeon",
+  "name_ko": "전규호",
+  "topic": "Drug discovery with AI",
+  "extra_texts": [
+   "Gyuho Jeon (전규호)",
+   "Drug discovery with AI"
+  ],
+  "role": "M.S.-Ph.D. Student in Chemistry, KAIST",
+  "timeline": [
+   {
+    "period": "2026~",
+    "role": "M.S.-Ph.D. Student in Chemistry, KAIST"
+   },
+   {
+    "period": "2021~2025",
+    "role": "B.S. in Chemistry (Computer Science, minor), SKKU"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2026/08/IMG_1767.jpg",
+  "photo_alt": "IMG 1767",
+  "links": [],
+  "photo": "/images/people/img-1767-65d13368.jpg"
+ },
+ {
+  "id": "wp-4297",
+  "group": "current",
+  "name": "Eunyoung Cho",
+  "name_ko": "조은영",
+  "topic": "AI4Science",
+  "extra_texts": [
+   "Eunyoung Cho (조은영)",
+   "AI4Science"
+  ],
+  "role": "M.S. Student in AX Department, KAIST",
+  "timeline": [
+   {
+    "period": "2026~",
+    "role": "M.S. Student in AX Department, KAIST"
+   },
+   {
+    "period": "2022~2026",
+    "role": "B.S. in Biotechnology (Computer Science, double major), KU"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2026/09/wooyoun-jo-eunyeong-797x1024.jpeg",
+  "photo_alt": "wooyoun jo eunyeong",
+  "links": [
+   "https://scholar.google.com/citations?user=JPbtoywAAAAJ"
+  ],
+  "photo": "/images/people/wooyoun-jo-eunyeong-fee728ff.jpeg"
+ },
+ {
+  "id": "wp-4299",
+  "group": "current",
+  "name": "Minkyung Shin",
+  "name_ko": "신민경",
+  "topic": "AI reasoning for therapeutic discovery",
+  "extra_texts": [
+   "Minkyung Shin (신민경)",
+   "AI reasoning for therapeutic discovery"
+  ],
+  "role": "M.S. Student in AX",
+  "timeline": [
+   {
+    "period": "2026. Sept. –",
+    "role": "M.S. Student in AX"
+   },
+   {
+    "period": "2021. Mar. – 2026. Aug.",
+    "role": "B.S. in Environmental Horticulture (Artificial Intelligence, double major), University of Seoul"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2026/09/wooyoun-shin-min-gyeong.png",
+  "photo_alt": "wooyoun shin min gyeong",
+  "links": [],
+  "photo": "/images/people/wooyoun-shin-min-gyeong-2190037e.png"
+ },
+ {
+  "id": "wp-4099",
+  "group": "alumni",
+  "name": "Jiyu Park",
+  "name_ko": "박지유",
+  "topic": "Automated retrosynthetic analysis",
+  "extra_texts": [
+   "Jiyu Park (박지유)",
+   "Automated retrosynthetic analysis"
+  ],
+  "role": "Ph.D. student in Chemistry, BIOMIMETIC ORGANIC LAB, KAIST",
+  "timeline": [
+   {
+    "period": "2024 Mar.",
+    "role": "Ph.D. student in Chemistry, BIOMIMETIC ORGANIC LAB, KAIST"
+   },
+   {
+    "period": "2022 – 2024 Feb.",
+    "role": "Ph.D. student in Chemistry, ICL Team, KAIST"
+   },
+   {
+    "period": "2017 – 2021",
+    "role": "B.S. in Chemistry (Chemical and Biomolecular Engineering, double major), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2022/04/KakaoTalk_Photo_2022-05-08-21-55-48.jpeg",
+  "photo_alt": "KakaoTalk Photo 2022 05 08 21 55 48",
+  "links": [],
+  "photo": "/images/people/kakaotalk-photo-2022-05-08-21-55-48-16708b4c.jpeg"
+ },
+ {
+  "id": "wp-2011",
+  "group": "alumni",
+  "name": "Jin Woo Kim",
+  "name_ko": "김진우",
+  "topic": "Automated reaction prediction method, machine learning",
+  "extra_texts": [
+   "Jin Woo Kim (김진우)",
+   "Automated reaction prediction method, machine learning"
+  ],
+  "role": "Samsung, SAIT (Samsung Advanced Institute of Technology)",
+  "timeline": [
+   {
+    "period": "Present",
+    "role": "Samsung, SAIT (Samsung Advanced Institute of Technology)"
+   },
+   {
+    "period": "2015 – 2020",
+    "role": "Ph.D. student in Chemistry, KAIST"
+   },
+   {
+    "period": "2010 – 2014",
+    "role": "B.S. in Chemistry (Mathematics, double major), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_fdd64e1a45f649a88c638ecde9d76283_mv2.jpg",
+  "photo_alt": "63cd38 fdd64e1a45f649a88c638ecde9d76283 mv2",
+  "links": [],
+  "photo": "/images/people/63cd38-fdd64e1a45f649a88c638ecde9d76283--c4cc50a8.jpg"
+ },
+ {
+  "id": "wp-3783",
+  "group": "alumni",
+  "name": "Jaechang Lim",
+  "name_ko": "임재창",
+  "topic": "",
+  "extra_texts": [],
+  "role": "Co-founder, HITS Inc.",
+  "timeline": [
+   {
+    "period": "Present",
+    "role": "Co-founder, HITS Inc."
+   },
+   {
+    "period": "2020 Mar – 2020 July",
+    "role": "Postdoc, Departement of Chemistry, Chemistry, KAIST"
+   },
+   {
+    "period": "2019 Jan – 2019 Feb",
+    "role": "Visiting researcher, Kakao Brain"
+   },
+   {
+    "period": "2016 Nov – 2017 Apr",
+    "role": "Visiting student, Supercomputing Service Center, KISTI"
+   },
+   {
+    "period": "2015 – 2020 Feb",
+    "role": "Ph.D. student in Chemistry, KAIST"
+   },
+   {
+    "period": "2012 – 2015",
+    "role": "B.S. Chemistry, KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_03e63e5176e24dbeb0ff9b9fedd09d1b_mv2.jpg",
+  "photo_alt": "63cd38 03e63e5176e24dbeb0ff9b9fedd09d1b mv2",
+  "links": [],
+  "photo": "/images/people/63cd38-03e63e5176e24dbeb0ff9b9fedd09d1b--4a05c78b.jpg"
+ },
+ {
+  "id": "wp-3782",
+  "group": "alumni",
+  "name": "Seongok Ryu",
+  "name_ko": "류성옥",
+  "topic": "Development of algorithms for geometry optimization of molecules, Machine learning",
+  "extra_texts": [
+   "Seongok Ryu (류성옥)",
+   "Development of algorithms for geometry optimization of molecules, Machine learning"
+  ],
+  "role": "Galux",
+  "timeline": [
+   {
+    "period": "Present",
+    "role": "Galux"
+   },
+   {
+    "period": "2020-2022",
+    "role": "Research Scientist, AITRICS"
+   },
+   {
+    "period": "2014 – 2020",
+    "role": "Ph.D. in Chemistry, KAIST"
+   },
+   {
+    "period": "2009 – 2014",
+    "role": "B.S. Chemistry (Physics, double major), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_c08a28ffc03f4878b003d5f2afc4ddba_mv2.jpg",
+  "photo_alt": "63cd38 c08a28ffc03f4878b003d5f2afc4ddba mv2",
+  "links": [],
+  "photo": "/images/people/63cd38-c08a28ffc03f4878b003d5f2afc4ddba--e4eb638c.jpg"
+ },
+ {
+  "id": "wp-3781",
+  "group": "alumni",
+  "name": "Sang-Yeon Hwang",
+  "name_ko": "황상연",
+  "topic": "Charge transfer theory; Machine learning",
+  "extra_texts": [
+   "Sang-Yeon Hwang (황상연)",
+   "Charge transfer theory; Machine learning"
+  ],
+  "role": "HITS Inc.",
+  "timeline": [
+   {
+    "period": "Present",
+    "role": "HITS Inc."
+   },
+   {
+    "period": "2020 – 2022",
+    "role": "Staff Researcher, Samsung Advanced Institute of Technology"
+   },
+   {
+    "period": "2014 – 2020",
+    "role": "Ph.D. in Chemistry, KAIST"
+   },
+   {
+    "period": "2010 – 2014",
+    "role": "B.S. Chemistry, Korea University"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_ff158a92fd5f47858d676461e2bbe6c5_mv2.jpg",
+  "photo_alt": "63cd38 ff158a92fd5f47858d676461e2bbe6c5 mv2",
+  "links": [],
+  "photo": "/images/people/63cd38-ff158a92fd5f47858d676461e2bbe6c5--35acb654.jpg"
+ },
+ {
+  "id": "wp-3779",
+  "group": "alumni",
+  "name": "Jeongeun Park",
+  "name_ko": "박정은",
+  "topic": "Drug discovery using deep learning",
+  "extra_texts": [
+   "Jeongeun Park (박정은)",
+   "Drug discovery using deep learning"
+  ],
+  "role": "BMS Korea",
+  "timeline": [
+   {
+    "period": "Present",
+    "role": "BMS Korea"
+   },
+   {
+    "period": "2019 – 2020",
+    "role": "Ph.D student in Chemistry, KAIST"
+   },
+   {
+    "period": "2012 – 2016",
+    "role": "Doctor of Pharmacy, Seoul National University"
+   },
+   {
+    "period": "2009 – 2011",
+    "role": "Undergraduate in Chemistry, KAIST (2-year completion)"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_8907f5735c2a4fe29bd15fd2fc3b38ff_mv2.jpg",
+  "photo_alt": "63cd38 8907f5735c2a4fe29bd15fd2fc3b38ff mv2",
+  "links": [],
+  "photo": "/images/people/63cd38-8907f5735c2a4fe29bd15fd2fc3b38ff--95af72df.jpg"
+ },
+ {
+  "id": "wp-2180",
+  "group": "alumni",
+  "name": "Seung Hwan Hong",
+  "name_ko": "홍승환",
+  "topic": "Machine learning, Bioinformatics, Protein-ligand binding affinity",
+  "extra_texts": [
+   "Seung Hwan Hong (홍승환)",
+   "Machine learning, Bioinformatics, Protein-ligand binding affinity"
+  ],
+  "role": "Research Scientist, AItrics",
+  "timeline": [
+   {
+    "period": "Present",
+    "role": "Research Scientist, AItrics"
+   },
+   {
+    "period": "2019 – 2020",
+    "role": "Senior Researcher, Arontier"
+   },
+   {
+    "period": "2018 – 2019",
+    "role": "Postdoc, Chemistry, KAIST"
+   },
+   {
+    "period": "2014 – 2017",
+    "role": "Postdoc, Computational Sciences, Korea Institute for Advanced Study (advisor: Prof. Jooyoung Lee)"
+   },
+   {
+    "period": "2009 – 2014",
+    "role": "Ph.D. Physics, SungKyunKwan University (advisor: Prof. Han-Yong Choi)"
+   },
+   {
+    "period": "2007 – 2009",
+    "role": "M.S. Physics, SungKyunKwan University (advisor: Prof. Han-Yong Choi)"
+   },
+   {
+    "period": "2003 – 2007",
+    "role": "B.S. Physics, SungKyunKwan University"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/제목-없음-1.png",
+  "photo_alt": "제목 없음 1",
+  "links": [],
+  "photo": "/images/people/1-bbc64998.png"
+ },
+ {
+  "id": "wp-2178",
+  "group": "alumni",
+  "name": "Kyung Yup Baek",
+  "name_ko": "백경엽",
+  "topic": "Theoretical investigation on CO2 conversion for highly valuable chemical feedstocks, Reaction dynamics of hydrated biomolecules using MM/QM calculations",
+  "extra_texts": [
+   "Kyung Yup Baek (백경엽)",
+   "Theoretical investigation on CO2 conversion for highly valuable chemical feedstocks, Reaction dynamics of hydrated biomolecules using MM/QM calculations"
+  ],
+  "role": "Postdoc, Chemistry, Chung-Ang Univ. (advisor: Prof. Hye Ran Kho)",
+  "timeline": [
+   {
+    "period": "Present",
+    "role": "Postdoc, Chemistry, Chung-Ang Univ. (advisor: Prof. Hye Ran Kho)"
+   },
+   {
+    "period": "2015 – 2019",
+    "role": "Postdoc, Chemistry, KAIST"
+   },
+   {
+    "period": "2014 – 2015",
+    "role": "Postdoc, Chemistry, Sungkyunkwan Univ. (advisor: Prof. Jin Young Lee)"
+   },
+   {
+    "period": "2004 – 2014",
+    "role": "Ph.D. Chemistry, Seoul National Univ. (advisor: Prof. Seong Keun Kim)"
+   },
+   {
+    "period": "2006 – 2010",
+    "role": "Visiting Researcher, National Taiwan Univ. (advisor: Prof. S. H. Lin and Prof. Y. Fujimura)"
+   },
+   {
+    "period": "2000 – 2002",
+    "role": "M.Sc. Chemistry, Seoul National Univ. (advisor: Prof. Do Yeung Yoon)"
+   },
+   {
+    "period": "1993 – 1999",
+    "role": "B.S. Chemistry, Korea Univ."
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_ce65391ea768496ebe471438136637c7_mv2.png",
+  "photo_alt": "63cd38 ce65391ea768496ebe471438136637c7 mv2",
+  "links": [],
+  "photo": "/images/people/63cd38-ce65391ea768496ebe471438136637c7--4a2956a4.png"
+ },
+ {
+  "id": "wp-2177",
+  "group": "alumni",
+  "name": "Yeonjoon Kim",
+  "name_ko": "김연준",
+  "topic": "Automated prediction of reaction paths, Cheminformatics, Chemical graph theory",
+  "extra_texts": [
+   "Yeonjoon Kim (김연준)",
+   "Automated prediction of reaction paths, Cheminformatics, Chemical graph theory"
+  ],
+  "role": "Assistant Professor, Chemistry, Pukyung National University",
+  "timeline": [
+   {
+    "period": "Present",
+    "role": "Assistant Professor, Chemistry, Pukyung National University"
+   },
+   {
+    "period": "2018 Jun. – 2023 Aug",
+    "role": "Postdoc, National Renewable Energy Lab (NREL), CO, US"
+   },
+   {
+    "period": "2018 Feb. – 2018 Jun.",
+    "role": "Postdoc, KAIST"
+   },
+   {
+    "period": "2008 Feb. – 2012 Feb.",
+    "role": "B.S. Chemistry, KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_7a2219cf59ee4ef7bc4c37d6dd4ef4ee_mv2_d_1536_2048_s_2.jpg",
+  "photo_alt": "63cd38 7a2219cf59ee4ef7bc4c37d6dd4ef4ee mv2 d 1536 2048 s 2",
+  "links": [
+   "https://goo.gl/ysuwAa"
+  ],
+  "photo": "/images/people/63cd38-7a2219cf59ee4ef7bc4c37d6dd4ef4ee--5d21ba70.jpg"
+ },
+ {
+  "id": "wp-2079",
+  "group": "alumni",
+  "name": "Zeehyo Kim",
+  "name_ko": "김지효",
+  "topic": "",
+  "extra_texts": [],
+  "role": "M.Sc. student, GSCT, KAIST (Motion computing laboratory)",
+  "timeline": [
+   {
+    "period": "Present",
+    "role": "M.Sc. student, GSCT, KAIST (Motion computing laboratory)"
+   },
+   {
+    "period": "2016 Mar. – 2018 Feb.",
+    "role": "M.Sc. Chemistry, KAIST (advisor: Prof. Woo Youn Kim)"
+   },
+   {
+    "period": "2011 – 2016",
+    "role": "B.S. Computer (Chemistry, double major), Korea Univ."
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_6989f4bfb634402cb74b47c7ce22b6bf_mv2.png",
+  "photo_alt": "63cd38 6989f4bfb634402cb74b47c7ce22b6bf mv2",
+  "links": [],
+  "photo": "/images/people/63cd38-6989f4bfb634402cb74b47c7ce22b6bf--88ec8b73.png"
+ },
+ {
+  "id": "wp-2078",
+  "group": "alumni",
+  "name": "Sunghwan Choi",
+  "name_ko": "최성환",
+  "topic": "",
+  "extra_texts": [],
+  "role": "Assistant Professor, Dept. of Chemistry, Inha University",
+  "timeline": [
+   {
+    "period": "2024 Mar. –",
+    "role": "Assistant Professor, Dept. of Chemistry, Inha University"
+   },
+   {
+    "period": "2017 Sep. – 2024 Feb.",
+    "role": "Senior Researcher, Supercomputing Service Center, KISTI"
+   },
+   {
+    "period": "2012 Feb. – 2017 Aug.",
+    "role": "Ph.D. Chemistry, KAIST (advisor: Prof. Woo Youn Kim)"
+   },
+   {
+    "period": "2016 Jun.- 2016 Aug.",
+    "role": "Visiting student, MANA, NIMS (advisor: Dr. T. Miyajaki)"
+   },
+   {
+    "period": "2015 Apr. – 2016 Mar.",
+    "role": "Visiting student, Supercomputing Service Center, KISTI"
+   },
+   {
+    "period": "2009 – 2012",
+    "role": "B.S. Chemistry, KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_f3bd54acb1e3414da3242ce38742aacb_mv2.jpg",
+  "photo_alt": "63cd38 f3bd54acb1e3414da3242ce38742aacb mv2",
+  "links": [
+   "https://goo.gl/9DVYYr"
+  ],
+  "photo": "/images/people/63cd38-f3bd54acb1e3414da3242ce38742aacb--e0c68d28.jpg"
+ },
+ {
+  "id": "wp-2077",
+  "group": "alumni",
+  "name": "Kwangwoo Hong",
+  "name_ko": "홍광우",
+  "topic": "",
+  "extra_texts": [],
+  "role": "Samsung Display",
+  "timeline": [
+   {
+    "period": "Present",
+    "role": "Samsung Display"
+   },
+   {
+    "period": "2016 – 2022",
+    "role": "IPS Patent Corporation"
+   },
+   {
+    "period": "2011 – 2016",
+    "role": "Ph.D. Chemistry, KAIST (advisor: Prof. Woo Youn Kim)"
+   },
+   {
+    "period": "2007 – 2011",
+    "role": "B.S. Chemistry, KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_936d0db8bbab41a582695e42c069ae8b_mv2.jpg",
+  "photo_alt": "63cd38 936d0db8bbab41a582695e42c069ae8b mv2",
+  "links": [],
+  "photo": "/images/people/63cd38-936d0db8bbab41a582695e42c069ae8b--d17e9669.jpg"
+ },
+ {
+  "id": "wp-2065",
+  "group": "alumni",
+  "name": "Seihwan Ahn",
+  "name_ko": "안세환",
+  "topic": "",
+  "extra_texts": [],
+  "role": "Samsung display",
+  "timeline": [
+   {
+    "period": "Present",
+    "role": "Samsung display"
+   },
+   {
+    "period": "2015 – 2019",
+    "role": "Ph.D. student at Mookie Baik’s group, Department of Chemistry, KAIST"
+   },
+   {
+    "period": "2012 – 2015",
+    "role": "Ph.D. student, Department of Chemistry, KAIST"
+   },
+   {
+    "period": "2006 – 2012",
+    "role": "B.S. Chemistry, KNU"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_09890a7a64514bf297ff5e70d345e78d_mv2.jpg",
+  "photo_alt": "63cd38 09890a7a64514bf297ff5e70d345e78d mv2",
+  "links": [],
+  "photo": "/images/people/63cd38-09890a7a64514bf297ff5e70d345e78d--039c1c91.jpg"
+ },
+ {
+  "id": "wp-2020",
+  "group": "alumni",
+  "name": "Wonho Zhung",
+  "name_ko": "정원호",
+  "topic": "Predicting drug-target interaction using deep learning",
+  "extra_texts": [
+   "Wonho Zhung (정원호)",
+   "Predicting drug-target interaction using deep learning"
+  ],
+  "role": "Researcher, HITS",
+  "timeline": [
+   {
+    "period": "2026",
+    "role": "Researcher, HITS"
+   },
+   {
+    "period": "2020 Sept. –",
+    "role": "Ph.D. student in Chemistry, KAIST"
+   },
+   {
+    "period": "2016 – 2020 Aug.",
+    "role": "B.S. in Chemistry(Biology, double major), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_aa34636e2bb541598d09a703055f6d2f_mv2.jpg",
+  "photo_alt": "63cd38 aa34636e2bb541598d09a703055f6d2f mv2",
+  "links": [
+   "https://scholar.google.com/citations?user=VOCxbAoAAAAJ&hl=ko&oi=ao"
+  ],
+  "photo": "/images/people/63cd38-aa34636e2bb541598d09a703055f6d2f--f55f7e8d.jpg"
+ },
+ {
+  "id": "wp-2019",
+  "group": "alumni",
+  "name": "Yoonsoo Jung",
+  "name_ko": "정윤수",
+  "topic": "",
+  "extra_texts": [],
+  "role": "Hyosung",
+  "timeline": [
+   {
+    "period": "2023-",
+    "role": "Hyosung"
+   },
+   {
+    "period": "2019 – 2022",
+    "role": "Research associate, KAIST"
+   },
+   {
+    "period": "2013 – 2019",
+    "role": "Researcher, LG Chem."
+   },
+   {
+    "period": "2011 – 2013",
+    "role": "M.Sc. in Material Science & Engineering, Seoul National Univ. (advisor : Prof. Cheol Seong Hwang)"
+   },
+   {
+    "period": "2005 – 2011",
+    "role": "B.S. in Material Science & Engineering, Seoul National Univ."
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_24d9c51f0ed248c09b04a59a8b707595_mv2.jpg",
+  "photo_alt": "63cd38 24d9c51f0ed248c09b04a59a8b707595 mv2",
+  "links": [],
+  "photo": "/images/people/63cd38-24d9c51f0ed248c09b04a59a8b707595--6c94a7a6.jpg"
+ },
+ {
+  "id": "wp-2018",
+  "group": "alumni",
+  "name": "Seonghwan Kim",
+  "name_ko": "김성환",
+  "topic": "Algorithms and Machine learning for elucidating reaction network",
+  "extra_texts": [
+   "Seonghwan Kim (김성환)",
+   "Algorithms and Machine learning for elucidating reaction network"
+  ],
+  "role": "Postdoc. AI-CRED",
+  "timeline": [
+   {
+    "period": "2025",
+    "role": "Postdoc. AI-CRED"
+   },
+   {
+    "period": "2019 Sept. –",
+    "role": "Ph.D. student in Chemistry, KAIST"
+   },
+   {
+    "period": "2013 – 2019",
+    "role": "B.S. in Chemical and Biomolecular Engineering (Mathematics, double major), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_d778a16dae6042eaa76da45bba983cc0_mv2.jpg",
+  "photo_alt": "63cd38 d778a16dae6042eaa76da45bba983cc0 mv2",
+  "links": [
+   "https://scholar.google.com/citations?user=qrUHQ90AAAAJ&hl=ko&sortby=pubdate"
+  ],
+  "photo": "/images/people/63cd38-d778a16dae6042eaa76da45bba983cc0--5cae8b23.jpg"
+ },
+ {
+  "id": "wp-2016",
+  "group": "alumni",
+  "name": "Jeheon Woo",
+  "name_ko": "우제헌",
+  "topic": "Density functional theory, AI for science",
+  "extra_texts": [
+   "Jeheon Woo (우제헌)",
+   "Density functional theory, AI for science"
+  ],
+  "role": "Postdoc., KISTI",
+  "timeline": [
+   {
+    "period": "2025-",
+    "role": "Postdoc., KISTI"
+   },
+   {
+    "period": "2019 – 2025",
+    "role": "Ph.D. in Chemistry, KAIST"
+   },
+   {
+    "period": "2015 – 2019",
+    "role": "B.S. Chemistry (Physics, double major), HYU"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_108264296edd4a40979684c75d96fee4_mv2.jpg",
+  "photo_alt": "63cd38 108264296edd4a40979684c75d96fee4 mv2",
+  "links": [
+   "https://scholar.google.com/citations?user=9conLs4AAAAJ&hl=ko&oi=ao"
+  ],
+  "photo": "/images/people/63cd38-108264296edd4a40979684c75d96fee4--9a7ed32a.jpg"
+ },
+ {
+  "id": "wp-2014",
+  "group": "alumni",
+  "name": "YongJun Kim",
+  "name_ko": "김용준",
+  "topic": "Catalyst design, Development of Computer Software for DFT.",
+  "extra_texts": [
+   "YongJun Kim (김용준)",
+   "Catalyst design, Development of Computer Software for DFT."
+  ],
+  "role": "Ph.D. in Chemistry, KAIST",
+  "timeline": [
+   {
+    "period": "2025",
+    "role": "Ph.D. in Chemistry, KAIST"
+   },
+   {
+    "period": "2019 –",
+    "role": "Ph.D. student in Chemistry, KAIST"
+   },
+   {
+    "period": "2014 – 2019",
+    "role": "B.S. in Chemistry, KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_65b2e285f10344ac84f2a3ade85316a0_mv2.jpg",
+  "photo_alt": "63cd38 65b2e285f10344ac84f2a3ade85316a0 mv2",
+  "links": [],
+  "photo": "/images/people/63cd38-65b2e285f10344ac84f2a3ade85316a0--a99e3548.jpg"
+ },
+ {
+  "id": "wp-2012",
+  "group": "alumni",
+  "name": "Hyeonsu Kim",
+  "name_ko": "김현수",
+  "topic": "Catalyst design, Development of Computer Software for DFT.",
+  "extra_texts": [
+   "Hyeonsu Kim (김현수)",
+   "Catalyst design, Development of Computer Software for DFT."
+  ],
+  "role": "Senior research scientist, Samsung SDI",
+  "timeline": [
+   {
+    "period": "2024 03. –",
+    "role": "Senior research scientist, Samsung SDI"
+   },
+   {
+    "period": "2018 – 2024 03.",
+    "role": "Ph.D. student in Chemistry, KAIST"
+   },
+   {
+    "period": "2013 – 2018",
+    "role": "B.S. in Chemistry, KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_12c2f6230c1046059e9218da9d86778d_mv2.png",
+  "photo_alt": "63cd38 12c2f6230c1046059e9218da9d86778d mv2",
+  "links": [],
+  "photo": "/images/people/63cd38-12c2f6230c1046059e9218da9d86778d--bd91e35f.png"
+ },
+ {
+  "id": "wp-2000",
+  "group": "alumni",
+  "name": "Sungwoo Kang",
+  "name_ko": "강성우",
+  "topic": "Quantum Embedding Theory",
+  "extra_texts": [
+   "Sungwoo Kang (강성우)",
+   "Quantum Embedding Theory"
+  ],
+  "role": "Samsung Electronics",
+  "timeline": [
+   {
+    "period": "Present",
+    "role": "Samsung Electronics"
+   },
+   {
+    "period": "2020 Sept. – 2022 Oct.",
+    "role": "Postdoc, Departement of Chemistry, Chemistry, KAIST"
+   },
+   {
+    "period": "2015 – 2020 Aug.",
+    "role": "Ph.D. student in Chemistry, KAIST"
+   },
+   {
+    "period": "2010 – 2015",
+    "role": "B.S. Chemistry (Physics, double major), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_3deadac878dd48349379ab925e25ecd3_mv2.jpg",
+  "photo_alt": "63cd38 3deadac878dd48349379ab925e25ecd3 mv2",
+  "links": [],
+  "photo": "/images/people/63cd38-3deadac878dd48349379ab925e25ecd3--cee16eba.jpg"
+ },
+ {
+  "id": "wp-1894",
+  "group": "alumni",
+  "name": "Jaewook Kim",
+  "name_ko": "김재욱",
+  "topic": "Self-interaction correction, Excited-state calculation, Organic electronic material design.",
+  "extra_texts": [
+   "Jaewook Kim (김재욱)",
+   "Self-interaction correction, Excited-state calculation, Organic electronic material design."
+  ],
+  "role": "Senior Researcher, KISTI",
+  "timeline": [
+   {
+    "period": "2023 – Present",
+    "role": "Senior Researcher, KISTI"
+   },
+   {
+    "period": "2019 – 2023.Aug",
+    "role": "Present Postdoc, Departement of Chemistry, Chemistry, KAIST"
+   },
+   {
+    "period": "2018",
+    "role": "Visiting student, Departement of Chemistry, Duke University (Advisor: Weitao Yang)"
+   },
+   {
+    "period": "2013 – 2019",
+    "role": "Ph.D. in Chemistry, KAIST (Advisor: Woo Youn Kim)"
+   },
+   {
+    "period": "2009 – 2013",
+    "role": "B.S. Chemistry (Physics, double major), KAIST"
+   }
+  ],
+  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_d1aea5c5e6ee4ba988c7ddcb68238113_mv2.jpg",
+  "photo_alt": "63cd38 d1aea5c5e6ee4ba988c7ddcb68238113 mv2",
+  "links": [
+   "https://goo.gl/ieCsti"
+  ],
+  "photo": "/images/people/63cd38-d1aea5c5e6ee4ba988c7ddcb68238113--71f89740.jpg"
+ }
 ]

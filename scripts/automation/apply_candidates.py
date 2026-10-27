@@ -48,7 +48,7 @@ def apply_publications(cands, pubs):
         status = "preprint" if c.get("is_preprint") else "published"
         numbers = [p.get("number") or 0 for p in pubs if p.get("status") == status]
         entry = {
-            "id": f"openalex-{(c.get('id') or norm_title(c.get('title'))[:40])}".replace("https://openalex.org/", ""),
+            "id": f"openalex-{(c.get('openalex_id') or c.get('id') or norm_title(c.get('title'))[:40])}".replace("https://openalex.org/", ""),
             "number": (max(numbers) if numbers else 0) + 1,
             "status": status,
             "title": c.get("title") or "",

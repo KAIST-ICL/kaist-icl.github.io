@@ -8,7 +8,8 @@
       "Yeonchoo Cho, Seung Kyu Min, Ju Young Lee, Woo Youn Kim, and Kwang S Kim",
       "Practical Aspects of Computational Chemistry I pp 319-346"
     ],
-    "year": 2021
+    "year": 2021,
+    "doi": "10.1007/978-94-007-0919-5_11"
   },
   {
     "id": "wp-1715",
@@ -16,9 +17,10 @@
     "title": "Molecular Spintronics",
     "url": null,
     "details": [
-      "​Woo Youn Kim & Kwang S. Kim",
+      "Woo Youn Kim & Kwang S. Kim",
       "“Computational Methods for Large Systems: Electronic Structure Approaches for Biotechnology and Nanotechnology”, edited by Jeffery R. Reimers, John Wiley & Sons, Inc., Hoboken, NJ, USA. 2011."
     ],
-    "year": 2011
+    "year": 2011,
+    "doi": null
   }
 ]

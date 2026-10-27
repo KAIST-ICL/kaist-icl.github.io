@@ -32,3 +32,7 @@ npm install
 npm run dev      # http://localhost:4321
 npm run build    # output in dist/
 ```
+
+## Private preview build
+
+`PREVIEW_BASE=/some-slug npm run build` builds the site under a sub-path for the private preview server. Preview builds also render a small "design options" panel (accent colour, heading typeface) in the bottom-right corner; production builds (no `PREVIEW_BASE`) omit it.

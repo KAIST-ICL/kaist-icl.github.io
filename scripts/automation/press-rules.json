@@ -1,0 +1,194 @@
+{
+  "version": "1",
+  "updated": "2026-10-27",
+  "notes": "Rules for building the KAIST Intelligent Chemistry Lab press list from Google News RSS. Edit this file, not fetch_press.py.",
+
+  "http": {
+    "user_agent": "kaist-icl-website-bot",
+    "max_requests": 50,
+    "sleep_seconds": 1.2,
+    "timeout_seconds": 25
+  },
+
+  "queries": [
+    {"key": "ko1", "q": "\"김우연\" KAIST 화학",        "locale": "hl=ko&gl=KR&ceid=KR:ko"},
+    {"key": "ko2", "q": "\"김우연 교수\" KAIST",          "locale": "hl=ko&gl=KR&ceid=KR:ko"},
+    {"key": "ko3", "q": "KAIST 화학과 김우연 교수",        "locale": "hl=ko&gl=KR&ceid=KR:ko"},
+    {"key": "en1", "q": "\"Woo Youn Kim\" KAIST",          "locale": "hl=en-US&gl=US&ceid=US:en"},
+    {"key": "en2", "q": "\"Intelligent Chemistry Lab\" KAIST", "locale": "hl=en-US&gl=US&ceid=US:en"}
+  ],
+
+  "deny_domains": {
+    "nature.com": "journal page",
+    "science.org": "journal page",
+    "sciencemag.org": "journal page",
+    "acs.org": "journal page",
+    "pubs.acs.org": "journal page",
+    "rsc.org": "journal page",
+    "pubs.rsc.org": "journal page",
+    "wiley.com": "journal page",
+    "onlinelibrary.wiley.com": "journal page",
+    "advanced.onlinelibrary.wiley.com": "journal page",
+    "springer.com": "journal page",
+    "link.springer.com": "journal page",
+    "sciencedirect.com": "journal page",
+    "cell.com": "journal page",
+    "pnas.org": "journal page",
+    "aip.org": "journal page",
+    "pubs.aip.org": "journal page",
+    "iop.org": "journal page",
+    "mdpi.com": "journal page",
+    "frontiersin.org": "journal page",
+    "arxiv.org": "preprint server",
+    "biorxiv.org": "preprint server",
+    "chemrxiv.org": "preprint server",
+    "medrxiv.org": "preprint server",
+    "openreview.net": "conference review site",
+    "proceedings.mlr.press": "conference proceedings",
+    "proceedings.neurips.cc": "conference proceedings",
+    "pubmed.ncbi.nlm.nih.gov": "bibliographic database",
+    "ncbi.nlm.nih.gov": "bibliographic database",
+    "semanticscholar.org": "bibliographic database",
+    "researchgate.net": "bibliographic database",
+    "x-mol.com": "paper aggregator",
+    "scholar.google.com": "paper aggregator",
+    "news.google.com": "aggregator",
+    "eventbrite.com": "event listing",
+    "meetup.com": "event listing",
+    "linkedin.com": "job/profile listing",
+    "jobkorea.co.kr": "job listing",
+    "saramin.co.kr": "job listing",
+    "indeed.com": "job listing",
+    "kacta.or.kr": "professional-association member webzine, not a news outlet (carries wire reprints)"
+  },
+
+  "allow_domains": [
+    "yna.co.kr", "etnews.com", "zdnet.co.kr", "mk.co.kr", "hani.co.kr",
+    "heraldcorp.com", "edaily.co.kr", "dongascience.com", "sciencetimes.co.kr",
+    "hellodd.com", "aitimes.com", "aitimes.kr", "technologyreview.kr",
+    "biotimes.co.kr", "biospectator.com", "koreahealthlog.com", "medigatenews.com",
+    "hitnews.co.kr", "mdon.co.kr", "kyosu.net", "unipress.co.kr",
+    "lecturernews.com", "e-patentnews.com", "jeonmae.co.kr", "ccdailynews.com",
+    "gocj.net", "worktoday.co.kr", "tjb.co.kr", "bbsi.co.kr",
+    "phys.org", "eurekalert.org", "sciencedaily.com", "kaist.ac.kr",
+    "chosun.com", "joongang.co.kr", "donga.com", "hankyung.com", "khan.co.kr",
+    "kbs.co.kr", "mbc.co.kr", "sbs.co.kr", "ytn.co.kr", "news1.kr", "newsis.com"
+  ],
+
+  "require": {
+    "institution_any": ["KAIST", "카이스트", "한국과학기술원", "Korea Advanced Institute"],
+    "topic_any": [
+      "화학", "분자", "신약", "약물", "단백질", "소재", "신소재", "촉매", "OLED",
+      "인공지능", "AI", "머신러닝", "딥러닝", "생성형", "생성 AI", "알파폴드",
+      "폴드", "리간드", "효소", "결합", "양자", "챗GPT", "바이오",
+      "chemistry", "chemical", "molecul", "drug", "protein", "material",
+      "catalys", "reaction", "atom", "artificial intelligence", "machine learning",
+      "deep learning", "generative", "alphafold", "ligand", "quantum"
+    ],
+    "inherit_from_story_cluster": true,
+    "comment": "An item passes when its own title+snippet contain an institution term and a topic term, or when another item in the same story cluster does. Cluster inheritance exists because wire reprints often drop 'KAIST' from the headline; the institution gate is what keeps out articles about other people named 김우연."
+  },
+
+  "kinds": {
+    "press_release_domains": ["eurekalert.org", "kaist.ac.kr", "alphagalileo.org"],
+    "interview_title_any": ["인터뷰", "[인터뷰]", "interview", "를 만나다", "일문일답"],
+    "column_title_any": ["[칼럼]", "[기고]", "[시론]", "[오피니언]", "[미래의료]", "opinion", "column"],
+    "default": "news"
+  },
+
+  "outlet_names": {
+    "dongascience.com": "동아사이언스",
+    "edaily.co.kr": "이데일리",
+    "tjb.co.kr": "TJB",
+    "bbsi.co.kr": "BBS불교방송",
+    "medigatenews.com": "메디게이트뉴스",
+    "mdon.co.kr": "eMD Medical News"
+  },
+
+  "outlet_slugs": {
+    "technologyreview.kr": "technologyreview-kr",
+    "aitimes.kr": "aitimes-kr",
+    "phys.org": "phys-org",
+    "heraldcorp.com": "heraldcorp",
+    "medigatenews.com": "medigatenews",
+    "bbsi.co.kr": "bbsi"
+  },
+
+  "stories": [
+    {
+      "key": "2026-08-kfold-release",
+      "from": "2026-08-01", "to": "2026-10-31",
+      "any": ["K-Fold", "K-폴드", "케이폴드", "한국판 알파폴드", "소버린 바이오"],
+      "publication_id": null,
+      "label": "KAIST releases the sovereign bio-AI model K-Fold"
+    },
+    {
+      "key": "2026-02-riemannian-denoising-model",
+      "from": "2026-02-01", "to": "2026-03-31",
+      "any": ["R-DM", "화학 원리", "화학원리", "물리화학 원리", "분자 구조 예측",
+              "가장 안정적인 분자", "분자 설계 새 길", "신물질 개발",
+              "molecular energy", "stable atom arrangement", "Riemannian"],
+      "publication_id": "wp-4271",
+      "label": "Riemannian denoising model for molecular structure optimization"
+    },
+    {
+      "key": "2026-01-blue-oled-molecular-design",
+      "from": "2026-01-01", "to": "2026-02-05",
+      "any": ["청색 OLED", "OLED 수명", "blue OLED"],
+      "publication_id": null,
+      "label": "KISTI-KAIST molecular design for blue-OLED lifetime"
+    },
+    {
+      "key": "2025-11-kfold-project-launch",
+      "from": "2025-11-01", "to": "2025-12-31",
+      "any": ["K-Fold", "K-폴드", "케이폴드", "알파폴드"],
+      "publication_id": null,
+      "label": "KAIST starts development of the next-generation bio-AI model K-Fold"
+    },
+    {
+      "key": "2025-08-bind-drug-design",
+      "from": "2025-08-01", "to": "2025-09-30",
+      "any": ["BInD", "암 표적", "표적 단백질", "표적단백질", "맞춤 약물", "맞춤형 신약",
+              "신약 후보", "약물 후보", "신약 찾아준다", "최적의 신약",
+              "drug candidates for cancer", "cancer-targeting"],
+      "publication_id": "wp-4265",
+      "label": "BInD: AI that designs optimal drug candidates from a target protein structure"
+    },
+    {
+      "key": "2025-05-kaist-korean-llm-platform",
+      "from": "2025-05-01", "to": "2025-06-30",
+      "any": ["한국형 챗GPT", "챗GPT 플랫폼"],
+      "publication_id": null,
+      "label": "KAIST Korean-language LLM platform for diagnosis and drug discovery"
+    },
+    {
+      "key": "2024-04-interaction-guided-drug-design",
+      "from": "2024-04-01", "to": "2024-05-31",
+      "any": ["생성형 AI", "생성 AI", "질병 유발 단백질"],
+      "publication_id": "wp-4227",
+      "label": "3D molecular generative framework for interaction-guided drug design"
+    },
+    {
+      "key": "2022-05-pignet-protein-ligand",
+      "from": "2022-05-01", "to": "2022-06-30",
+      "any": ["단백질-리간드", "리간드", "신약개발 성공확률", "의약품 개발 속도"],
+      "publication_id": "wp-4096",
+      "label": "PIGNet: physics-informed prediction of protein-ligand interactions"
+    },
+    {
+      "key": "2022-03-aidd-center-director",
+      "from": "2022-03-01", "to": "2022-04-30",
+      "any": ["AI신약개발지원센터", "신약개발지원센터장", "AI센터장"],
+      "publication_id": null,
+      "label": "Appointed head of the KPBMA AI drug-development support centre"
+    }
+  ],
+
+  "fallback_story_key": {
+    "stopwords": ["kaist", "카이스트", "교수", "교수팀", "연구팀", "개발", "ai", "개발한다",
+                  "기술", "모델", "나왔다", "등장", "공개", "the", "a", "of", "for", "and",
+                  "with", "to", "in", "on", "that", "new", "develops", "develop"],
+    "tokens": 3,
+    "comment": "Items matching no known story get YYYY-MM plus the first three non-stopword title tokens, so repeat runs produce the same key."
+  }
+}
