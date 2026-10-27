@@ -12,6 +12,8 @@ export default defineConfig({
   site: 'https://wooyoun.kaist.ac.kr',
   base,
   compressHTML: true,
+  // Client-side navigation: prefetch links on hover (nav links on viewport, see Nav.astro).
+  prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
   vite: {
     plugins: [tailwindcss()]
   }

@@ -13,6 +13,7 @@ const key = (p: { title: string; authors: string; venue: string }) => `${p.title
     <p class="eyebrow">Publications</p>
     <h1 class="display mt-3 text-4xl sm:text-5xl md:text-6xl">Papers, preprints, books and patents</h1>
     <p class="mt-5 max-w-2xl text-[17px] leading-7 text-muted">{published.length} peer-reviewed papers and {preprints.length} preprints, newest first.</p>
+    <p class="mt-2 text-sm text-muted"><span class="font-semibold text-ink/80">*</span> corresponding author · <span class="font-semibold text-ink/80">+</span> equal contribution</p>
     <div class="mt-8 flex flex-wrap items-center gap-2" id="pub-controls">
       <button class="tab" data-filter="all" aria-pressed="true">All</button>
       <button class="tab" data-filter="published" aria-pressed="false">Published</button>

@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { ClientRouter } from 'astro:transitions';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 import DesignPanel from '../components/DesignPanel.astro';
@@ -33,8 +34,9 @@ const isPreview = Boolean(process.env.PREVIEW_BASE);
       crossorigin="anonymous"
     />
     <meta name="generator" content={Astro.generator} />
+    <ClientRouter />
     {isPreview && (
-      <script is:inline>
+      <script is:inline data-astro-rerun>
         try {
           const s = JSON.parse(localStorage.getItem('icl-design') || '{}');
           if (s.accent) document.documentElement.dataset.accent = s.accent;

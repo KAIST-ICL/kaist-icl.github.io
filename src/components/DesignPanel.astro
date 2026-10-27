@@ -29,36 +29,48 @@ const accents = [
 <button id="design-toggle" type="button" class="fixed bottom-4 right-4 z-50 hidden rounded-full border border-line bg-white/95 px-3 py-1.5 text-xs font-medium shadow-lg backdrop-blur">Design options</button>
 
 <script>
-  const root = document.documentElement;
-  const panel = document.getElementById('design-panel');
-  const toggle = document.getElementById('design-toggle');
   const KEY = 'icl-design';
-  const state: Record<string, string> = { accent: root.dataset.accent || 'teal', display: root.dataset.display || 'serif' };
-  const paint = () => {
+  const saved = (): Record<string, string> => {
+    try {
+      return JSON.parse(localStorage.getItem(KEY) || '{}');
+    } catch {
+      return {};
+    }
+  };
+  // The panel and the <html> attributes are replaced on every client-side navigation: re-apply and re-bind.
+  document.addEventListener('astro:page-load', () => {
+    const root = document.documentElement;
+    const panel = document.getElementById('design-panel');
+    const toggle = document.getElementById('design-toggle');
+    const state: Record<string, string> = { accent: 'teal', display: 'serif', ...saved() };
+    root.dataset.accent = state.accent;
+    root.dataset.display = state.display;
+    const paint = () => {
+      panel?.querySelectorAll<HTMLElement>('[data-group]').forEach((g) => {
+        const group = g.dataset.group ?? '';
+        g.querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.value === state[group])));
+      });
+    };
     panel?.querySelectorAll<HTMLElement>('[data-group]').forEach((g) => {
       const group = g.dataset.group ?? '';
-      g.querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.value === state[group])));
+      g.querySelectorAll<HTMLButtonElement>('button').forEach((b) =>
+        b.addEventListener('click', () => {
+          state[group] = b.dataset.value ?? '';
+          root.dataset[group] = state[group];
+          localStorage.setItem(KEY, JSON.stringify(state));
+          document.dispatchEvent(new CustomEvent('design:change'));
+          paint();
+        }),
+      );
     });
-  };
-  panel?.querySelectorAll<HTMLElement>('[data-group]').forEach((g) => {
-    const group = g.dataset.group ?? '';
-    g.querySelectorAll<HTMLButtonElement>('button').forEach((b) =>
-      b.addEventListener('click', () => {
-        state[group] = b.dataset.value ?? '';
-        root.dataset[group] = state[group];
-        localStorage.setItem(KEY, JSON.stringify(state));
-        document.dispatchEvent(new CustomEvent('design:change'));
-        paint();
-      }),
-    );
+    const setOpen = (open: boolean) => {
+      panel?.classList.toggle('hidden', !open);
+      toggle?.classList.toggle('hidden', open);
+    };
+    document.getElementById('design-hide')?.addEventListener('click', () => setOpen(false));
+    toggle?.addEventListener('click', () => setOpen(true));
+    // Phones: start collapsed so the panel does not cover the page.
+    setOpen(window.innerWidth >= 640);
+    paint();
   });
-  const setOpen = (open: boolean) => {
-    panel?.classList.toggle('hidden', !open);
-    toggle?.classList.toggle('hidden', open);
-  };
-  document.getElementById('design-hide')?.addEventListener('click', () => setOpen(false));
-  toggle?.addEventListener('click', () => setOpen(true));
-  // Phones: start collapsed so the panel does not cover the page.
-  setOpen(window.innerWidth >= 640);
-  paint();
 </script>

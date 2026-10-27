@@ -8,8 +8,11 @@
 </div>
 
 <script>
-  const canvas = document.getElementById('hero-canvas') as HTMLCanvasElement | null;
-  if (canvas) {
+  // Runs on every client-side navigation; the canvas only exists on the home page.
+  const init = () => {
+    const canvas = document.getElementById('hero-canvas') as HTMLCanvasElement | null;
+    if (!canvas || canvas.dataset.ready) return;
+    canvas.dataset.ready = '1';
     const ctx = canvas.getContext('2d')!;
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     // Deterministic pseudo-random numbers keep the composition stable between loads.
@@ -87,6 +90,7 @@
       }
     };
     const step = () => {
+      if (!canvas.isConnected) return; // navigated away: stop this loop
       for (const n of nodes) {
         n.x += n.vx;
         n.y += n.vy;
@@ -109,8 +113,10 @@
     draw();
     if (!reduce) requestAnimationFrame(step);
     document.addEventListener('design:change', () => {
+      if (!canvas.isConnected) return;
       refreshColors();
       draw();
     });
-  }
+  };
+  document.addEventListener('astro:page-load', init);
 </script>

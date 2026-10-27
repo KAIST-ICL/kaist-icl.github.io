@@ -17,12 +17,12 @@
    },
    {
     "type": "image",
-    "src": "/images/pages/layer-16-c22a96f4.png",
+    "src": "/images/pages/layer-16-c22a96f4.webp",
     "alt": "layer 16"
    },
    {
     "type": "image",
-    "src": "/images/pages/01-d71abe99.png",
+    "src": "/images/pages/01-d71abe99.webp",
     "alt": "01"
    },
    {
@@ -66,7 +66,7 @@
    },
    {
     "type": "image",
-    "src": "/images/pages/1-087dedc7.png",
+    "src": "/images/pages/1-087dedc7.webp",
     "alt": "그림1"
    },
    {
@@ -91,7 +91,7 @@
    },
    {
     "type": "image",
-    "src": "/images/pages/reaction-prediction-4fa9225d.png",
+    "src": "/images/pages/reaction-prediction-4fa9225d.webp",
     "alt": "Reaction prediction"
    },
    {
@@ -104,16 +104,12 @@
    },
    {
     "type": "image",
-    "src": "/images/pages/synthesis-planning2-e1624952978803-e984c8ed.png",
+    "src": "/images/pages/synthesis-planning2-e1624952978803-e984c8ed.webp",
     "alt": "synthesis planning2 e1624952978803"
    },
    {
     "type": "text",
     "html": "<p>One of the main goals of chemistry is to synthesize desired molecules. For such synthesis, planning synthetic pathway is essential which often takes a lot of effort requiring knowledge of chemistry. To reduce such efforts in synthetic chemistry, our team is currently developing a CASP (Computer-Aided Synthesis Planning) for automated synthesis planning.<br>We are adopting machine learning technique to train neural networks to learn chemical knowledge from reported reaction database, searching synthetic pathways quickly and efficiently.</p>"
-   },
-   {
-    "type": "text",
-    "html": "<p>Requirements for Joining our Team</p>"
    },
    {
     "type": "text",
@@ -152,10 +148,6 @@
    },
    {
     "type": "text",
-    "html": "Main Goals"
-   },
-   {
-    "type": "text",
     "html": "<p>Former Developers</p>"
    },
    {
@@ -176,7 +168,7 @@
    },
    {
     "type": "image",
-    "src": "/images/pages/1-44dfc005.jpg",
+    "src": "/images/pages/1-44dfc005.webp",
     "alt": "1"
    },
    {
@@ -189,7 +181,7 @@
    },
    {
     "type": "image",
-    "src": "/images/pages/2-4d19f2a6.jpg",
+    "src": "/images/pages/2-4d19f2a6.webp",
     "alt": "2"
    },
    {
@@ -221,7 +213,7 @@
    },
    {
     "type": "image",
-    "src": "/images/pages/oled-ed98dfb3.png",
+    "src": "/images/pages/oled-ed98dfb3.webp",
     "alt": "OLED 팀"
    },
    {
@@ -252,12 +244,12 @@
    },
    {
     "type": "image",
-    "src": "/images/pages/01-d71abe99.png",
+    "src": "/images/pages/01-d71abe99.webp",
     "alt": "01"
    },
    {
     "type": "image",
-    "src": "/images/pages/03-31ee01e1.png",
+    "src": "/images/pages/03-31ee01e1.webp",
     "alt": "03"
    },
    {
@@ -266,7 +258,7 @@
    },
    {
     "type": "image",
-    "src": "/images/pages/03-31ee01e1.png",
+    "src": "/images/pages/03-31ee01e1.webp",
     "alt": "03"
    },
    {

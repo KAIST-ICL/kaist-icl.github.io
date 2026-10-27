@@ -36,7 +36,8 @@ export function excerpt(html: string, max = 200): string {
 /** Short text blocks without sentence punctuation read as sub-headings in the migrated pages. */
 export function looksLikeHeading(html: string): boolean {
   const text = stripHtml(html);
-  return text.length > 0 && text.length <= 70 && !/[.!?。]\s*$/.test(text) && !/<a /.test(html);
+  // Short, no sentence end, no link, and not a comma-separated list (for example a line of names).
+  return text.length > 0 && text.length <= 70 && !/[.!?。]\s*$/.test(text) && !/<a /.test(html) && !/,/.test(text);
 }
 
 export function formatDate(iso: string): string {
