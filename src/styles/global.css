@@ -82,6 +82,12 @@ body {
 .topic-art svg {
   @apply h-full w-full;
 }
+.topic-art-wide {
+  @apply aspect-[16/7] rounded-3xl border border-line p-8 sm:aspect-[21/8];
+}
+.topic-art-wide svg {
+  @apply h-full w-auto max-w-full;
+}
 
 .story-lead::first-letter {
   @apply float-left pr-2 font-display;

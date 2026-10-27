@@ -2,8 +2,9 @@
 // Abstract illustrations for the three research topics (reaction coordinate, ligand in a pocket, lattice).
 interface Props {
   kind: string;
+  wide?: boolean;
 }
-const { kind } = Astro.props;
+const { kind, wide = false } = Astro.props;
 
 // Lattice for the materials card: a staggered grid with bonds to the right and down neighbours.
 const cols = 7;
@@ -26,7 +27,7 @@ lattice.forEach((n, i) => {
 const highlighted = new Set([9, 10, 16, 17]);
 ---
 
-<div class="topic-art" aria-hidden="true">
+<div class:list={['topic-art', wide && 'topic-art-wide']} aria-hidden="true">
   {kind === 'reaction' && (
     <svg viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <path d="M40 150 H 236" opacity=".3" />

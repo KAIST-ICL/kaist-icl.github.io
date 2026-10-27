@@ -11,8 +11,8 @@ Static site for the Intelligent Chemistry Lab (Department of Chemistry, KAIST), 
 | Members | `src/data/people.json` | professor first; `group` is `current` or `alumni`; photos in `public/images/people/` |
 | News & memories | `src/data/news.json` | `blocks` of text/image; photos in `public/images/news/` |
 | Press coverage | `src/data/press.json` | one entry per article |
-| Research/story/join pages | `src/data/pages.json` | block content migrated from the old site |
-| Lab name, address, nav | `src/data/site.json` | |
+| Research and story pages | `src/data/pages.json` | block content migrated from the old site |
+| Lab name, address, nav, join-us lead sentence | `src/data/site.json` | |
 
 Edit on GitHub (or locally), open a pull request, merge: the site rebuilds automatically.
 

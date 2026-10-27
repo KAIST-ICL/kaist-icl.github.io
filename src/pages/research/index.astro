@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import TopicArt from '../../components/TopicArt.astro';
 import { topics, pageBySlug, url } from '../../lib/site';
 import type { Block } from '../../lib/site';
 const page = pageBySlug('our-research-topics');
@@ -16,7 +17,7 @@ const intro = ((page?.blocks ?? []) as Block[]).filter((b): b is Extract<Block, 
     <div class="grid gap-6 md:grid-cols-3">
       {topics.map((t, i) => (
         <a href={url(`/research/${t.slug}/`)} class="card group flex flex-col overflow-hidden">
-          {t.hero ? <img src={url(t.hero)} alt="" loading="lazy" class="aspect-[16/10] w-full object-cover" /> : <div class="aspect-[16/10] bg-accent-soft" />}
+          <TopicArt kind={t.slug} />
           <div class="flex flex-1 flex-col p-6">
             <p class="text-xs font-semibold tabular-nums text-muted">0{i + 1}</p>
             <h2 class="mt-2 text-xl font-semibold tracking-tight group-hover:text-accent">{t.title}</h2>

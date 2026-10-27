@@ -53,11 +53,6 @@
     "is_title": true
    },
    {
-    "type": "image",
-    "src": "/images/pages/20210506-150439-f43acb5b.png",
-    "alt": "20210506 150439"
-   },
-   {
     "type": "text",
     "html": "ACE (Advanced Computational Engine) Team"
    },
@@ -140,11 +135,6 @@
     "is_title": true
    },
    {
-    "type": "image",
-    "src": "/images/pages/20210506-150439-f43acb5b.png",
-    "alt": "20210506 150439"
-   },
-   {
     "type": "text",
     "html": "ACE (Advanced Computational Engine) Team"
    },
@@ -218,11 +208,6 @@
     "is_title": true
    },
    {
-    "type": "image",
-    "src": "/images/pages/20210506-150439-f43acb5b.png",
-    "alt": "20210506 150439"
-   },
-   {
     "type": "text",
     "html": "ACE (Advanced Computational Engine) Team"
    },
@@ -254,21 +239,6 @@
    {
     "type": "text",
     "html": "Understanding properties of novel materials using computational chemistry and machine learning methods.<br>Development of computer-aided design method of new materials by optimizing the desirable properties."
-   }
-  ]
- },
- {
-  "slug": "future",
-  "title": "Future",
-  "blocks": [
-   {
-    "type": "image",
-    "src": "/images/pages/logo-03-83bfbf2b.svg",
-    "alt": "logo 03"
-   },
-   {
-    "type": "text",
-    "html": "Chemical reactions are complex multiscale phenomena. Quantum mechanics dictates microscopic changes, while kinetics and thermodynamics govern macroscopic changes. This high complexity prohibits prediction of chemical reactions via direct simulations. Here, we develop intelligent simulation tools powered by AI and use them to predict chemical reactions."
    }
   ]
  },

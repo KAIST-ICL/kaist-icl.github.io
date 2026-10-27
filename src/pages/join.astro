@@ -1,19 +1,23 @@
 ---
 import Base from '../layouts/Base.astro';
-import Blocks from '../components/Blocks.astro';
-import { pageBySlug, site } from '../lib/site';
-import type { Block } from '../lib/site';
-const page = pageBySlug('future');
-const blocks = (page?.blocks ?? []) as Block[];
+import { site, url } from '../lib/site';
 ---
 
 <Base title="Join us">
   <section class="container-x pt-16 sm:pt-24">
     <p class="eyebrow">Join us</p>
-    <h1 class="display mt-3 max-w-3xl text-4xl sm:text-5xl md:text-6xl">{page?.title ?? 'Join the lab'}</h1>
+    <h1 class="display mt-3 max-w-3xl text-4xl sm:text-5xl md:text-6xl">Join the lab</h1>
+    <p class="mt-6 max-w-2xl text-lg leading-8 text-muted sm:text-xl sm:leading-9">{site.join_lead}</p>
   </section>
   <section class="container-x grid gap-12 py-16 lg:grid-cols-[minmax(0,1fr)_300px]">
-    <Blocks blocks={blocks} />
+    <div class="max-w-3xl">
+      <p class="eyebrow">Before you write to us</p>
+      <ul class="mt-4 divide-y divide-line border-y border-line">
+        <li><a class="link-arrow flex py-4 font-medium hover:text-accent" href={url('/research/')}>What we work on</a></li>
+        <li><a class="link-arrow flex py-4 font-medium hover:text-accent" href={url('/publications/')}>Recent papers and preprints</a></li>
+        <li><a class="link-arrow flex py-4 font-medium hover:text-accent" href={url('/people/')}>Who is in the lab</a></li>
+      </ul>
+    </div>
     <aside class="card h-fit p-6 lg:sticky lg:top-24">
       <p class="eyebrow">Contact</p>
       <p class="mt-3 text-sm leading-6">{site.address}</p>
