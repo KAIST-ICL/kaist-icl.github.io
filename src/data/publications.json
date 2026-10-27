@@ -1,5 +1,44 @@
 [
   {
+    "id": "openalex-W4413196097",
+    "number": 61,
+    "status": "preprint",
+    "title": "Synthesis of 3-dehydroxy-5-epi-collinoketone and its cognitive benefits by reducing aggregates of amyloid-β and tau",
+    "authors": "Seongrok Heo, Minhae Cha, Wonho Zhung, Sirisuk Keereewan, Soljee Yoon, Jimin Kim, Illhwan Cho, Suhyun Ye, Jae-Kyung Heo, Hayoung Hwang, Woo Youn Kim, Young Soo Kim, Sunkyu Han",
+    "venue": "ChemRxiv",
+    "year": 2025,
+    "url": "https://doi.org/10.26434/chemrxiv-2025-cqswq",
+    "extra": "",
+    "wp_date": "2026-10-27",
+    "doi": "10.26434/chemrxiv-2025-cqswq"
+  },
+  {
+    "id": "openalex-W4416389337",
+    "number": 60,
+    "status": "preprint",
+    "title": "A Comprehensive Dataset of Chemical Reactions Covering Second and Third Row Elements with Million-Scale Quantum Calculations",
+    "authors": "Kyung-Hoon Lee, Sungwoo Kang, Beomgyu Kang, Won‐Joon Son, Seungmin Lee, Dae Sin Kim, Woo Youn Kim",
+    "venue": "ChemRxiv",
+    "year": 2025,
+    "url": "https://doi.org/10.26434/chemrxiv-2025-bh42x",
+    "extra": "",
+    "wp_date": "2026-10-27",
+    "doi": "10.26434/chemrxiv-2025-bh42x"
+  },
+  {
+    "id": "openalex-W7211936314",
+    "number": 59,
+    "status": "preprint",
+    "title": "AtlasFold: Protein structure prediction with metagenomic-scale language models",
+    "authors": "Seonghwan Seo, Hyeongwoo Kim, Seokhyun Moon, Woo Youn Kim, Team KAIST",
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "year": 2026,
+    "url": "https://doi.org/10.64898/2026.09.04.749352",
+    "extra": "",
+    "wp_date": "2026-10-27",
+    "doi": "10.64898/2026.09.04.749352"
+  },
+  {
     "id": "wp-4355",
     "number": 111,
     "status": "published",
