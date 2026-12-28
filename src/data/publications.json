@@ -1,5 +1,31 @@
 [
   {
+    "id": "openalex-W7220937369",
+    "number": 63,
+    "status": "preprint",
+    "title": "Synthesis-aware generative design in trillion-scale chemical spaces for automated drug discovery",
+    "authors": "Seonghwan Seo, Yulseung Sung, Sang-Yeon Hwang, Mincheol Kang, JoonSeong Lee, Samuele Bordi, Luka Raguž, Jihye Choi, Daniil Melnichenko, Wan Namkung, Sehan Lee, Jaechang Lim, Benedikt M. Wanner, Jung Min Han, Woo Youn Kim",
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "year": 2026,
+    "url": "https://doi.org/10.64898/2026.10.01.755933",
+    "extra": "",
+    "wp_date": "2026-12-28",
+    "doi": "10.64898/2026.10.01.755933"
+  },
+  {
+    "id": "openalex-W7133201599",
+    "number": 62,
+    "status": "preprint",
+    "title": "Author response for \"Harnessing Generative AI for Efficient Organic Materials Discovery in Low-Data Regimes\"",
+    "authors": "Jun Hyeong Kim, Kyunghoon Lee, Hyeonsu Kim, Minsoo Kang, Suk-Ku Chang, Yinglan Jin, Dongwook Kim, Woo Youn Kim",
+    "venue": "Publons reviews and discussion",
+    "year": 2026,
+    "url": "https://doi.org/10.1039/d5dd00463b/v2/response1",
+    "extra": "",
+    "wp_date": "2026-12-28",
+    "doi": "10.1039/d5dd00463b/v2/response1"
+  },
+  {
     "id": "openalex-W4413196097",
     "number": 61,
     "status": "preprint",
