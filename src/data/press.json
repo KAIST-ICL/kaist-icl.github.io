@@ -216,6 +216,18 @@
     "kind": "news"
   },
   {
+    "id": "2026-02-10-dailian",
+    "title": "KAIST, AI 모델 ‘리만 확산 모델’ 개발",
+    "outlet": "데일리안",
+    "date": "2026-02-10",
+    "url": "https://www.dailian.co.kr/news/view/1608754/KAIST-AI-%EB%AA%A8%EB%8D%B8-%E2%80%98%EB%A6%AC-%ED%99%95%EC%82%B0-%EB%AA%A8%EB%8D%B8-2026",
+    "lang": "ko",
+    "story_key": "2026-02-리만-확산-리만",
+    "summary": "KAIST, AI 모델 ‘리만 확산 모델’ 개발",
+    "related_publication_id": null,
+    "kind": "news"
+  },
+  {
     "id": "2026-01-14-yna",
     "title": "KISTI·KAIST, '청색 OLED 수명 향상' 분자 설계 기술 개발",
     "outlet": "연합뉴스",
