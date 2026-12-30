@@ -1,0 +1,7 @@
+---
+import protein from '../art/protein.svg?raw';
+import reaction from '../art/reaction.svg?raw';
+import oled from '../art/oled.svg?raw';
+const { k } = Astro.props as { k: string };
+---
+<div class={`art ${k}`} set:html={{ protein, reaction, oled }[k]!} />

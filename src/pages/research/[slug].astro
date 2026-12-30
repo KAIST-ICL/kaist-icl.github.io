@@ -1,27 +1,13 @@
 ---
-import Base from '../../layouts/Base.astro';
-import Blocks from '../../components/Blocks.astro';
-import TopicArt from '../../components/TopicArt.astro';
-import { topics, url } from '../../lib/site';
-export function getStaticPaths() {
-  return topics.map((t) => ({ params: { slug: t.slug }, props: { topic: t } }));
-}
-const { topic } = Astro.props;
-const others = topics.filter((t) => t.slug !== topic.slug);
+import Page from '../../layouts/Page.astro';
+import Art from '../../components/Art.astro';
+import Papers from '../../components/Papers.astro';
+import { research } from '../../lib/content';
+export const getStaticPaths = () => research.map((r) => ({ params: { slug: r.slug }, props: { r } }));
+const { r } = Astro.props;
 ---
-
-<Base title={topic.title}>
-  <section class="container-x pt-16 sm:pt-24">
-    <p class="eyebrow">Research</p>
-    <h1 class="display mt-3 max-w-3xl text-4xl sm:text-5xl md:text-6xl">{topic.title}</h1>
-    <div class="mt-10"><TopicArt kind={topic.slug} wide /></div>
-  </section>
-  <section class="container-x grid gap-12 py-16 lg:grid-cols-[minmax(0,1fr)_260px]">
-    <Blocks blocks={topic.blocks} />
-    <aside class="lg:sticky lg:top-24 lg:self-start">
-      <p class="eyebrow">Other topics</p>
-      <ul class="mt-3 space-y-2 text-sm">{others.map((t) => <li><a class="hover:text-accent" href={url(`/research/${t.slug}/`)}>{t.title}</a></li>)}</ul>
-      <a class="link-arrow mt-6 block text-sm font-medium text-accent" href={url('/publications/')}>Publications</a>
-    </aside>
-  </section>
-</Base>
+<Page title={r.name} path={`/research/${r.slug}/`} head="none" description={r.line}>
+  <div class={`topic ${r.art}`}><div><h1>{r.name}</h1><p>{r.line}</p></div><Art k={r.art} /></div>
+  <div class="parts">{r.parts.map((x) => <section><h2>{x.h}</h2><div><p class="tx">{x.t}</p><Papers list={x.p} num={false} /></div></section>)}</div>
+  <nav class="next" aria-label="Other research">{research.filter((x) => x !== r).map((x) => <a class={x.art} href={`/research/${x.slug}/`}>{x.name}</a>)}</nav>
+</Page>

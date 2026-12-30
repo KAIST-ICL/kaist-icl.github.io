@@ -1,0 +1,11 @@
+---
+import { site } from '../lib/site';
+---
+<footer>
+  <h2>Intelligent<br />Chemistry Lab</h2>
+  <div>
+    <p>We are looking for students and researchers who like both chemistry and computers. <a href="/join/">Join us</a></p>
+    <address>{site.address}<br />{site.contact_lines.map((l) => <span>{l}</span>)}</address>
+    <p class="ext"><a href={site.links.scholar} target="_blank" rel="noopener">Google Scholar</a><a href={site.links.github} target="_blank" rel="noopener">GitHub</a></p>
+  </div>
+</footer>

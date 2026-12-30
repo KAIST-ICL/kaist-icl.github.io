@@ -1,31 +1,18 @@
 ---
-import Base from '../../layouts/Base.astro';
-import Blocks from '../../components/Blocks.astro';
-import { news, formatDate, newsSlug, url } from '../../lib/site';
-import type { Block } from '../../lib/site';
-export function getStaticPaths() {
-  return news.map((post) => ({ params: { slug: newsSlug(post) }, props: { post } }));
-}
-const { post } = Astro.props;
-const label = post.category === 'memories' ? 'Memories' : 'News & Events';
-const blocks = post.blocks as Block[];
-const coverIsFirstBlock = !!post.cover && blocks[0]?.type === 'image' && blocks[0].src === post.cover;
-const i = news.findIndex((p) => p.id === post.id);
-const older = news[i + 1];
-const newer = news[i - 1];
+import Page from '../../layouts/Page.astro';
+import { posts, size } from '../../lib/content';
+export const getStaticPaths = () => posts.map((p, i) => ({ params: { slug: p.slug }, props: { p, next: posts[(i + 1) % posts.length] } }));
+const { p, next } = Astro.props;
 ---
-
-<Base title={post.title}>
-  <div class="container-x">
-    <article class="mx-auto max-w-3xl pt-16 sm:pt-24">
-      <p class="text-sm text-muted"><a class="font-semibold text-accent" href={url('/news/')}>{label}</a> · {formatDate(post.date)}</p>
-      <h1 class="display mt-3 text-3xl sm:text-4xl md:text-5xl">{post.title}</h1>
-      {post.cover && <img src={url(post.cover)} alt="" class="mt-10 w-full rounded-3xl border border-line" />}
-      <div class="mt-10"><Blocks blocks={blocks} skipFirstImage={coverIsFirstBlock} /></div>
-    </article>
-    <nav class="mx-auto mt-16 grid max-w-3xl gap-4 border-t border-line pt-8 sm:grid-cols-2" aria-label="More news">
-      {older && <a href={url(`/news/${newsSlug(older)}/`)} class="text-sm hover:text-accent"><span class="block text-xs text-muted">Older</span>{older.title}</a>}
-      {newer && <a href={url(`/news/${newsSlug(newer)}/`)} class="text-sm hover:text-accent sm:text-right"><span class="block text-xs text-muted">Newer</span>{newer.title}</a>}
-    </nav>
-  </div>
-</Base>
+<Page title={p.t} path={`/news/${p.slug}/`} head="none" description={p.text[0]}>
+  <article class="post">
+    <h1>{p.t}</h1>
+    <p class="dt">{[p.where, p.when].filter(Boolean).join(', ')}</p>
+    {p.wide && <img {...size(p.wide)} src={p.wide} alt="" />}
+    {p.small && <img class="small" src={p.small} alt="" />}
+    <div>{p.text.map((x) => <p>{x}</p>)}
+      {p.list && <ul>{p.list.map(([a, b]) => <li>{a}<span>{b}</span></li>)}</ul>}
+      {p.link && <p><a href={p.link[1]} target="_blank" rel="noopener">{p.link[0]}</a></p>}</div>
+  </article>
+  <nav class="next" aria-label="More news"><a href={`/news/${next.slug}/`}>{next.t}</a><a href="/news/">All news</a></nav>
+</Page>

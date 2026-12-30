@@ -1,0 +1,5 @@
+---
+import { size, when } from '../lib/content';
+const { list } = Astro.props as { list: any[] };
+---
+<ul class="cards">{list.map((p) => { const s = size(p.card); return <li style={`--r:${((s.width ?? 4) / (s.height ?? 3)).toFixed(3)}`}><a href={`/news/${p.slug}/`}><span class="pic"><img {...s} src={p.card} alt="" loading="lazy" /></span><h3>{p.t}</h3><p>{[p.where, when(p)].filter(Boolean).join(', ')}</p></a></li>; })}</ul>

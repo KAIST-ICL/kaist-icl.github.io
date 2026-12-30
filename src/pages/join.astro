@@ -1,27 +1,11 @@
 ---
-import Base from '../layouts/Base.astro';
-import { site, url } from '../lib/site';
+import Page from '../layouts/Page.astro';
 ---
-
-<Base title="Join us">
-  <section class="container-x pt-16 sm:pt-24">
-    <p class="eyebrow">Join us</p>
-    <h1 class="display mt-3 max-w-3xl text-4xl sm:text-5xl md:text-6xl">Join the lab</h1>
-    <p class="mt-6 max-w-2xl text-lg leading-8 text-muted sm:text-xl sm:leading-9">{site.join_lead}</p>
-  </section>
-  <section class="container-x grid gap-12 py-16 lg:grid-cols-[minmax(0,1fr)_300px]">
-    <div class="max-w-3xl">
-      <p class="eyebrow">Before you write to us</p>
-      <ul class="mt-4 divide-y divide-line border-y border-line">
-        <li><a class="link-arrow flex py-4 font-medium hover:text-accent" href={url('/research/')}>What we work on</a></li>
-        <li><a class="link-arrow flex py-4 font-medium hover:text-accent" href={url('/publications/')}>Recent papers and preprints</a></li>
-        <li><a class="link-arrow flex py-4 font-medium hover:text-accent" href={url('/people/')}>Who is in the lab</a></li>
-      </ul>
-    </div>
-    <aside class="card h-fit p-6 lg:sticky lg:top-24">
-      <p class="eyebrow">Contact</p>
-      <p class="mt-3 text-sm leading-6">{site.address}</p>
-      <ul class="mt-2 space-y-0.5 text-sm text-muted">{site.contact_lines.map((l) => <li>{l}</li>)}</ul>
-    </aside>
-  </section>
-</Base>
+<Page title="Join" path="/join/" t={31}>
+  <div class="parts join">
+    <section><h2>Who we look for</h2><div><p class="tx">Students and researchers who like both chemistry and computers. Most of us studied chemistry, many together with computer science. Others came from biochemistry, biotechnology, mathematics and horticulture.</p></div></section>
+    <section><h2>What you would do</h2><div><p class="tx">Pick a chemical question and build a model that helps to answer it. Recent examples are on the <a href="/research/">research</a> and <a href="/publications/">papers</a> pages. Members present their work at meetings such as NeurIPS, ICLR and APATCC.</p></div></section>
+    <section><h2>Where people go</h2><div><p class="tx">Our alumni work at Samsung, KISTI, HITS, Galux and BMS Korea, and teach at Inha University and Pukyong National University. <a href="/people/#alumni">See all alumni</a></p></div></section>
+    <section><h2>How to apply</h2><div><p class="tx">Write to Prof. Kim at <a href="mailto:wooyoun@kaist.ac.kr">wooyoun@kaist.ac.kr</a>. Attach your CV and say which of our papers or topics interests you. M.S. and Ph.D. students also apply to KAIST: <a href="https://admission.kaist.ac.kr/graduate/" target="_blank" rel="noopener">Korean applicants</a>, <a href="https://admission.kaist.ac.kr/intl-graduate/" target="_blank" rel="noopener">international applicants</a>.</p></div></section>
+  </div>
+</Page>

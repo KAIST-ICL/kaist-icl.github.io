@@ -12,9 +12,8 @@ REQUIRED = {
     "books.json": ["id", "title"],
     "patents.json": ["id", "title"],
     "people.json": ["id", "name", "group", "role"],
-    "news.json": ["id", "slug", "title", "date", "category", "blocks"],
-    "press.json": ["id", "title", "outlet", "date", "url", "lang"],
-    "pages.json": ["slug", "title", "blocks"],
+    "news.json": ["id", "slug", "title", "date", "text"],
+    "press.json": ["id", "title", "outlet", "date", "url", "lang", "story_key"],
 }
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
@@ -42,6 +41,13 @@ def main():
             ids.add(key)
             if "date" in it and not DATE.match(str(it["date"])):
                 errors.append(f"{name}[{i}]: bad date {it['date']!r}")
+            if name == "people.json" and it.get("group") not in ("current", "alumni"):
+                errors.append(f"{name}[{i}] {it.get('name')}: group must be current or alumni")
+            if name == "publications.json" and (it.get("status") not in ("published", "preprint") or not isinstance(it.get("year"), int) or not isinstance(it.get("number"), int)):
+                errors.append(f"{name}[{i}] {it.get('title')}: status must be published or preprint, year and number must be numbers")
+            for f in ("photo", "cover"):
+                if it.get(f) and not (root.parent.parent / "public" / it[f].lstrip("/")).is_file():
+                    errors.append(f"{name}[{i}]: no file public{it[f]}")
             url = it.get("url")
             if url and not str(url).startswith(("http://", "https://")):
                 errors.append(f"{name}[{i}]: bad url {url!r}")

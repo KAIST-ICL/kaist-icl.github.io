@@ -1,62 +1,21 @@
 ---
-import Base from '../../layouts/Base.astro';
-import PubItem from '../../components/PubItem.astro';
-import PubFilter from '../../components/PubFilter.astro';
-import { published, preprints, books, patents, years } from '../../lib/site';
-const byYear = years.map((y) => ({ year: y, items: published.filter((p) => p.year === y) }));
-const undated = published.filter((p) => p.year == null);
-const key = (p: { title: string; authors: string; venue: string }) => `${p.title} ${p.authors} ${p.venue}`.toLowerCase();
+import Page from '../../layouts/Page.astro';
+import Papers from '../../components/Papers.astro';
+import { pubs } from '../../lib/content';
+import { books, patents } from '../../lib/site';
+const pub = pubs.filter((p) => !p.preprint), pre = pubs.filter((p) => p.preprint).sort((a, b) => b.year! - a.year! || b.number! - a.number!);
+const years = [...new Set(pub.map((p) => p.year!))].sort((a, b) => b - a);
 ---
-
-<Base title="Publications">
-  <section class="container-x pt-16 sm:pt-24">
-    <p class="eyebrow">Publications</p>
-    <h1 class="display mt-3 text-4xl sm:text-5xl md:text-6xl">Papers, preprints, books and patents</h1>
-    <p class="mt-5 max-w-2xl text-[17px] leading-7 text-muted">{published.length} peer-reviewed papers and {preprints.length} preprints, newest first.</p>
-    <p class="mt-2 text-sm text-muted"><span class="font-semibold text-ink/80">*</span> corresponding author · <span class="font-semibold text-ink/80">+</span> equal contribution</p>
-    <div class="mt-8 flex flex-wrap items-center gap-2" id="pub-controls">
-      <button class="tab" data-filter="all" aria-pressed="true">All</button>
-      <button class="tab" data-filter="published" aria-pressed="false">Published</button>
-      <button class="tab" data-filter="preprint" aria-pressed="false">Preprints</button>
-      <input id="pub-search" type="search" placeholder="Search title, author or venue" class="w-full rounded-full border border-line bg-white/70 px-4 py-2 text-sm sm:ml-auto sm:w-72" />
-    </div>
-  </section>
-  <section class="container-x py-12" id="pub-list">
-    {preprints.length > 0 && (
-      <div data-section="preprint">
-        <h2 class="mb-4 text-2xl font-semibold tracking-tight">Preprints</h2>
-        <ul class="divide-y divide-line border-y border-line">{preprints.map((p) => <PubItem pub={p} attrs={{ 'data-status': 'preprint', 'data-text': key(p) }} />)}</ul>
-      </div>
-    )}
-    {byYear.map((g) => (
-      <div data-section="published" class="mt-12">
-        <h2 class="mb-4 text-2xl font-semibold tracking-tight">{g.year}</h2>
-        <ul class="divide-y divide-line border-y border-line">{g.items.map((p) => <PubItem pub={p} attrs={{ 'data-status': 'published', 'data-text': key(p) }} />)}</ul>
-      </div>
-    ))}
-    {undated.length > 0 && (
-      <div data-section="published" class="mt-12">
-        <h2 class="mb-4 text-2xl font-semibold tracking-tight">Other</h2>
-        <ul class="divide-y divide-line border-y border-line">{undated.map((p) => <PubItem pub={p} attrs={{ 'data-status': 'published', 'data-text': key(p) }} />)}</ul>
-      </div>
-    )}
-    <p id="pub-empty" class="mt-10 hidden text-sm text-muted">No matching publications.</p>
-  </section>
-  {[{ id: 'books', title: 'Books & chapters', items: books }, { id: 'patents', title: 'Patents', items: patents }].map((s) => (
-    <section class="container-x py-12" id={s.id}>
-      <h2 class="mb-4 text-2xl font-semibold tracking-tight">{s.title}</h2>
-      <ul class="divide-y divide-line border-y border-line">
-        {s.items.map((b) => (
-          <li class="flex gap-4 py-5">
-            <span class="mt-0.5 w-10 shrink-0 text-right text-xs font-semibold tabular-nums text-muted">{b.number}</span>
-            <div class="min-w-0">
-              <p class="text-[17px] font-medium leading-snug tracking-tight">{b.url ? <a href={b.url} target="_blank" rel="noopener" class="hover:text-accent">{b.title}</a> : b.title}</p>
-              <p class="mt-1 text-sm leading-6 text-muted">{b.details}{b.year ? ` · ${b.year}` : ''}</p>
-            </div>
-          </li>
-        ))}
-      </ul>
-    </section>
-  ))}
-  <PubFilter />
-</Base>
+<Page title="Papers" path="/publications/" t={28}>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search papers" aria-label="Search papers" />
+    <div role="group" aria-label="Show">{[['all', 'All'], ['published', 'Published'], ['preprint', 'Preprints'], ['other', 'Books and patents']].map(([k, n], i) => <button data-f={k} aria-pressed={i ? 'false' : 'true'}>{n}</button>)}</div>
+  </div>
+  <div id="list">
+    <section class="yr"><h2>Preprints</h2><Papers list={pre} authors /></section>
+    {years.map((y) => { const l = pub.filter((p) => p.year === y); return <details class="yr" open={y > years[0] - 3}><summary><h2>{y}</h2>{l.length} {l.length > 1 ? 'papers' : 'paper'}</summary><Papers list={l} authors /></details>; })}
+    {[['Books', books], ['Patents', patents]].map(([n, l]) => <section class="yr"><h2>{n as string}</h2><ol class="papers">{(l as any[]).map((p) => <li data-k="other" data-s={`${p.title} ${p.details.join(' ')}`.toLowerCase()}><b></b><div>{p.url ? <a href={p.url} target="_blank" rel="noopener">{p.title}</a> : <span class="t">{p.title}</span>}<p>{p.details[0].replace(/,? ?Filed,/, ', filed in')}</p></div><i>{p.details[1]?.replace(/\.$/, '') ?? ''}</i></li>)}</ol></section>)}
+    <p id="none" hidden>No paper matches that search.</p>
+  </div>
+  <script is:inline set:html={`(()=>{const q=document.getElementById('q'),B=[...document.querySelectorAll('[data-f]')],S=[...document.querySelectorAll('.yr')],none=document.getElementById('none');let f='all';S.forEach(s=>s.dataset.o=s.open?1:'');const go=()=>{const w=q.value.toLowerCase().split(/\\s+/).filter(Boolean);let n=0;for(const s of S){let m=0;for(const li of s.querySelectorAll('li')){const ok=(f==='all'||li.dataset.k===f)&&w.every(x=>li.dataset.s.includes(x));li.hidden=!ok;m+=ok}s.hidden=!m;if(s.dataset.o!=null)s.open=w.length>0||!!s.dataset.o;n+=m}none.hidden=n>0};q.oninput=go;B.forEach(b=>b.onclick=()=>{f=b.dataset.f;B.forEach(x=>x.setAttribute('aria-pressed',x===b));go()})})()`} />
+</Page>

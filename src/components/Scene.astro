@@ -1,0 +1,7 @@
+---
+// the moving drawing, public/scenes/dots.html. t: starting moment in seconds, still: hold that moment
+interface Props { t?: number; still?: boolean; title?: string; css?: string; class?: string }
+const { t, still, title, css, class: c = '' } = Astro.props;
+---
+<div class="stage"><iframe class={`scene ${c}`} name={JSON.stringify({ t, still, title, css })} src="/scenes/dots.html" title="" aria-hidden="true" tabindex="-1"></iframe>{!still && <button type="button">Pause</button>}</div>
+{!still && <script is:inline set:html={`(()=>{const d=document.querySelector('.stage'),f=d.querySelector('iframe'),b=d.querySelector('button');let on=true,see=true;const go=()=>f.contentWindow.postMessage({run:on&&see},'*');new IntersectionObserver(e=>{see=e[0].isIntersecting;go()}).observe(f);b.onclick=()=>{on=!on;b.textContent=on?'Pause':'Play';go()}})()`} />}
