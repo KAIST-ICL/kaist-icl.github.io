@@ -1,24 +1,10 @@
 ---
-import Base from '../../layouts/Base.astro';
-import NewsCard from '../../components/NewsCard.astro';
-import { news } from '../../lib/site';
-const events = news.filter((n) => n.category !== 'memories');
-const memories = news.filter((n) => n.category === 'memories');
+import Page from '../../layouts/Page.astro';
+import Cards from '../../components/Cards.astro';
+import { posts, when } from '../../lib/content';
+const pic = posts.filter((p) => p.card), old = posts.filter((p) => !p.card);
 ---
-
-<Base title="News">
-  <section class="container-x pt-16 sm:pt-24">
-    <p class="eyebrow">Lab life</p>
-    <h1 class="display mt-3 text-4xl sm:text-5xl md:text-6xl">News & events</h1>
-    <p class="mt-5 max-w-2xl text-[17px] leading-7 text-muted">Conferences, seminars, graduations and the occasional workshop.</p>
-  </section>
-  <section class="container-x py-14">
-    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{events.map((post) => <NewsCard post={post} />)}</div>
-  </section>
-  {memories.length > 0 && (
-    <section class="container-x pb-16" id="memories">
-      <h2 class="mb-6 text-2xl font-semibold tracking-tight">Memories</h2>
-      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{memories.map((post) => <NewsCard post={post} />)}</div>
-    </section>
-  )}
-</Base>
+<Page title="News" path="/news/" t={2.2}>
+  <section class="s-news"><h2 class="sr">Photos</h2><Cards list={pic} /></section>
+  <section class="s-old"><h2>More</h2><ul class="lines">{old.map((p) => <li><a href={`/news/${p.slug}/`}>{p.t}</a><span>{[p.where, when(p)].filter(Boolean).join(', ')}</span></li>)}</ul></section>
+</Page>

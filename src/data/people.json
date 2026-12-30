@@ -9,20 +9,20 @@
   "role": "Professor, Department of Chemistry, KAIST",
   "timeline": [
    {
-    "period": "2024.01 – 2024.03",
-    "role": "Vice Director, Convergence AI Institute for Drug Discovery, KPBMA"
-   },
-   {
-    "period": "2022.03 – 2024.01",
-    "role": "Director, Korea AI Center for Drug Discovery and Development, KPBMA"
+    "period": "2011 –",
+    "role": "Assist, Assoc, Full Professor, Chemistry, KAIST"
    },
    {
     "period": "2020 –",
     "role": "CEO/Cofounder, HITS Inc., https://hits.ai"
    },
    {
-    "period": "2011 –",
-    "role": "Assist, Assoc, Full Professor, Chemistry, KAIST"
+    "period": "2024.01 – 2024.03",
+    "role": "Vice Director, Convergence AI Institute for Drug Discovery, KPBMA"
+   },
+   {
+    "period": "2022.03 – 2024.01",
+    "role": "Director, Korea AI Center for Drug Discovery and Development, KPBMA"
    },
    {
     "period": "2009 – 2010",
@@ -49,7 +49,7 @@
   "group": "current",
   "name": "Kyunghoon Lee",
   "name_ko": "이경훈",
-  "topic": "Automated reaction prediction method",
+  "topic": "Automated reaction prediction",
   "extra_texts": [
    "Kyunghoon Lee (이경훈)",
    "Automated reaction prediction method"
@@ -79,7 +79,7 @@
   "group": "current",
   "name": "Hyeong Woo Kim",
   "name_ko": "김형우",
-  "topic": "Reaction prediction method with AI",
+  "topic": "Reaction prediction with AI",
   "extra_texts": [
    "Hyeong Woo Kim (김형우)",
    "Reaction prediction method with AI"
@@ -423,11 +423,11 @@
  {
   "id": "wp-4299",
   "group": "current",
-  "name": "Minkyung Shin",
+  "name": "Mingyeong Shin",
   "name_ko": "신민경",
   "topic": "AI reasoning for therapeutic discovery",
   "extra_texts": [
-   "Minkyung Shin (신민경)",
+   "Mingyeong Shin (신민경)",
    "AI reasoning for therapeutic discovery"
   ],
   "role": "M.S. student, AX",
@@ -657,11 +657,11 @@
    "Seung Hwan Hong (홍승환)",
    "Machine learning, Bioinformatics, Protein-ligand binding affinity"
   ],
-  "role": "Research Scientist, AItrics",
+  "role": "Research Scientist, AITRICS",
   "timeline": [
    {
     "period": "Present",
-    "role": "Research Scientist, AItrics"
+    "role": "Research Scientist, AITRICS"
    },
    {
     "period": "2019 – 2020",
@@ -749,11 +749,11 @@
    "Yeonjoon Kim (김연준)",
    "Automated prediction of reaction paths, Cheminformatics, Chemical graph theory"
   ],
-  "role": "Assistant Professor, Chemistry, Pukyung National University",
+  "role": "Assistant Professor, Chemistry, Pukyong National University",
   "timeline": [
    {
     "period": "Present",
-    "role": "Assistant Professor, Chemistry, Pukyung National University"
+    "role": "Assistant Professor, Chemistry, Pukyong National University"
    },
    {
     "period": "2018 Jun. – 2023 Aug",
@@ -982,11 +982,11 @@
    "Seonghwan Kim (김성환)",
    "Algorithms and Machine learning for elucidating reaction network"
   ],
-  "role": "Postdoc. AI-CRED",
+  "role": "Postdoc, AI-CRED",
   "timeline": [
    {
     "period": "2025",
-    "role": "Postdoc. AI-CRED"
+    "role": "Postdoc, AI-CRED"
    },
    {
     "period": "2019 Sept. –",

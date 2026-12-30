@@ -98,12 +98,11 @@ def load_catalogue(path):
     records = json.load(open(path, encoding='utf-8'))
     dois, titles = set(), set()
     for rec in records:
-        titles.add(normalize_title(rec.get('title')))
+        titles.add((normalize_title(rec.get('title')), rec.get('status') == 'preprint'))
         for cand in (rec.get('doi'), doi_from_url(rec.get('url'))):
             d = normalize_doi(cand)
             if d:
                 dois.add(d)
-    titles.discard('')
     return dois, titles
 
 
@@ -282,7 +281,8 @@ def main(argv=None):
         title_key = normalize_title(work.get('title') or work.get('display_name'))
         if doi and doi in known_dois:
             continue
-        if title_key and title_key in known_titles:
+        if title_key and ((title_key, False) in known_titles
+                          or (is_preprint(work) and (title_key, True) in known_titles)):
             continue
         candidates.append(describe(work, lab_keys))
     candidates.sort(key=lambda c: (-(c['year'] or 0), (c['title'] or '').lower()))

@@ -1,12 +1,8 @@
 ---
-import Base from '../layouts/Base.astro';
-import { url } from '../lib/site';
+import Page from '../layouts/Page.astro';
 ---
-
-<Base title="Page not found">
-  <section class="container-x py-32 text-center">
-    <p class="eyebrow">404</p>
-    <h1 class="display mt-3 text-4xl sm:text-5xl">This page does not exist.</h1>
-    <a class="link-arrow mt-8 inline-block text-sm font-medium text-accent" href={url('/')}>Back to home</a>
-  </section>
-</Base>
+<Page title="Page not found" path="/404/" head="none"><article class="post"><h1>There is nothing here.</h1><div><p>The page may have moved. <a href="/">Go to the home page</a></p></div></article><script is:inline>
+  // old WordPress addresses
+  const old = [[/^\/(paper|patent|books_chapter)\//, '/publications/'], [/^\/(members|category\/member)\//, '/people/'], [/^\/(news|category)\//, '/news/']].find(([r]) => r.test(location.pathname));
+  if (old) location.replace(old[1]);
+</script></Page>

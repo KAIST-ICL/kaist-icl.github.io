@@ -1,0 +1,4 @@
+---
+const { list } = Astro.props as { list: any[] };
+---
+<ul class="lines">{list.map((p) => <li><a href={p.url} target="_blank" rel="noopener" lang={p.lang}>{p.title}</a><span lang="ko">{p.outlet}</span></li>)}</ul>

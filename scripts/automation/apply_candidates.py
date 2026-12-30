@@ -40,6 +40,15 @@ def apply_publications(cands, pubs):
     today = datetime.date.today().isoformat()
     added, skipped = [], []
     for c in cands:
+        old = next((p for p in pubs if p.get("status") == "preprint" and norm_title(p.get("title")) == norm_title(c.get("title"))), None)
+        if old and not c.get("is_preprint") and c.get("doi"):
+            # the paper came out: same record, same id, so links from the research pages stay
+            n = max((p.get("number") or 0 for p in pubs if p.get("status") == "published"), default=0) + 1
+            old.update(status="published", number=n, venue=c.get("venue") or "", year=c.get("year"), doi=norm_doi(c["doi"]), url=f"https://doi.org/{norm_doi(c['doi'])}")
+            pubs.remove(old)
+            pubs.insert(0, old)
+            added.append(old)
+            continue
         if norm_doi(c.get("doi")) in dois or norm_title(c.get("title")) in titles:
             continue
         if not c.get("has_lab_coauthor"):

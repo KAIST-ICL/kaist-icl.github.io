@@ -1,343 +1,314 @@
 [
- {
-  "id": "wp-4285",
-  "slug": "our-laboratory-participated-in-neurips-2025-in-san-diego",
-  "title": "Our laboratory participated in NeurIPS 2025 in San Diego",
-  "date": "2026-03-07",
-  "category": "news-event",
-  "cover": "/images/news/7332-9283e726.webp",
-  "blocks": [
-   {
-    "type": "image",
-    "src": "/images/news/7332-9283e726.webp",
-    "alt": ""
-   },
-   {
-    "type": "text",
-    "html": "<p>지난 2025년 12월 2일부터 12월 7일까지 미국 샌디에고에서 진행된 NeurIPS 2025에 김준형, 문석현, 김성환 및 서지수 학생이 포스터 발표로 참석하였다.<br>사진은 발표를 하고 있는 김준형 및 문석현 학생 모습이다.</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/our-laboratory-participated-in-neurips-2025-in-san-diego/"
- },
- {
-  "id": "wp-4262",
-  "slug": "our-laboratory-participated-in-iclr-2025-in-singapore",
-  "title": "Our laboratory participated in ICLR 2025 in Singapore",
-  "date": "2025-06-13",
-  "category": "news-event",
-  "cover": "/images/news/img-7471-9a519aed.webp",
-  "blocks": [
-   {
-    "type": "image",
-    "src": "/images/news/img-7471-9a519aed.webp",
-    "alt": ""
-   },
-   {
-    "type": "text",
-    "html": "<p>지난 2025년 4월 24일부터 4월 28일까지 싱가포르에서 진행된 ICLR 2025에 김준형, 김성환, 문석현, 김형우 및 서성환 학생이 포스터 발표로 참석하였다.<br>사진은 발표를 하고 있는 서성환 학생 모습이다.</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/our-laboratory-participated-in-iclr-2025-in-singapore/"
- },
- {
-  "id": "wp-4260",
-  "slug": "our-laboratory-participated-in-apatcc-2025-in-kobe-japan",
-  "title": "Our laboratory participated in APATCC 2025 in Kobe, Japan",
-  "date": "2025-06-13",
-  "category": "news-event",
-  "cover": "/images/news/img-7415-36322590.webp",
-  "blocks": [
-   {
-    "type": "image",
-    "src": "/images/news/img-7415-36322590.webp",
-    "alt": ""
-   },
-   {
-    "type": "text",
-    "html": "<p>지난 2025년 4월 21일부터 4월 25일까지 고베에서 진행된 APATCC 2025에 문석현, 정원호 학생과 이경훈 박사가 포스터 발표로 참석하였다.<br>사진은 발표를 하고 있는 정원호 학생 모습이다.</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/our-laboratory-participated-in-apatcc-2025-in-kobe-japan/"
- },
- {
-  "id": "wp-4244",
-  "slug": "our-laboratory-participated-in-neurips-2024-in-vancouver-canada",
-  "title": "Our laboratory participated in NeurIPS 2024 in Vancouver, Canada",
-  "date": "2024-12-21",
-  "category": "news-event",
-  "cover": "/images/news/img-6602-3523dd0b.webp",
-  "blocks": [
-   {
-    "type": "image",
-    "src": "/images/news/img-6602-3523dd0b.webp",
-    "alt": ""
-   },
-   {
-    "type": "text",
-    "html": "<p>지난 2024년 12월 11일부터 12월 17일까지 밴쿠버에서 진행된 NeurIPS 2024에 김준형, 김성환, 문석현, 우제헌, 서성환 학생이 참석하였다. 우리 연구실은 NeurIPS Workshop: AI for new drug modalities 에서 포스터를 발표하였다.</p>"
-   },
-   {
-    "type": "text",
-    "html": "<p>NeurIPS Workshop: AI for new drug modalities<br>김준형, 김성환, 문석현, 우제헌 학생: Discrete Diffusion Schrödinger Bridge Matching for Graph Transformation, 서성환 학생: Generative Flows on Synthetic Pathway for Drug Design</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/our-laboratory-participated-in-neurips-2024-in-vancouver-canada/"
- },
- {
-  "id": "wp-4197",
-  "slug": "our-laboratory-participated-in-neurips-2023-in-new-orleans-la",
-  "title": "Our laboratory participated in NeurIPS 2023 in New Orleans, LA.",
-  "date": "2023-12-19",
-  "category": "news-event",
-  "cover": "/images/news/20231216-1724560-4a9a4b87.webp",
-  "blocks": [
-   {
-    "type": "image",
-    "src": "/images/news/20231216-1724560-4a9a4b87.webp",
-    "alt": ""
-   },
-   {
-    "type": "text",
-    "html": "<p>지난 2023년 12월 10일부터 12월 15일까지 뉴올리언스에서 진행된 NeurIPS 2023에 김우연 교수님을 포함한 문석현, 김준형, 김현수, 김성환, 우제헌, 서성환 학생이 참석하였다.<br>우리 연구실은 NeurIPS Main Conference 및 NeurIPS Workshop on New Frontiers of AI for Drug Discovery and Development에서 포스터를 발표하였다.</p>"
-   },
-   {
-    "type": "text",
-    "html": "<p>NeurIPS Main Conference<br>김현수, 우제헌, 김성환, 문석현, 김준형 학생: GeoTMI: Predicting Quantum Chemical Property with Easy-to-Obtain Geometry via Positional Denoising<br>NeurIPS Workshop on New Frontiers of AI for Drug Discovery and Development<br>서성환 학생: PharmacoNet: Accelerating Structure-based Virtual Screening by Pharmacophore Modeling</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/our-laboratory-participated-in-neurips-2023-in-new-orleans-la/"
- },
- {
-  "id": "wp-4183",
-  "slug": "seokhyun-m-joongwon-l-and-seonghwan-s-participated-in-apatcc-10",
-  "title": "Seokhyun M., Joongwon L., and Seonghwan S. participated in Accelerate Conference 2023",
-  "date": "2023-08-30",
-  "category": "news-event",
-  "cover": "/images/news/img-2947-979832cf.webp",
-  "blocks": [
-   {
-    "type": "image",
-    "src": "/images/news/img-2947-979832cf.webp",
-    "alt": ""
-   },
-   {
-    "type": "text",
-    "html": "<p>지난 2023년 8월 21일부터 8월 25일까지 토론토에서 진행된 Accelerate Conference 2023에 문석현 학생, 서성환 학생, 이중원 학생이 참석하였다. Accelerate Conference 2023은 AI 기반 화학 분야의 학계, 산업계 인사들이 모여 교류하기 위해 올해 처음으로 개설된 학회로, 캐나다 토론토 대학에서 닷새 간 진행되었다.<br>우리 연구실은 Accelerate Conference 2023의 Material Topic에 포스터 발표로 참석하였다.</p>"
-   },
-   {
-    "type": "text",
-    "html": "<p>문석현 학생: Improving versatility of deep learning-based protein-ligand interaction prediction for accurate binding affinity scoring and virtual screening<br>서성환 학생: Molecular Generative Model via Retrosynthetically Prepared Chemical Building Block Assembly<br>이중원 학생: Robust Classification Framework with Unsupervised Learning</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/seokhyun-m-joongwon-l-and-seonghwan-s-participated-in-apatcc-10/"
- },
- {
-  "id": "wp-4166",
-  "slug": "wonho-z-seokhyun-m-and-woo-youn-k-participated-in-apatcc-10",
-  "title": "Wonho Z., Seokhyun M., and Woo Youn K. participated in APATCC-10",
-  "date": "2023-02-28",
-  "category": "news-event",
-  "cover": "/images/news/img-8381-01e69d4f.webp",
-  "blocks": [
-   {
-    "type": "image",
-    "src": "/images/news/img-8381-01e69d4f.webp",
-    "alt": "Woo Youn Kim gave a presentation"
-   },
-   {
-    "type": "text",
-    "html": "<p>지난 2023년 2월 19일부터 2월 23일까지 진행된 APATCC-10에 김우연 교수님을 포함한 정원호 학생, 문석현 학생이 참석하였다. APATCC-10은 아시아-태평양 지역에서 이론 및 계산화학을 다루는 학회로, 베트남의 ICISE에서 닷새 간 진행되었다. 우리 연구실은 APATCC-10의 총 10가지 세션 중 ML(Machine Learning) 세션에 참석하였다.</p>"
-   },
-   {
-    "type": "text",
-    "html": "<p>각각 아래의 주제로 김우연 교수님 및 정원호 학생은 Oral Presentation을, 문석현 학생은 Poster Presentation을 진행하였다.<br>김우연 교수님: Deep Learning-based Molecular Design with High Synthetic Feasibility<br>정원호 학생: A Target Protein-focused 3D Molecular Generative Framework toward Generalized Structure-based Drug Design<br>문석현 학생: Augmenting Deep Learning-Based Scoring Functions with Physically Motivated Data for Enhanced Drug-Target Interaction Prediction</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/wonho-z-seokhyun-m-and-woo-youn-k-participated-in-apatcc-10/"
- },
- {
-  "id": "wp-4151",
-  "slug": "hyeonsu-seonghwan-and-junhyeong-took-2nd-place-in-samsung-ai-challenge-2022",
-  "title": "Hyeonsu K., Seonghwan K., and Junhyeong K. took 2nd-place in Samsung AI Challenge 2022!",
-  "date": "2022-12-09",
-  "category": "news-event",
-  "cover": "/images/news/080a0494-1-a0ecc5eb.webp",
-  "blocks": [
-   {
-    "type": "image",
-    "src": "/images/news/080a0494-1-a0ecc5eb.webp",
-    "alt": "samsung_ai_challenge"
-   },
-   {
-    "type": "text",
-    "html": "<p>지난 2022년 11월 08일 화요일, 우리 연구실 김성환 학생이 2022 Samsung AI Challenge 시상식에 2등의 성적으로 참석하였다. 2022 Samsung AI Challenge는 삼성 종합기술원(이하 SAIT)이 주최하고 DACON이 운영한 AI 챌린지로, 올해 8월 8일부터 9월 16일까지 진행되었다. 이번 대회는 두 가지 주제로 진행되었는데, 우리 연구실의 김현수, 김성환, 김준형 학생은 그 중 Materials Discovery 주제에 한 팀으로써 참여하였다. 해당 주제는 유기 반도체의 바닥 상태(ground state)와 들뜬 상태(excieted state) 사이에 발생하는 구조 및 물성 차이를 예측하는 AI 알고리즘 개발이 목적이었다. 우리 연구실 학생들은 해당 대회에 참여하여 2등의 성적을 달성하였고, 올해 진행된 AI Forum 2022의 시상식에 초대되었다.</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/hyeonsu-seonghwan-and-junhyeong-took-2nd-place-in-samsung-ai-challenge-2022/"
- },
- {
-  "id": "wp-4104",
-  "slug": "yeonjoon-visited-kaist-to-give-a-special-seminar-presentation",
-  "title": "Yeonjoon visited KAIST to give a special seminar presentation!",
-  "date": "2022-05-09",
-  "category": "memories",
-  "cover": null,
-  "blocks": [
-   {
-    "type": "text",
-    "html": "<p>지난 2022년 5월 3일 화요일 오후 4시, 카이스트 자연과학동 화학과 2124 호 이태규세미나실에서 우리 연구실 출신 김연준 박사님의 특별 세미나가 있었다. 발표는 “From biomass to value-added chemicalse: Computational design of catalytic processes and biofuels”라는 제목으로 진행되었다. 발표 내용은 biofuel 시스템에서 관찰되는 실험적 결과들에 대한 modeling과 이를 통한 새로운 후보 분자들의 개발, mechanistic study를 통한 반응의 validation 등으로 구성되었다. 김연준 박사님은 현재 Colorado State University에서 postdoctoral researcher로써 연구를 진행중에 있다.</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/yeonjoon-visited-kaist-to-give-a-special-seminar-presentation/"
- },
- {
-  "id": "wp-4092",
-  "slug": "hyeongwoo-has-received-the-excellent-poster-award-in-the-2022-spring-korean-chemistry-society-conference",
-  "title": "Hyeongwoo has received the excellent poster award in the 2022 Spring Korean Chemistry Society Conference!",
-  "date": "2022-04-18",
-  "category": "news-event",
-  "cover": "/images/news/img-6786-04141047.webp",
-  "blocks": [
-   {
-    "type": "image",
-    "src": "/images/news/img-6786-04141047.webp",
-    "alt": ""
-   },
-   {
-    "type": "text",
-    "html": "<p>지난 2022년 4월 13일부터 15일, 3일간 서귀포시 소재 제주 국제컨벤션센터에서 대한화학회(The Korean Chemistry Society)가 주관하는 제129회 학술발표회 총회 및 기기전시회가 열렸다. 학술발표회는 저명한 연구자들이 분야별로 모여 발표와 토의를 진행하는 심포지엄, 젊은 연구자들이 본인의 연구 및 생각을 발표하는 구두발표, 그리고 핵심 연구 결과를 짧게 소개하는 포스터발표가 주된 일정을 이루어졌다. 김우연 교수님께서는 학회 2일차 Life Chemistry 분과회에서 진행하는 ‘Recent Trends in Bio-Healthcare Industry’라는 주제의 심포지엄에서 약 30분간 최근 우리 연구실의 연구 결과 및 HITS industry를 예시로 약 개발 산업의 미래에 대하여 발표하셨다. 포스터 발표는 분야별로 나뉘어 2일차와 3일차에 2시간씩 진행되었다. 우리 연구실 김형우 학생은 학회 2일차 물리 분과 세션에서 ‘ENSS: Estimating the Number of Synthetic Steps by Graph-based Deep Learning for Virtual Screening’이라는 주제로 포스터 발표를 수행하였고, 우수 포스터상을 수상하는 성과를 이루었다.</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/hyeongwoo-has-received-the-excellent-poster-award-in-the-2022-spring-korean-chemistry-society-conference/"
- },
- {
-  "id": "wp-4016",
-  "slug": "kpbma-appointed-prof-wooyeon-kim-as-the-head-of-the-ai-drug-development-support-center",
-  "title": "KPBMA appointed Prof. Wooyeon Kim as the head of the AI drug development support center!",
-  "date": "2022-03-04",
-  "category": "news-event",
-  "cover": "/images/news/2021-720c6377.webp",
-  "blocks": [
-   {
-    "type": "image",
-    "src": "/images/news/2021-720c6377.webp",
-    "alt": ""
-   },
-   {
-    "type": "text",
-    "html": "<p>한국제약바이오협회는 김우연 한국과학기술원(KAIST) 화학과 교수를 인공지능신약개발지원센터장에 선임했다고 2일 밝혔다. 김우연 신임 센터장은 포항공과대학교(POSTECH) 물리화학 박사를 거쳐 노벨상 사관학교로 불리는 독일 막스프랑크연구소의 연구원 등을 역임했다. 지난 2020년에는 물리화학 분야에서 탁월한 연구업적을 낸 만 45세 미만 젊은 연구자에 대한화학회가 수여하는 ‘젊은물리화학자상’을 수상했다. AI 신약개발 플랫폼 기업 히츠(HITS)의 공동 창업자이기도 하다. AI신약개발지원센터는 올해 AI 융합전문가 양성과 AI 신약개발 기술 보급 및 경쟁력 강화에 박차를 가하고 ‘인공지능 신약개발 가속화’라는 센터 사업목표를 달성한다는 계획이다. 이를 위해 올해 제약바이오기업이 손쉽게 활용할 수 있는 AI 신약개발 오픈 플랫폼 구축, 현장 맞춤형 실무 AI 신약개발 전문인력 양성, 한국인 희귀암종환자 데이터를 활용하는 바이오뱅킹 컨소시엄 사업 등을 추진한다. 김우연 신임 센터장은 “AI는 신약개발 효율을 극대화하는 핵심 도구로 신약개발의 디지털 전환은 선택이 아닌 필수”라며 “신약개발기업과 AI기업의 공동연구를 더욱 활성화하고 AI 신약개발의 기술 경쟁력을 제고하는데 집중할 것”이라고 했다. AI신약개발지원센터는 AI 신약개발 생태계를 조성하고 관련 기술개발 및 전문인력 교육 등을 지원하며 제약바이오산업의 국제경쟁력을 제고하기 위해 지난 2019년 출범했다. 작년에는 국내 최초로 AI 신약개발 온라인 교육 플랫폼 라이드(LAIDD)를 오픈하고 ‘AI 파마코리아 컨퍼런스’를 개최했다. 김화종 전임 센터장은 정책자문위원으로 센터 업무를 지원할 예정이다. <br><br> News link: https://news.mt.co.kr/mtview.php?no=2022030214263095901</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/kpbma-appointed-prof-wooyeon-kim-as-the-head-of-the-ai-drug-development-support-center/"
- },
- {
-  "id": "wp-4013",
-  "slug": "%ec%9c%a0%ec%97%b0%ed%95%98%ea%b3%a0-%ea%b0%80%eb%b2%bc%ec%9a%b4-%ed%95%98%ec%9d%b4%eb%b8%8c%eb%a6%ac%eb%93%9c-%ec%a0%84%ec%a7%80-%ea%b0%9c%eb%b0%9c",
-  "title": "Jaewook’s paper has been published in Advanced Energy Materials. (Collaborate with Prof. Hye Ryung Byon’s Lab)",
-  "date": "2022-03-04",
-  "category": "news-event",
-  "cover": "/images/news/92809-305110-718-84d3e678.webp",
-  "blocks": [
-   {
-    "type": "image",
-    "src": "/images/news/92809-305110-718-84d3e678.webp",
-    "alt": ""
-   },
-   {
-    "type": "text",
-    "html": "<p>국내 연구진이 유연하고 가벼운 전지 개발에 활용 가능한 거대 유기체 전극을 개발했다. 유기물질은 플렉서블 소자의 전지 전극 소재로 유망한 소재로 새로운 유기물 디자인이 필요한 시점이었다. KAIST(총장 이광형)는 변혜령, 김우연 화학과 교수 공동연구팀이 유기 분자로 이루어진 다공성 골격구조체를 이용해 높은 사이클 성능을 가지는 리튬-유기 하이브리드 전지를 개발했다고 20일 밝혔다. 연구팀이 설계한 구조체는 두 개의 질소 원소가 이중 결합을 가지는 아조(azo, N=N) 그룹을 레독스(산화, 환원) 코어로 가지면서 벤조싸이아졸 링커로 분자들을 엮은 거대한 다공성 구조체다. 유기 단분자가 공유 결합으로 2차원 필름을 형성하고, 이들이 다시 파이-파이 결합으로 3차원 성장하는 다공성 결정체다. 연구팀은 이 골격구조가 분자간 상호작용과 안정성을 높이고 화학적 안정성, 불용성, 그리고 전기, 이온 전도성을 향상할 수 있음을 증명했다. 공동연구를 주도한 변혜령 교수는 “아조 화합물 기반의 유기 골격구조체는 리튬-하이브리드 전지의 높은 율속 특성 및 긴 사이클 성능을 증명해, 향후 유기 기반 가볍고 휘어지는 전극의 실용화 가능성을 제시한다”며 “개발한 벤조싸이아졸 기반의 유기 골격체 구조의 디자인은 향후 다양한 유기 전극 개발 시 유연한 디자인을 제공할 수 있을 것으로 기대된다”고 말했다. 논문은 비크람 싱아(Vikram Singh) KAIST 화학과 박사와 김재욱 박사가 공동 제1저자로 참여했다. 또한 국제 학술지 어드밴스드 에너지 머터리얼즈(Advanced Energy Materials) 5월 11권 17호에 지난 6일자로 출판됐다. <br><br> News Link: https://www.hellodd.com/news/articleView.html?idxno=92809,<br> Paper: https://onlinelibrary.wiley.com/doi/abs/10.1002/aenm.202003735#citedby-section</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/%ec%9c%a0%ec%97%b0%ed%95%98%ea%b3%a0-%ea%b0%80%eb%b2%bc%ec%9a%b4-%ed%95%98%ec%9d%b4%eb%b8%8c%eb%a6%ac%eb%93%9c-%ec%a0%84%ec%a7%80-%ea%b0%9c%eb%b0%9c/"
- },
- {
-  "id": "wp-3103",
-  "slug": "lab-seminar-celebrating-two-ph-d-graduates",
-  "title": "Lab seminar celebrating two Ph.D graduates",
-  "date": "2021-05-06",
-  "category": "memories",
-  "cover": null,
-  "blocks": [
-   {
-    "type": "text",
-    "html": "<p>2020년 봄학기에 박사 졸업을 하는 황상연 (Sang-Yeon Hwang), 임재창 (Jaechang Lim) 의 졸업 기념 특별 세미나가 2월 10일 궁동 어느 카페에서 진행되었습니다. <br> 세미나는 두 졸업생의 발표와 Q&amp;A를 중심으로 진행되었으며, 대학원생들뿐 아니라 많은 학부연구생들도 함께 참여하여 이야기 나누는 시간을 가졌습니다.</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/lab-seminar-celebrating-two-ph-d-graduates/"
- },
- {
-  "id": "wp-3102",
-  "slug": "year-end-lab-workshop",
-  "title": "Year End Lab Workshop",
-  "date": "2021-05-06",
-  "category": "memories",
-  "cover": null,
-  "blocks": [
-   {
-    "type": "text",
-    "html": "<p>The year end lab workshop was held in Jeonju. In the workshop, we looked back what we did in this year and looked ahead what we are going to do in the next year. Achievement 1. ACE-Molecule, our in-house quantum chemistry package as a result of long-term project, has been installed in the brand-new supercomputer in KISTI and will be available in public soon. In addition, we opened a webpage of the package to guide users and developers: <a href=\"https://gitlab.com/aceteam.kaist/ACE-Molecule\">https://gitlab.com/aceteam.kaist/ACE-Molecule</a>. Achievement 2. ACE-Reaction, our in-house software for automated search for reaction pathways, has been implemented in ADF, a well-known commercial package and is now availabe in the newly released one as a developer version. We started to improve it by incorporating state-of-the art deep learning methods. Achievement 3. Our new project on drug discovery using deep learning has been successfully settled down. The first symposium of AI-based drug discovery in Korea we prepared in August was very successful with great attention. New fruitful collaboration with Kakao Brain has been initiated. Achievement 4. Dr. Yeonjoon Kim, a key developer of ACE-Reaction, got married after completing his doctorate this year and started his new career in NREL (USA) as a postdoc. Mr. Jaewook Kim, who got married to a writer, and Ms. Zeehyo Kim successfully completed the Ph.D. and MS courses, respectively. Afterall, two wonderfull graduate students, Hyunsu Kim and Kyung Hoon Lee, and a new postdoc, Seung Hwan Hong, joined ACE team as new members. What a wonderful year! Merry Christmas and Happy New Year!</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/year-end-lab-workshop/"
- },
- {
-  "id": "wp-3101",
-  "slug": "collaboration-with-the-scm-team",
-  "title": "Collaboration with the SCM team",
-  "date": "2021-05-06",
-  "category": "memories",
-  "cover": null,
-  "blocks": [
-   {
-    "type": "text",
-    "html": "<p>Our group and the SCM team who develop ADF modeling suite decided to collaborate on ACE-Reaction (Reaction Path Finder Program) project. For the start of the collaboration, Jin Woo Kim visited Amsterdam (June 25th ~ June 29th).</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/collaboration-with-the-scm-team/"
- },
- {
-  "id": "wp-3100",
-  "slug": "seongoks-paper-has-been-published-in-chem-sci-3",
-  "title": "Seongok’s paper has been published in Chem. Sci.",
-  "date": "2021-05-06",
-  "category": "news-event",
-  "cover": "/images/news/untitled3-480d3858.webp",
-  "blocks": [
-   {
-    "type": "image",
-    "src": "/images/news/untitled3-480d3858.webp",
-    "alt": ""
-   },
-   {
-    "type": "text",
-    "html": "<p>Seongok’s Bayesian GCN paper has been published in Chem. Sci. Congratulations~!! Title : Bayesian graph convolutional network for reliable prediction of molecular properties with</p>"
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/seongoks-paper-has-been-published-in-chem-sci-3/"
- },
- {
-  "id": "wp-3095",
-  "slug": "sungwoo-kang-successfully-completed-his-ph-d-defense-5",
-  "title": "Sungwoo Kang successfully completed his Ph.D. defense.",
-  "date": "2021-05-06",
-  "category": "news-event",
-  "cover": "/images/news/untitled-e4daf1ec.webp",
-  "blocks": [
-   {
-    "type": "image",
-    "src": "/images/news/untitled-e4daf1ec.webp",
-    "alt": ""
-   },
-   {
-    "type": "text",
-    "html": "<p>Sungwoo successfully finished his Ph.D. defense as the 7th Ph.D. from our group. His thesis title is ‘Accurate and efficient electronic structure calculation of strongly correlated molecular systems’. Congratulation!!</p>"
-   },
-   {
-    "type": "image",
-    "src": "/images/news/untitled2-cf305138.webp",
-    "alt": ""
-   }
-  ],
-  "source_url": "https://wooyoun.kaist.ac.kr/news/sungwoo-kang-successfully-completed-his-ph-d-defense-5/"
- }
+  {
+    "id": "wp-4285",
+    "slug": "our-laboratory-participated-in-neurips-2025-in-san-diego",
+    "title": "NeurIPS 2025",
+    "date": "2026-03-07",
+    "category": "news-event",
+    "cover": "/images/news/7332-9283e726.webp",
+    "source_url": "https://wooyoun.kaist.ac.kr/news/our-laboratory-participated-in-neurips-2025-in-san-diego/",
+    "when": "December 2–7, 2025",
+    "where": "San Diego",
+    "year": 2025,
+    "text": [
+      "Jun Hyeong Kim, Seokhyun Moon, Seonghwan Kim and Jisu Seo presented posters. The photo shows Jun Hyeong and Seokhyun at work."
+    ]
+  },
+  {
+    "id": "wp-4262",
+    "slug": "our-laboratory-participated-in-iclr-2025-in-singapore",
+    "title": "ICLR 2025",
+    "date": "2025-06-13",
+    "category": "news-event",
+    "cover": "/images/news/img-7471-9a519aed.webp",
+    "source_url": "https://wooyoun.kaist.ac.kr/news/our-laboratory-participated-in-iclr-2025-in-singapore/",
+    "when": "April 24–28, 2025",
+    "where": "Singapore",
+    "year": 2025,
+    "text": [
+      "Jun Hyeong Kim, Seonghwan Kim, Seokhyun Moon, Hyeong Woo Kim and Seonghwan Seo presented posters. The photo shows Seonghwan Seo."
+    ]
+  },
+  {
+    "id": "wp-4260",
+    "slug": "our-laboratory-participated-in-apatcc-2025-in-kobe-japan",
+    "title": "APATCC 2025",
+    "date": "2025-06-13",
+    "category": "news-event",
+    "cover": "/images/news/img-7415-36322590.webp",
+    "source_url": "https://wooyoun.kaist.ac.kr/news/our-laboratory-participated-in-apatcc-2025-in-kobe-japan/",
+    "when": "April 21–25, 2025",
+    "where": "Kobe",
+    "year": 2025,
+    "text": [
+      "Seokhyun Moon, Wonho Zhung and Kyunghoon Lee presented posters. The photo shows Wonho."
+    ]
+  },
+  {
+    "id": "wp-4244",
+    "slug": "our-laboratory-participated-in-neurips-2024-in-vancouver-canada",
+    "title": "NeurIPS 2024",
+    "date": "2024-12-21",
+    "category": "news-event",
+    "cover": "/images/news/img-6602-3523dd0b.webp",
+    "source_url": "https://wooyoun.kaist.ac.kr/news/our-laboratory-participated-in-neurips-2024-in-vancouver-canada/",
+    "when": "December 11–17, 2024",
+    "where": "Vancouver",
+    "year": 2024,
+    "text": [
+      "Jun Hyeong Kim, Seonghwan Kim, Seokhyun Moon, Jeheon Woo and Seonghwan Seo went to Vancouver. They showed two posters at the workshop AI for New Drug Modalities."
+    ],
+    "list": [
+      [
+        "Discrete Diffusion Schrödinger Bridge Matching for Graph Transformation",
+        "Jun Hyeong Kim, Seonghwan Kim, Seokhyun Moon, Jeheon Woo"
+      ],
+      [
+        "Generative Flows on Synthetic Pathway for Drug Design",
+        "Seonghwan Seo"
+      ]
+    ]
+  },
+  {
+    "id": "wp-4197",
+    "slug": "our-laboratory-participated-in-neurips-2023-in-new-orleans-la",
+    "title": "NeurIPS 2023",
+    "date": "2023-12-19",
+    "category": "news-event",
+    "cover": "/images/news/20231216-1724560-4a9a4b87.webp",
+    "source_url": "https://wooyoun.kaist.ac.kr/news/our-laboratory-participated-in-neurips-2023-in-new-orleans-la/",
+    "when": "December 10–15, 2023",
+    "where": "New Orleans",
+    "year": 2023,
+    "text": [
+      "Prof. Kim went with six students: Seokhyun Moon, Jun Hyeong Kim, Hyeonsu Kim, Seonghwan Kim, Jeheon Woo and Seonghwan Seo. We had one poster in the main conference and one in the workshop New Frontiers of AI for Drug Discovery and Development."
+    ],
+    "list": [
+      [
+        "GeoTMI: Predicting Quantum Chemical Property with Easy-to-Obtain Geometry via Positional Denoising",
+        "Hyeonsu Kim, Jeheon Woo, Seonghwan Kim, Seokhyun Moon, Jun Hyeong Kim"
+      ],
+      [
+        "PharmacoNet: Accelerating Structure-based Virtual Screening by Pharmacophore Modeling",
+        "Seonghwan Seo"
+      ]
+    ]
+  },
+  {
+    "id": "wp-4183",
+    "slug": "seokhyun-m-joongwon-l-and-seonghwan-s-participated-in-apatcc-10",
+    "title": "Accelerate Conference 2023",
+    "date": "2023-08-30",
+    "category": "news-event",
+    "cover": "/images/news/img-2947-979832cf.webp",
+    "source_url": "https://wooyoun.kaist.ac.kr/news/seokhyun-m-joongwon-l-and-seonghwan-s-participated-in-apatcc-10/",
+    "when": "August 22–25, 2023",
+    "where": "Toronto",
+    "year": 2023,
+    "text": [
+      "The second Accelerate Conference, at the University of Toronto, was for people from universities and companies who use AI in chemistry. We showed three posters."
+    ],
+    "list": [
+      [
+        "Improving versatility of deep learning-based protein-ligand interaction prediction for accurate binding affinity scoring and virtual screening",
+        "Seokhyun Moon"
+      ],
+      [
+        "Molecular Generative Model via Retrosynthetically Prepared Chemical Building Block Assembly",
+        "Seonghwan Seo"
+      ],
+      [
+        "Robust Classification Framework with Unsupervised Learning",
+        "Joongwon Lee"
+      ]
+    ]
+  },
+  {
+    "id": "wp-4166",
+    "slug": "wonho-z-seokhyun-m-and-woo-youn-k-participated-in-apatcc-10",
+    "title": "APATCC-10",
+    "date": "2023-02-28",
+    "category": "news-event",
+    "cover": "/images/news/img-8381-01e69d4f.webp",
+    "source_url": "https://wooyoun.kaist.ac.kr/news/wonho-z-seokhyun-m-and-woo-youn-k-participated-in-apatcc-10/",
+    "when": "February 19–23, 2023",
+    "where": "Vietnam",
+    "year": 2023,
+    "text": [
+      "The Asia-Pacific conference on theoretical and computational chemistry met at ICISE in Vietnam. We took part in the machine learning session with two talks and a poster."
+    ],
+    "list": [
+      [
+        "Deep Learning-based Molecular Design with High Synthetic Feasibility",
+        "Talk, Woo Youn Kim"
+      ],
+      [
+        "A Target Protein-focused 3D Molecular Generative Framework toward Generalized Structure-based Drug Design",
+        "Talk, Wonho Zhung"
+      ],
+      [
+        "Augmenting Deep Learning-Based Scoring Functions with Physically Motivated Data for Enhanced Drug-Target Interaction Prediction",
+        "Poster, Seokhyun Moon"
+      ]
+    ]
+  },
+  {
+    "id": "wp-4151",
+    "slug": "hyeonsu-seonghwan-and-junhyeong-took-2nd-place-in-samsung-ai-challenge-2022",
+    "title": "Second place in the Samsung AI Challenge",
+    "date": "2022-12-09",
+    "category": "news-event",
+    "cover": "/images/news/080a0494-1-a0ecc5eb.webp",
+    "source_url": "https://wooyoun.kaist.ac.kr/news/hyeonsu-seonghwan-and-junhyeong-took-2nd-place-in-samsung-ai-challenge-2022/",
+    "when": "November 8, 2022",
+    "where": "",
+    "year": 2022,
+    "text": [
+      "Hyeonsu Kim, Seonghwan Kim and Jun Hyeong Kim took second place in the Materials Discovery part of the challenge. The task was to predict how the structure and properties of organic semiconductors differ between the ground state and the excited state. Seonghwan received the prize at AI Forum 2022."
+    ]
+  },
+  {
+    "id": "wp-4104",
+    "slug": "yeonjoon-visited-kaist-to-give-a-special-seminar-presentation",
+    "title": "Seminar by Yeonjoon Kim",
+    "date": "2022-05-09",
+    "category": "memories",
+    "cover": null,
+    "source_url": "https://wooyoun.kaist.ac.kr/news/yeonjoon-visited-kaist-to-give-a-special-seminar-presentation/",
+    "when": "May 3, 2022",
+    "where": "KAIST",
+    "year": 2022,
+    "text": [
+      "Yeonjoon Kim, who did a Ph.D. here, came back to give a seminar: “From biomass to value-added chemicals: Computational design of catalytic processes and biofuels”. The talk was about modeling biofuel experiments, finding new candidate molecules and checking how the reactions work."
+    ]
+  },
+  {
+    "id": "wp-4092",
+    "slug": "hyeongwoo-has-received-the-excellent-poster-award-in-the-2022-spring-korean-chemistry-society-conference",
+    "title": "Poster award for Hyeong Woo Kim",
+    "date": "2022-04-18",
+    "category": "news-event",
+    "cover": "/images/news/img-6786-04141047.webp",
+    "source_url": "https://wooyoun.kaist.ac.kr/news/hyeongwoo-has-received-the-excellent-poster-award-in-the-2022-spring-korean-chemistry-society-conference/",
+    "when": "April 13–15, 2022",
+    "where": "Jeju",
+    "year": 2022,
+    "text": [
+      "Hyeong Woo received a poster award at the 129th meeting of the Korean Chemical Society for “ENSS: Estimating the Number of Synthetic Steps by Graph-based Deep Learning for Virtual Screening”.",
+      "At the same meeting Prof. Kim spoke about the future of the drug industry in the symposium Recent Trends in Bio-Healthcare Industry."
+    ]
+  },
+  {
+    "id": "wp-4016",
+    "slug": "kpbma-appointed-prof-wooyeon-kim-as-the-head-of-the-ai-drug-development-support-center",
+    "title": "Prof. Kim becomes head of the AI drug discovery center",
+    "date": "2022-03-04",
+    "category": "news-event",
+    "cover": "/images/news/2021-720c6377.webp",
+    "source_url": "https://wooyoun.kaist.ac.kr/news/kpbma-appointed-prof-wooyeon-kim-as-the-head-of-the-ai-drug-development-support-center/",
+    "when": "March 2, 2022",
+    "where": "",
+    "year": 2022,
+    "text": [
+      "The Korea Pharmaceutical and Bio-Pharma Manufacturers Association appointed Prof. Woo Youn Kim as head of its AI center for drug discovery. The center opened in 2019 to train people and to share AI methods with pharmaceutical companies."
+    ],
+    "link": [
+      "Read the article (Korean)",
+      "https://news.mt.co.kr/mtview.php?no=2022030214263095901"
+    ]
+  },
+  {
+    "id": "wp-4013",
+    "slug": "%ec%9c%a0%ec%97%b0%ed%95%98%ea%b3%a0-%ea%b0%80%eb%b2%bc%ec%9a%b4-%ed%95%98%ec%9d%b4%eb%b8%8c%eb%a6%ac%eb%93%9c-%ec%a0%84%ec%a7%80-%ea%b0%9c%eb%b0%9c",
+    "title": "An organic electrode for lithium batteries",
+    "date": "2022-03-04",
+    "category": "news-event",
+    "cover": "/images/news/92809-305110-718-84d3e678.webp",
+    "source_url": "https://wooyoun.kaist.ac.kr/news/%ec%9c%a0%ec%97%b0%ed%95%98%ea%b3%a0-%ea%b0%80%eb%b2%bc%ec%9a%b4-%ed%95%98%ec%9d%b4%eb%b8%8c%eb%a6%ac%eb%93%9c-%ec%a0%84%ec%a7%80-%ea%b0%9c%eb%b0%9c/",
+    "when": "May 2021",
+    "where": "",
+    "year": 2021,
+    "text": [
+      "With Prof. Hye Ryung Byon’s lab we published a porous organic framework that works as a battery electrode. Azo groups in the framework store the charge, and benzothiazole units link the molecules together. Vikram Singh and Jaewook Kim are joint first authors of the paper in Advanced Energy Materials."
+    ],
+    "link": [
+      "Read the article (Korean)",
+      "https://www.hellodd.com/news/articleView.html?idxno=92809"
+    ]
+  },
+  {
+    "id": "wp-3103",
+    "slug": "lab-seminar-celebrating-two-ph-d-graduates",
+    "title": "A seminar for two new Ph.D.s",
+    "date": "2021-05-06",
+    "category": "memories",
+    "cover": null,
+    "source_url": "https://wooyoun.kaist.ac.kr/news/lab-seminar-celebrating-two-ph-d-graduates/",
+    "when": "February 10, 2020",
+    "where": "",
+    "year": 2020,
+    "text": [
+      "Sang-Yeon Hwang and Jaechang Lim finished their Ph.D.s. We celebrated with a seminar in a café in Gung-dong. Both gave a talk and took questions, and many undergraduate researchers came along."
+    ]
+  },
+  {
+    "id": "wp-3102",
+    "slug": "year-end-lab-workshop",
+    "title": "Year-end workshop",
+    "date": "2021-05-06",
+    "category": "memories",
+    "cover": null,
+    "source_url": "https://wooyoun.kaist.ac.kr/news/year-end-lab-workshop/",
+    "when": "2018",
+    "where": "Jeonju",
+    "year": 2018,
+    "text": [
+      "We looked back at the year. ACE-Molecule, our quantum chemistry package, was installed on the new KISTI supercomputer. ACE-Reaction, our program for finding reaction paths, became part of the commercial package ADF as a developer version. And our new project on drug discovery with deep learning found its feet."
+    ]
+  },
+  {
+    "id": "wp-3101",
+    "slug": "collaboration-with-the-scm-team",
+    "title": "Working with SCM in Amsterdam",
+    "date": "2021-05-06",
+    "category": "memories",
+    "cover": null,
+    "source_url": "https://wooyoun.kaist.ac.kr/news/collaboration-with-the-scm-team/",
+    "when": "June 2018",
+    "where": "Amsterdam",
+    "year": 2018,
+    "text": [
+      "SCM, the company behind the ADF modeling suite, joined us to develop ACE-Reaction. Jin Woo Kim visited their office in June to get started."
+    ]
+  },
+  {
+    "id": "wp-3100",
+    "slug": "seongoks-paper-has-been-published-in-chem-sci-3",
+    "title": "Bayesian graph networks in Chemical Science",
+    "date": "2021-05-06",
+    "category": "news-event",
+    "cover": "/images/news/untitled3-480d3858.webp",
+    "source_url": "https://wooyoun.kaist.ac.kr/news/seongoks-paper-has-been-published-in-chem-sci-3/",
+    "when": "2019",
+    "where": "",
+    "year": 2019,
+    "text": [
+      "Seongok Ryu’s paper on Bayesian graph convolutional networks appeared in Chemical Science. The model predicts molecular properties and also says how sure it is."
+    ]
+  },
+  {
+    "id": "wp-3095",
+    "slug": "sungwoo-kang-successfully-completed-his-ph-d-defense-5",
+    "title": "Ph.D. defense of Sungwoo Kang",
+    "date": "2021-05-06",
+    "category": "news-event",
+    "cover": "/images/news/untitled-e4daf1ec.webp",
+    "source_url": "https://wooyoun.kaist.ac.kr/news/sungwoo-kang-successfully-completed-his-ph-d-defense-5/",
+    "when": "2020",
+    "where": "",
+    "year": 2020,
+    "text": [
+      "Sungwoo is the seventh Ph.D. from our group. The thesis is “Accurate and efficient electronic structure calculation of strongly correlated molecular systems”."
+    ]
+  }
 ]

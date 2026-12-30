@@ -1,36 +1,8 @@
 ---
-import Base from '../../layouts/Base.astro';
-import { press, publications, formatDate, url } from '../../lib/site';
-type Item = { id: string; title: string; outlet: string; date: string; url: string; lang: string; summary?: string | null; related_publication_id?: string | null };
-const items = (press as Item[]).slice().sort((a, b) => b.date.localeCompare(a.date));
-const years = [...new Set(items.map((i) => i.date.slice(0, 4)))];
-const pubTitle = (id?: string | null) => (id ? publications.find((p) => String(p.id) === String(id))?.title : undefined);
+import Page from '../../layouts/Page.astro';
+import Line from '../../components/Line.astro';
+import { stories } from '../../lib/content';
 ---
-
-<Base title="Press">
-  <section class="container-x pt-16 sm:pt-24">
-    <p class="eyebrow">In the media</p>
-    <h1 class="display mt-3 text-4xl sm:text-5xl md:text-6xl">Press coverage</h1>
-    <p class="mt-5 max-w-2xl text-[17px] leading-7 text-muted">News articles and press releases about the lab's research. Links open on the publisher's site.</p>
-  </section>
-  <section class="container-x py-14">
-    {items.length === 0 && <p class="text-sm text-muted">No press items yet.</p>}
-    {years.map((y) => (
-      <div class="mb-12">
-        <h2 class="mb-3 text-2xl font-semibold tracking-tight">{y}</h2>
-        <ul class="divide-y divide-line border-y border-line">
-          {items.filter((i) => i.date.startsWith(y)).map((i) => (
-            <li class="grid gap-1 py-5 sm:grid-cols-[150px_1fr]">
-              <p class="text-sm text-muted">{formatDate(i.date)}</p>
-              <div class="min-w-0">
-                <a href={i.url} target="_blank" rel="noopener" class="text-[17px] font-medium leading-snug tracking-tight hover:text-accent">{i.title}</a>
-                <p class="mt-1 text-sm text-muted"><span class="font-medium text-ink/80">{i.outlet}</span>{i.summary && <> · {i.summary}</>}</p>
-                {pubTitle(i.related_publication_id) && <p class="mt-1 text-xs text-muted">Related paper: <a class="text-accent" href={url('/publications/')}>{pubTitle(i.related_publication_id)}</a></p>}
-              </div>
-            </li>
-          ))}
-        </ul>
-      </div>
-    ))}
-  </section>
-</Base>
+<Page title="Press" path="/press/" t={18}>
+  <div class="parts press">{stories.map((s) => <section><h2>{s.title}</h2><div><p class="tx">{[s.sub, s.when].filter(Boolean).join('. ')}</p><Line list={s.items.slice(0, 3)} />{s.items.length > 3 && <details><summary>{s.items.length - 3} more {s.items.length === 4 ? 'article' : 'articles'}</summary><Line list={s.items.slice(3)} /></details>}</div></section>)}</div>
+</Page>

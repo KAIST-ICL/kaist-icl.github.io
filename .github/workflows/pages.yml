@@ -1,10 +1,11 @@
 name: Deploy to GitHub Pages
 
-# Manual (workflow_dispatch) while the site is private. The weekly data workflows call this
-# workflow after they commit, because pushes made with GITHUB_TOKEN never trigger "push"
-# workflows. When the repository goes public and the custom domain is ready, add
-# "push: { branches: [main] }" under "on:" so that human pushes deploy too.
+# Runs when someone pushes to main, and is called by the weekly data workflows after they commit
+# (pushes made with GITHUB_TOKEN never trigger "push" workflows). Pushes do nothing until the
+# repository variable SITE_LIVE is "true": set it on the day the site opens.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
   workflow_call:
 
@@ -19,13 +20,17 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'push' || vars.SITE_LIVE == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # the weekly jobs commit first; without this the commit from before is deployed
       - uses: actions/setup-node@v4
         with:
           node-version: lts/*
           cache: npm
+      - run: python3 -I scripts/validate_data.py src/data
       - run: npm ci
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3

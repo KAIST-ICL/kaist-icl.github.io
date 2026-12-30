@@ -1,5 +1,19 @@
 [
   {
+    "id": "kfold-preprint",
+    "number": 64,
+    "status": "preprint",
+    "title": "Predicting conformational changes induced by biomolecular interactions",
+    "authors": "Yeongnam Bae, Jinheon Baek, Eugene Choi, Jeong Hun Choi, Hyeongyu Han, Hyosoon Jang, Woosung Jeon, Jaehyeong Jo, Dongki Kim, Hyeongwoo Kim, Jun Hyeong Kim, Jun Hyeong Kim, Shinwoo Kim, Taewon Kim, Youngchan Kim, Joongwon Lee, Junyup Lee, Seokhyun Moon, Minha Park, Calvin Samuel, Hyunjin Seo, Jisu Seo, Seonghwan Seo, Mingyeong Shin, Yunsu Shin, Wonho Zhung, Sungsoo Ahn, Dongsu Han, Sung Ju Hwang, Ho Min Kim, Woo Youn Kim, Gyu Rie Lee, Byung-Ha Oh",
+    "venue": "bioRxiv (K-Fold)",
+    "year": 2026,
+    "url": "https://doi.org/10.64898/2026.10.26.760299",
+    "extra": "",
+    "wp_date": "2026-10-28",
+    "doi": "10.64898/2026.10.26.760299",
+    "code": "https://github.com/kaist-ai-bio/kfold"
+  },
+  {
     "id": "openalex-W7220937369",
     "number": 63,
     "status": "preprint",
@@ -62,7 +76,8 @@
     "url": "https://doi.org/10.64898/2026.09.04.749352",
     "extra": "",
     "wp_date": "2026-10-27",
-    "doi": "10.64898/2026.09.04.749352"
+    "doi": "10.64898/2026.09.04.749352",
+    "code": "https://github.com/SeonghwanSeo/atlasfold"
   },
   {
     "id": "wp-4355",
@@ -153,7 +168,8 @@
     "url": "https://openreview.net/forum?id=tr6vRn2aPg",
     "extra": [],
     "wp_date": "2026-01-26T12:00:36",
-    "doi": null
+    "doi": null,
+    "code": "https://github.com/lee-jwon/FragFM"
   },
   {
     "id": "wp-4270",
@@ -205,7 +221,8 @@
     "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.5c02074",
     "extra": [],
     "wp_date": "2025-10-28T12:00:34",
-    "doi": "10.1021/acs.jcim.5c02074"
+    "doi": "10.1021/acs.jcim.5c02074",
+    "code": "https://github.com/kyunghoonlee777/MetalloGen"
   },
   {
     "id": "wp-4265",
@@ -218,7 +235,8 @@
     "url": "https://doi.org/10.1002/advs.202502702",
     "extra": [],
     "wp_date": "2025-07-14T19:09:16",
-    "doi": "10.1002/advs.202502702"
+    "doi": "10.1002/advs.202502702",
+    "code": "https://github.com/lee-jwon/BInD"
   },
   {
     "id": "wp-4258",
@@ -231,7 +249,8 @@
     "url": "https://arxiv.org/abs/2504.08051",
     "extra": [],
     "wp_date": "2025-06-13T15:27:28",
-    "doi": null
+    "doi": null,
+    "code": "https://github.com/tsa87/cgflow"
   },
   {
     "id": "wp-4253",
@@ -322,7 +341,8 @@
     "url": "https://pubs.rsc.org/en/Content/ArticleLanding/2024/SC/D4SC04854G",
     "extra": [],
     "wp_date": "2024-12-02T17:20:31",
-    "doi": null
+    "doi": null,
+    "code": "https://github.com/SeonghwanSeo/PharmacoNet"
   },
   {
     "id": "wp-4241",
@@ -400,7 +420,8 @@
     "url": "https://www.nature.com/articles/s41467-024-47011-2",
     "extra": [],
     "wp_date": "2024-03-28T17:15:03",
-    "doi": null
+    "doi": null,
+    "code": "https://github.com/ACE-KAIST/DeepICL"
   },
   {
     "id": "wp-4216",
@@ -426,7 +447,8 @@
     "url": "https://www.nature.com/articles/s41467-023-44629-6",
     "extra": [],
     "wp_date": "2023-12-26T17:00:53",
-    "doi": null
+    "doi": null,
+    "code": "https://github.com/seonghann/tsdiff"
   },
   {
     "id": "wp-4209",
@@ -452,7 +474,8 @@
     "url": "https://pubs.rsc.org/en/content/articlehtml/2024/dd/d3dd00149k",
     "extra": [],
     "wp_date": "2023-12-26T16:59:18",
-    "doi": null
+    "doi": null,
+    "code": "https://github.com/mseok/PIGNet2"
   },
   {
     "id": "wp-4205",
@@ -485,13 +508,14 @@
     "number": 79,
     "status": "published",
     "title": "GeoTMI: Predicting Quantum Chemical Property with Easy-to-Obtain Geometry via Positional Denoising",
-    "authors": "Hyeonsu Kim+, Jeheon Woo+, SEONGHWAN KIM+, Seokhyun Moon+, Jun Hyeong Kim+, Woo Youn Kim*",
+    "authors": "Hyeonsu Kim+, Jeheon Woo+, Seonghwan Kim+, Seokhyun Moon+, Jun Hyeong Kim+, Woo Youn Kim*",
     "venue": "Thirty-seventh Conference on Neural Information Processing Systems (NeurIPS)",
     "year": 2023,
     "url": "https://openreview.net/pdf?id=5JcKKRX2iH",
     "extra": [],
     "wp_date": "2023-11-17T14:30:48",
-    "doi": null
+    "doi": null,
+    "code": "https://github.com/Imfinethankyou1/GeoTMI"
   },
   {
     "id": "wp-4187",
@@ -504,7 +528,8 @@
     "url": "https://doi.org/10.1021/acs.jcim.3c01134",
     "extra": [],
     "wp_date": "2023-08-30T14:24:47",
-    "doi": "10.1021/acs.jcim.3c01134"
+    "doi": "10.1021/acs.jcim.3c01134",
+    "code": "https://github.com/Hwoo-Kim/DFRscore"
   },
   {
     "id": "wp-4181",
@@ -556,7 +581,8 @@
     "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/advs.202206674",
     "extra": [],
     "wp_date": "2022-12-19T11:08:04",
-    "doi": "10.1002/advs.202206674"
+    "doi": "10.1002/advs.202206674",
+    "code": "https://github.com/SeonghwanSeo/BBAR"
   },
   {
     "id": "wp-4153",
@@ -564,7 +590,7 @@
     "status": "published",
     "title": "Effect of molecular representation on deep learning performance for prediction of molecular electronic properties",
     "authors": "Jun Hyeong Kim, Hyeonsu Kim, Woo Youn Kim",
-    "venue": "Volume43, Issue5 May 2022 Pages 645-649",
+    "venue": "Bull. Korean Chem. Soc. 2022, 43, 645–649",
     "year": 2022,
     "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/bkcs.12516",
     "extra": [],
@@ -589,8 +615,8 @@
     "number": 71,
     "status": "published",
     "title": "Response to Comment on “Reversible disorder-order transitions in atomic crystal nucleation”",
-    "authors": "SUNGHO JEON, SANG-YEONHWANG, JIMCISTON, KAREN C.BUSTILLO, BRYAN W.REED, SUKJOONHONG, ALEXZETTL, WOOYOUN KIM, PETERERCIUS, JUNGWONPARK, AND WON CHULLEE",
-    "venue": "SCIENCE, 25 Mar 2022, Vol 375, Issue 6587, DOI: 10.1126/science.abj3683",
+    "authors": "Sungho Jeon, Sang-Yeon Hwang, Jim Ciston, Karen C. Bustillo, Bryan W. Reed, Sukjoon Hong, Alex Zettl, Woo Youn Kim, Peter Ercius, Jungwon Park, Won Chul Lee",
+    "venue": "Science 2022, 375 (6587), DOI 10.1126/science.abj3683",
     "year": 2022,
     "url": "https://www.science.org/doi/10.1126/science.abj3683",
     "extra": [],
@@ -621,7 +647,8 @@
     "url": "https://doi.org/10.1039/D1SC06946B",
     "extra": [],
     "wp_date": "2022-04-21T18:52:14",
-    "doi": "10.1039/d1sc06946b"
+    "doi": "10.1039/d1sc06946b",
+    "code": "https://github.com/ACE-KAIST/PIGNet"
   },
   {
     "id": "wp-4009",
@@ -640,7 +667,7 @@
     "id": "wp-4003",
     "number": 67,
     "status": "published",
-    "title": "Circularly Polarized Light can Override and Amplify Molecular Chirality in Supramolecular Helices",
+    "title": "Circularly Polarized Light Can Override and Amplify Asymmetry in Supramolecular Helices",
     "authors": "Jun Su Kang, Sungwoo Kang, Jong-Min Suh, Soon Mo Park, Dong Ki Yoon, Mi Hee Lim, Woo Youn Kim, and Myungeun Seo*",
     "venue": "J. Am. Chem. Soc. 2022, 144, 6, 2657–2666",
     "year": 2022,
@@ -655,7 +682,7 @@
     "status": "published",
     "title": "Morphology Transformation of Foldamer Assemblies Triggered by Single Oxygen Atom on Critical Residue Switch",
     "authors": "Byung-Chang Oh, Eunyoung Yoon, Jintaek Gong, Jaewook Kim, Russell W. Driver, Yongjun Kim, Woo Youn Kim, and Hee-Seung Lee*",
-    "venue": "small 2021, 2102525, Doi: 10.1002/smll.202102525",
+    "venue": "Small 2021, 2102525",
     "year": 2021,
     "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/smll.202102525",
     "extra": [],
@@ -668,7 +695,7 @@
     "status": "published",
     "title": "Thiazole-Linked Covalent Organic Framework Promoting Fast Two-Electron Transfer for Lithium-Organic Batteries",
     "authors": "Vikram Singh+, Jaewook Kim+, Bora Kang, Joonhee Moon, Sujung Kim, Woo Youn Kim*, and Hye Ryung Byon*",
-    "venue": "Adv. Energy Mater., Volume11, Issue17 May 6, 2021, 2003735",
+    "venue": "Adv. Energy Mater. 2021, 11 (17), 2003735",
     "year": 2021,
     "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/aenm.202003735#citedby-section",
     "extra": [],
@@ -694,7 +721,7 @@
     "status": "published",
     "title": "Reversible Disorder-Order Transitions in Atomic Crystal Nucleation",
     "authors": "Sungho Jeon, Taeyeong Heo, Sang-Yeon Hwang, Jim Ciston, Karen Bustillo, Bryan W. Reed, Jimin Ham, Sungsu Kang, Sungin Kim, Joowon Lim, Kitaek Lim, Ji Soo Kim, Min-Ho Kang, Ruth S. Bloom, Sukjoon Hong, Kwanpyo Kim, Alex Zettl, Woo Youn Kim, Peter Ercius*, Jungwon Park*, Won Chul Lee*",
-    "venue": "Science 29 Jan 2021: Vol. 371, Issue 6528, pp. 498-503",
+    "venue": "Science 2021, 371 (6528), 498–503",
     "year": 2021,
     "url": "https://science.sciencemag.org/content/371/6528/498.abstract",
     "extra": [],
@@ -705,8 +732,8 @@
     "id": "wp-3845",
     "number": 62,
     "status": "published",
-    "title": "A holistic approach to the mechanism study of thermal degradation of OLED materials.",
-    "authors": "Jin Woo Kim,+ Joonghyuk,+ Kim, Jaewook Kim, Jun Chwae, Sungwoo Kang, Soon Ok Jeon, Won-Joon Son, Hyeonho Choi, Byoungki Choi, Sunghan Kim, and Woo Youn Kim*",
+    "title": "Holistic Approach to the Mechanism Study of Thermal Degradation of Organic Light-Emitting Diode Materials",
+    "authors": "Jin Woo Kim+, Joonghyuk Kim+, Jaewook Kim, Jun Chwae, Sungwoo Kang, Soon Ok Jeon, Won-Joon Son, Hyeonho Choi, Byoungki Choi, Sunghan Kim, and Woo Youn Kim*",
     "venue": "J. Phys. Chem. A 2020, 124, 46, 9589–9596",
     "year": 2020,
     "url": "https://pubs.acs.org/doi/abs/10.1021/acs.jpca.0c07766",
@@ -725,7 +752,8 @@
     "url": "https://aip.scitation.org/doi/10.1063/5.0002959",
     "extra": [],
     "wp_date": "2021-07-15T14:58:52",
-    "doi": "10.1063/5.0002959"
+    "doi": "10.1063/5.0002959",
+    "code": "https://gitlab.com/aceteam.kaist/ACE-Molecule"
   },
   {
     "id": "wp-3843",
@@ -796,7 +824,7 @@
     "id": "wp-3836",
     "number": 54,
     "status": "published",
-    "title": "Predicting drug-target interaction using 3D structure-embedded graph representations from graph neural networks",
+    "title": "Predicting Drug–Target Interaction Using a Novel Graph Neural Network with 3D Structure-Embedded Graph Representation",
     "authors": "Jaechang Lim, Seongok Ryu, Kyubyong Park, Yo Joong Choe, Jiyeon Ham, and Woo Youn Kim*",
     "venue": "J. Chem. Inf. Model. 2019, Advanced Article, selected as a supplementary cover. arXiv:1904.08144",
     "year": 2019,
@@ -939,10 +967,10 @@
     "id": "wp-3820",
     "number": 43,
     "status": "published",
-    "title": "Feasibility of activation energy prediction of gas-phase reactions via machine learning.",
+    "title": "Feasibility of Activation Energy Prediction of Gas-Phase Reactions by Machine Learning",
     "authors": "Sunghwan Choi, Yeonjoon Kim, Jin Woo Kim, Zeehyo Kim, and Woo Youn Kim*",
-    "venue": "Chem. Eur. J. DOI: 10.1002/chem.201800345",
-    "year": 2021,
+    "venue": "Chem. Eur. J. 2018, 24, 12354–12358",
+    "year": 2018,
     "url": "http://onlinelibrary.wiley.com/doi/10.1002/chem.201800345/full",
     "extra": [],
     "wp_date": "2021-07-15T14:38:50",
@@ -978,7 +1006,7 @@
     "id": "wp-3816",
     "number": 40,
     "status": "published",
-    "title": "Efficient prediction of reaction mechanisms through molecular graph and reaction network analysis.",
+    "title": "Efficient prediction of reaction paths through molecular graph and reaction network analysis",
     "authors": "Yeonjoon Kim, Jin Woo Kim, Zeehyo Kim, and Woo Youn Kim*",
     "venue": "Chem. Sci. 2018, 9, 825-835. Inside back cover.",
     "year": 2018,
@@ -1266,7 +1294,7 @@
     "status": "published",
     "title": "Chromium Porphyrin Arrays as Spintronic Devices",
     "authors": "Woo Jong Cho, Yeonchoo Cho, Seung Kyu Min, Woo Youn Kim, and Kwang S. Kim*",
-    "venue": "J. Am. Soc. Chem. 133, 9364-9369 (2011) .",
+    "venue": "J. Am. Chem. Soc. 133, 9364–9369 (2011)",
     "year": 2011,
     "url": null,
     "extra": [],
@@ -1368,14 +1396,14 @@
     "id": "wp-1360",
     "number": 10,
     "status": "published",
-    "title": "Application of quantum chemistry in nanotechnology: spin and electron transport phenomena through molecular junctions.",
+    "title": "Application of quantum chemistry to nanotechnology: electron and spin transport in molecular devices",
     "authors": "Woo Youn Kim, Young Cheol Choi, Seung Kyu Min, Yeon Choo Cho & Kwang S. Kim",
     "venue": "Chem. Soc. Rev. 38, 2319 (2009).",
     "year": 2009,
-    "url": "https://pubs.acs.org/doi/abs/10.1021/ct500136x",
+    "url": "https://doi.org/10.1039/b820003c",
     "extra": [],
     "wp_date": "2021-04-12T11:20:04",
-    "doi": "10.1021/ct500136x"
+    "doi": "10.1039/b820003c"
   },
   {
     "id": "wp-1359",

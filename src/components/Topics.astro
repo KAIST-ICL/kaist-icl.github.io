@@ -1,0 +1,5 @@
+---
+import Art from './Art.astro';
+import { research } from '../lib/content';
+---
+<ul class="topics">{research.map((r) => <li class={r.art}><a href={`/research/${r.slug}/`}><Art k={r.art} /><div><h3>{r.name}</h3><p>{r.line}</p></div></a></li>)}</ul>
