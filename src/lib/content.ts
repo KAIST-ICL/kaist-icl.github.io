@@ -52,7 +52,8 @@ export const research = [
     line: 'We predict what binds to a protein, and design molecules that do.',
     parts: [
       { h: 'Does it bind?', t: 'PIGNet looks at a drug candidate inside its protein and adds up the energy between each pair of atoms, with equations taken from physics. PharmacoNet screened 187 million compounds in 21 hours on a single CPU.', p: P('wp-4208', 'wp-4096', 'wp-4243') },
-      { h: 'What should we make?', t: 'Instead of searching a list, these models build new molecules. Some build them inside the protein pocket, and some also plan how each one could be synthesized. FragFM works with whole fragments instead of single atoms.', p: P('wp-4281', 'wp-4265', 'wp-4227', 'wp-4258', 'openalex-W7220937369') },
+      { h: 'What should we make?', t: 'Instead of searching a list, these models build new molecules. Some build them inside the protein pocket. FragFM works with whole fragments instead of single atoms.', p: P('wp-4281', 'wp-4265', 'wp-4227') },
+      { h: 'Is it synthesizable?', t: 'Many molecules designed by a model are hard to make in the lab. BBAR assembles molecules from chemical building blocks, and RxnFlow also follows known reactions. DFRscore predicts how many steps a molecule needs, so the hard ones can be dropped early.', p: P('wp-4158', 'wp-4187', 'wp-4246', 'wp-4258', 'openalex-W7220937369') },
       { h: 'What do biomolecular complexes look like?', t: 'K-Fold, released in August 2026, predicts the structure of proteins bound to drugs and nucleic acids. AtlasFold predicts a single protein from its sequence. We also study what such models learn.', p: P('kfold-preprint', 'openalex-W7211936314', 'wp-4291') },
       { h: 'How does the cell respond?', t: 'A drug binds a protein, but the whole cell reacts. We have started to predict how gene activity shifts after a drug or a genetic change. In the long run, we want to find drugs that slow aging.', p: P('wp-4355', 'wp-4356') },
     ],
@@ -64,7 +65,7 @@ export const research = [
       { h: 'Finding the path', t: 'Give ACE-Reaction the starting molecules and the products, and it looks for the steps in between. It combines simple chemical rules with quantum calculations, so nobody has to draw each step by hand.', p: P('wp-3816', 'wp-3833', 'wp-3843') },
       { h: 'Catching the transition state', t: 'Most reactions pass over an energy barrier. TSDiff predicts the structure at the top from a 2D drawing of the molecules. A second method prepares the starting structures for a conventional search.', p: P('wp-4211', 'wp-4251') },
       { h: 'Getting the geometry right', t: 'Quantum chemistry needs accurate structures, and these are slow to compute. R-DM starts from a rough structure and corrects it.', p: P('wp-4271') },
-      { h: 'Can it be made?', t: 'DFRscore estimates how many steps it takes to make a molecule. Another model assembles new molecules from chemical building blocks, so that they are easier to make.', p: P('wp-4187', 'wp-4158') },
+      { h: 'Can it be made?', t: 'DFRscore estimates how many steps it takes to make a molecule. BBAR assembles new molecules from chemical building blocks, so that they are easier to make.', p: P('wp-4187', 'wp-4158') },
     ],
   },
   {
