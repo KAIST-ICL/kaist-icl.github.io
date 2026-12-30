@@ -1081,8 +1081,12 @@
    "YongJun Kim (김용준)",
    "Catalyst design, Development of Computer Software for DFT."
   ],
-  "role": "Ph.D., Chemistry, KAIST",
+  "role": "KISTI",
   "timeline": [
+   {
+    "period": "Present",
+    "role": "KISTI"
+   },
    {
     "period": "2025",
     "role": "Ph.D., Chemistry, KAIST"
