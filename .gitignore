@@ -24,3 +24,6 @@ pnpm-debug.log*
 .idea/
 .automation/
 __pycache__/
+
+# page captures
+/n_*.png
