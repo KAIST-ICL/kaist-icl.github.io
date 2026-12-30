@@ -3,7 +3,7 @@ import Page from '../../layouts/Page.astro';
 import Art from '../../components/Art.astro';
 import { research } from '../../lib/content';
 ---
-<Page title="Research" path="/research/" t={9}>
+<Page title="Research" path="/research/" art="research" t={3}>
   <div class="rows">
     {research.map((r) => (
       <a class={`row ${r.art}`} href={`/research/${r.slug}/`}>

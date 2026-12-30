@@ -6,7 +6,7 @@ import { research } from '../../lib/content';
 export const getStaticPaths = () => research.map((r) => ({ params: { slug: r.slug }, props: { r } }));
 const { r } = Astro.props;
 ---
-<Page title={r.name} path={`/research/${r.slug}/`} head="none" description={r.line}>
+<Page title={r.name} path={`/research/${r.slug}/`} description={r.line}>
   <div class={`topic ${r.art}`}><div><h1>{r.name}</h1><p>{r.line}</p></div><Art k={r.art} /></div>
   <div class="parts">{r.parts.map((x) => <section><h2>{x.h}</h2><div><p class="tx">{x.t}</p><Papers list={x.p} num={false} /></div></section>)}</div>
   <nav class="next" aria-label="Other research">{research.filter((x) => x !== r).map((x) => <a class={x.art} href={`/research/${x.slug}/`}>{x.name}</a>)}</nav>

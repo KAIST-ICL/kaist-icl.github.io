@@ -1,0 +1,8 @@
+---
+// title of a page with its own drawing, src/scripts/band.js. t: the moment it starts at, in seconds
+import { lab } from '../lib/content';
+interface Props { title: string; art: 'research' | 'papers' | 'people' | 'news' | 'press' | 'join'; t?: number }
+const { title, art, t = 0 } = Astro.props;
+---
+<div class="stage band"><h1>{title}</h1><canvas data-band={art} data-t={t} data-now={lab.filter((p) => !p.alum).length} data-all={lab.length} aria-hidden="true"></canvas><button type="button">Pause</button></div>
+<script>import '../scripts/band.js';</script>

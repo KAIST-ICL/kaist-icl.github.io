@@ -2,16 +2,16 @@
 import base from '../styles/base.css?raw';
 import dots from '../styles/dots.css?raw';
 import Scene from '../components/Scene.astro';
+import Band from '../components/Band.astro';
 import Foot from '../components/Foot.astro';
 import { nav } from '../lib/content';
 import { site } from '../lib/site';
-interface Props { title?: string; path: string; t?: number; head?: 'scene' | 'none'; description?: string }
-const { title, path, t, head = 'scene', description = 'Intelligent Chemistry Lab at KAIST. We use artificial intelligence to design drugs and materials and to predict reactions.' } = Astro.props;
+interface Props { title?: string; path: string; art?: 'research' | 'papers' | 'people' | 'news' | 'press' | 'join'; t?: number; description?: string }
+const { title, path, art, t, description = 'Intelligent Chemistry Lab at KAIST. We use artificial intelligence to design drugs and materials and to predict reactions.' } = Astro.props;
 const css = base + dots;
 const home = path === '/';
 const url = new URL(path, Astro.site).href, full = title ? `${title}, Intelligent Chemistry Lab, KAIST` : 'Intelligent Chemistry Lab, KAIST 김우연 교수 연구실';
 const hero = 'h1{font-size:min(7.2vw,15vh)}@media(max-width:520px),(max-aspect-ratio:9/10){h1{font-size:min(14.6vw,96px)}}@media(max-height:420px) and (min-width:521px){h1{font-size:min(7vw,18vh)}}';
-const band = 'h1{font-size:min(6vw,36vh)}@media(max-width:520px),(max-aspect-ratio:9/10){h1{font-size:50px;top:18px}}';
 ---
 <!doctype html>
 <html lang="en">
@@ -37,7 +37,7 @@ const band = 'h1{font-size:min(6vw,36vh)}@media(max-width:520px),(max-aspect-rat
     </header>
     <main id="main">
       {home && <><h1 class="sr">Intelligent Chemistry Lab</h1><Scene class="hero" css={hero} /></>}
-      {!home && head === 'scene' && <><h1 class="sr">{title}</h1><Scene class="band" still t={t} title={title} css={band} /></>}
+      {art && <Band title={title!} art={art} t={t} />}
       <slot />
     </main>
     <Foot />

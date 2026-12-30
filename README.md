@@ -9,7 +9,7 @@ Static site for the Intelligent Chemistry Lab (Department of Chemistry, KAIST), 
 | Papers, preprints | `src/data/publications.json` | `status` is `published` or `preprint`; `number` is the lab's running count; `code` (optional) is the address of the code |
 | Books & chapters, patents | `src/data/books.json`, `src/data/patents.json` | |
 | Members | `src/data/people.json` | `group` is `current` or `alumni`; photos in `public/images/people/`, portrait format, about 720 x 850 px, under 300 KB |
-| News | `src/data/news.json` | `text` is a list of paragraphs; `when`, `where`, `list` and `link` are optional; photos in `public/images/news/` |
+| News | `src/data/news.json` | `text` is a list of paragraphs; `when`, `where`, `list`, `link` and `photos` (more pictures under the text) are optional; photos in `public/images/news/` |
 | Press coverage | `src/data/press.json` | one entry per article; articles with the same `story_key` stand together. Headings of the stories are in the list `S` in `src/lib/content.ts`; a new key appears under "More coverage" until it gets one |
 | Research texts | `src/lib/content.ts` | the list `research` |
 | Address, phone, links | `src/data/site.json` | |
@@ -39,5 +39,6 @@ npm run build    # output in dist/
 
 ## Drawings and photos
 
-- `public/scenes/dots.html` is the moving drawing on the first page and the still one on top of the other pages. Edit this file directly.
+- `public/scenes/dots.html` is the moving drawing on the first page. Edit this file directly.
+- `src/scripts/band.js` holds the drawings on top of the other pages, one function per page (`art`).
 - `tools/prep.py` makes the cropped portraits and photos in `public/a/`; the face positions are in `tools/faces.txt`. A new photo also works without it.

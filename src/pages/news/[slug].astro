@@ -4,7 +4,7 @@ import { posts, size } from '../../lib/content';
 export const getStaticPaths = () => posts.map((p, i) => ({ params: { slug: p.slug }, props: { p, next: posts[(i + 1) % posts.length] } }));
 const { p, next } = Astro.props;
 ---
-<Page title={p.t} path={`/news/${p.slug}/`} head="none" description={p.text[0]}>
+<Page title={p.t} path={`/news/${p.slug}/`} description={p.text[0]}>
   <article class="post">
     <h1>{p.t}</h1>
     <p class="dt">{[p.where, p.when].filter(Boolean).join(', ')}</p>
@@ -13,6 +13,7 @@ const { p, next } = Astro.props;
     <div>{p.text.map((x) => <p>{x}</p>)}
       {p.list && <ul>{p.list.map(([a, b]) => <li>{a}<span>{b}</span></li>)}</ul>}
       {p.link && <p><a href={p.link[1]} target="_blank" rel="noopener">{p.link[0]}</a></p>}</div>
+    {(p.photos ?? []).map((x: string) => <img class="more" {...size(x)} src={x} alt="" loading="lazy" />)}
   </article>
   <nav class="next" aria-label="More news"><a href={`/news/${next.slug}/`}>{next.t}</a><a href="/news/">All news</a></nav>
 </Page>

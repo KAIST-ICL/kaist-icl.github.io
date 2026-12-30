@@ -4,7 +4,7 @@ import Cards from '../../components/Cards.astro';
 import { posts, when } from '../../lib/content';
 const pic = posts.filter((p) => p.card), old = posts.filter((p) => !p.card);
 ---
-<Page title="News" path="/news/" t={2.2}>
+<Page title="News" path="/news/" art="news" t={1}>
   <section class="s-news"><h2 class="sr">Photos</h2><Cards list={pic} /></section>
   <section class="s-old"><h2>More</h2><ul class="lines">{old.map((p) => <li><a href={`/news/${p.slug}/`}>{p.t}</a><span>{[p.where, when(p)].filter(Boolean).join(', ')}</span></li>)}</ul></section>
 </Page>

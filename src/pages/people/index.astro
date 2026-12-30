@@ -3,7 +3,7 @@ import Page from '../../layouts/Page.astro';
 import { lab } from '../../lib/content';
 const [pi, ...rest] = lab, now = rest.filter((p) => !p.alum), al = rest.filter((p) => p.alum);
 ---
-<Page title="People" path="/people/" t={36.2}>
+<Page title="People" path="/people/" art="people">
   <section class="prof"><span class="pic"><img src={pi.pic} alt="" /></span><div><h2>{pi.name}</h2><p class="ko" lang="ko">{pi.ko}</p><p class="ro">{pi.role}. <a href={pi.link} target="_blank" rel="noopener">Google Scholar</a></p>
     <ul>{pi.timeline.map((t) => <li><span>{t.period.replace(/ – /, '–')}</span>{t.role.includes('hits.ai') ? <span>CEO and co-founder, <a href="https://hits.ai" target="_blank" rel="noopener">HITS</a></span> : t.role.replace('Assist, Assoc, Full Professor', 'Assistant, Associate and Full Professor')}</li>)}</ul></div></section>
   <section class="s-family"><h2>Members</h2><ul class="faces">{now.map((p) => <li><span class="pic">{p.pic ? <img src={p.pic} alt="" loading="lazy" /> : <b>{p.name.replace(/[^A-Z]/g, "")}</b>}</span><h3>{p.link ? <a href={p.link} target="_blank" rel="noopener">{p.name}</a> : p.name}</h3><p>{p.role}</p><p class="tp">{p.topic}</p></li>)}</ul></section>

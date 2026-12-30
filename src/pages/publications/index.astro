@@ -6,7 +6,7 @@ import { books, patents } from '../../lib/site';
 const pub = pubs.filter((p) => !p.preprint), pre = pubs.filter((p) => p.preprint).sort((a, b) => b.year! - a.year! || b.number! - a.number!);
 const years = [...new Set(pub.map((p) => p.year!))].sort((a, b) => b - a);
 ---
-<Page title="Papers" path="/publications/" t={28}>
+<Page title="Papers" path="/publications/" art="papers">
   <div class="tools">
     <input id="q" type="search" placeholder="Search papers" aria-label="Search papers" />
     <div role="group" aria-label="Show">{[['all', 'All'], ['published', 'Published'], ['preprint', 'Preprints'], ['other', 'Books and patents']].map(([k, n], i) => <button data-f={k} aria-pressed={i ? 'false' : 'true'}>{n}</button>)}</div>

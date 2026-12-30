@@ -3,6 +3,6 @@ import Page from '../../layouts/Page.astro';
 import Line from '../../components/Line.astro';
 import { stories } from '../../lib/content';
 ---
-<Page title="Press" path="/press/" t={18}>
+<Page title="Press" path="/press/" art="press" t={3}>
   <div class="parts press">{stories.map((s) => <section><h2>{s.title}</h2><div><p class="tx">{[s.sub, s.when].filter(Boolean).join('. ')}</p><Line list={s.items.slice(0, 3)} />{s.items.length > 3 && <details><summary>{s.items.length - 3} more {s.items.length === 4 ? 'article' : 'articles'}</summary><Line list={s.items.slice(3)} /></details>}</div></section>)}</div>
 </Page>

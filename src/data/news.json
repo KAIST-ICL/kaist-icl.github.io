@@ -1,5 +1,53 @@
 [
   {
+    "id": "icml-2026",
+    "slug": "icml-2026",
+    "title": "ICML 2026",
+    "date": "2026-07-12",
+    "category": "news-event",
+    "cover": "/images/news/icml-2026-coex.webp",
+    "source_url": "",
+    "when": "July 6–11, 2026",
+    "where": "Seoul",
+    "year": 2026,
+    "text": [
+      "Seokhyun Moon, Joongwon Lee, Seonghwan Seo, Minha Park, Shinwoo Kim, Jisu Seo and Gyuho Jeon went to COEX in Seoul. Minha and Shinwoo presented a poster on co-folding models at the GenBio workshop, which Seonghwan helped to organize."
+    ],
+    "photos": [
+      "/images/news/icml-2026-poster.webp"
+    ],
+    "list": [
+      [
+        "How Do Co-folding Models Organize Structural Information?",
+        "Minha Park, Shinwoo Kim, Seokhyun Moon, Hyeongwoo Kim, Gyuho Jeon, Woo Youn Kim. GenBio workshop"
+      ]
+    ]
+  },
+  {
+    "id": "iclr-2026",
+    "slug": "iclr-2026",
+    "title": "ICLR 2026",
+    "date": "2026-04-28",
+    "category": "news-event",
+    "cover": "/images/news/iclr-2026-fragfm.webp",
+    "source_url": "",
+    "when": "April 23–27, 2026",
+    "where": "Rio de Janeiro",
+    "year": 2026,
+    "text": [
+      "Joongwon Lee and Seokhyun Moon went to Rio de Janeiro and presented a poster on FragFM, a model that builds molecules from whole fragments."
+    ],
+    "photos": [
+      "/images/news/iclr-2026-rio.webp"
+    ],
+    "list": [
+      [
+        "FragFM: Hierarchical Framework for Efficient Molecule Generation via Fragment-Level Discrete Flow Matching",
+        "Joongwon Lee, Seonghwan Kim, Seokhyun Moon, Hyunwoo Kim, Woo Youn Kim"
+      ]
+    ]
+  },
+  {
     "id": "wp-4285",
     "slug": "our-laboratory-participated-in-neurips-2025-in-san-diego",
     "title": "NeurIPS 2025",

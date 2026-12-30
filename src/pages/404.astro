@@ -1,7 +1,7 @@
 ---
 import Page from '../layouts/Page.astro';
 ---
-<Page title="Page not found" path="/404/" head="none"><article class="post"><h1>There is nothing here.</h1><div><p>The page may have moved. <a href="/">Go to the home page</a></p></div></article><script is:inline>
+<Page title="Page not found" path="/404/"><article class="post"><h1>There is nothing here.</h1><div><p>The page may have moved. <a href="/">Go to the home page</a></p></div></article><script is:inline>
   // old WordPress addresses
   const old = [[/^\/(paper|patent|books_chapter)\//, '/publications/'], [/^\/(members|category\/member)\//, '/people/'], [/^\/(news|category)\//, '/news/']].find(([r]) => r.test(location.pathname));
   if (old) location.replace(old[1]);

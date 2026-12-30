@@ -40,8 +40,8 @@ export function venue(v: string) {
     .replace(/^J\. Chem\. Phys\..*/, 'J. Chem. Phys.')
     .trim();
 }
-// by id: the number changes when a preprint is published. A missing paper is left out, not an error.
-const P = (...ids: string[]) => ids.flatMap((id) => pubs.find((p) => p.id === id) ?? []);
+// by id: the number changes when a preprint is published. A missing paper is left out, not an error. Newest year first.
+const P = (...ids: string[]) => ids.flatMap((id) => pubs.find((p) => p.id === id) ?? []).sort((a, b) => b.year - a.year);
 // a hand-made crop from tools/prep.py if there is one, otherwise the photo itself
 const pic = (crop: string, photo = '') => (existsSync(`public${crop}`) ? crop : photo);
 
