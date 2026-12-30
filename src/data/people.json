@@ -10,11 +10,27 @@
   "timeline": [
    {
     "period": "2011 –",
-    "role": "Assist, Assoc, Full Professor, Chemistry, KAIST"
+    "role": "Assistant, Associate and Full Professor, Chemistry, KAIST"
+   },
+   {
+    "period": "2024 – 2027",
+    "role": "Chung Moonsoul Mirae Industry Chair Professor, KAIST"
+   },
+   {
+    "period": "2026 –",
+    "role": "Adjunct Professor, Department of AX and Kim Jaechul Graduate School of AI, KAIST"
+   },
+   {
+    "period": "2025 –",
+    "role": "Director, Bio AI Institute, KAIST"
    },
    {
     "period": "2020 –",
     "role": "CEO/Cofounder, HITS Inc., https://hits.ai"
+   },
+   {
+    "period": "2026 –",
+    "role": "National Bio Innovation Committee"
    },
    {
     "period": "2024.01 – 2024.03",
@@ -26,7 +42,11 @@
    },
    {
     "period": "2009 – 2010",
-    "role": "Postdoc, Max-Planck-Institute of Microstructure Physics (advisor: E.K.U. Gross)"
+    "role": "Postdoc, Max Planck Institute of Microstructure Physics (advisor: E.K.U. Gross)"
+   },
+   {
+    "period": "2009",
+    "role": "Postdoc, Chemistry, POSTECH (advisor: Kwang S. Kim)"
    },
    {
     "period": "2004 – 2009",
@@ -34,22 +54,21 @@
    },
    {
     "period": "1997 – 2004",
-    "role": "B.S. Chemistry (Physics, double major), POSTECH"
+    "role": "B.S. Chemistry and Physics, POSTECH"
    }
   ],
-  "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/교수님사진_20231230_small-1024x683.jpg",
   "photo_alt": "김우연 교수",
   "links": [
    "https://scholar.google.com/citations?user=elJ5KrcAAAAJ&hl=en"
   ],
-  "photo": "/images/people/20231230-small-a75ce057.webp"
+  "photo": "/images/people/woo-youn-kim-2024.webp"
  },
  {
   "id": "wp-2013",
   "group": "current",
   "name": "Kyunghoon Lee",
   "name_ko": "이경훈",
-  "topic": "Automated reaction prediction",
+  "topic": "Automated reaction prediction, organometallic catalysts",
   "extra_texts": [
    "Kyunghoon Lee (이경훈)",
    "Automated reaction prediction method"
@@ -79,7 +98,7 @@
   "group": "current",
   "name": "Hyeong Woo Kim",
   "name_ko": "김형우",
-  "topic": "Reaction prediction with AI",
+  "topic": "Biomolecular structure prediction, drug discovery",
   "extra_texts": [
    "Hyeong Woo Kim (김형우)",
    "Reaction prediction method with AI"
@@ -111,7 +130,7 @@
   "group": "current",
   "name": "Seokhyun Moon",
   "name_ko": "문석현",
-  "topic": "Drug discovery with AI",
+  "topic": "Biomolecular structure prediction, molecule generation",
   "extra_texts": [
    "Seokhyun Moon (문석현)",
    "Drug discovery with AI"
@@ -143,7 +162,7 @@
   "group": "current",
   "name": "Jun Hyeong Kim",
   "name_ko": "김준형",
-  "topic": "Material design using deep learning",
+  "topic": "Generative AI for organic materials",
   "extra_texts": [
    "Jun Hyeong Kim (김준형)",
    "Material design using deep learning"
@@ -171,7 +190,7 @@
   "group": "current",
   "name": "Joongwon Lee",
   "name_ko": "이중원",
-  "topic": "Drug discovery with AI",
+  "topic": "Molecule generation for drug design, toxicity prediction",
   "extra_texts": [
    "Joongwon Lee (이중원)",
    "Drug discovery with AI"
@@ -197,7 +216,7 @@
   "group": "current",
   "name": "Seonghwan Seo",
   "name_ko": "서성환",
-  "topic": "Drug discovery with AI",
+  "topic": "Drug design with synthesis in mind, protein structure prediction",
   "extra_texts": [
    "Seonghwan Seo (서성환)",
    "Drug discovery with AI"
@@ -267,7 +286,7 @@
   "group": "current",
   "name": "Shinwoo Kim",
   "name_ko": "김신우",
-  "topic": "Drug discovery with AI",
+  "topic": "Bioisosteric replacement, biomolecular structure prediction",
   "extra_texts": [
    "Shinwoo Kim (김신우)",
    "Drug discovery with AI"
@@ -319,7 +338,7 @@
   "group": "current",
   "name": "Minha Park",
   "name_ko": "박민하",
-  "topic": "Biomolecular representations, AI-driven molecular generation",
+  "topic": "How structure prediction models work, molecule generation",
   "extra_texts": [
    "Minha Park (박민하)",
    "Biomolecular representations, AI-driven molecular generation"
@@ -345,7 +364,7 @@
   "group": "current",
   "name": "Minseong Park",
   "name_ko": "박민성",
-  "topic": "Automated reaction-pathway exploration representations, AI-driven molecular generation",
+  "topic": "Automated reaction-pathway exploration, metal complexes",
   "extra_texts": [
    "Minseong Park (박민성)",
    "Automated reaction-pathway exploration representations, AI-driven molecular generation"
@@ -371,7 +390,7 @@
   "group": "current",
   "name": "Gyuho Jeon",
   "name_ko": "전규호",
-  "topic": "Drug discovery with AI",
+  "topic": "How structure prediction models work, drug discovery",
   "extra_texts": [
    "Gyuho Jeon (전규호)",
    "Drug discovery with AI"
@@ -456,11 +475,11 @@
    "Jiyu Park (박지유)",
    "Automated retrosynthetic analysis"
   ],
-  "role": "Ph.D. student in Chemistry, BIOMIMETIC ORGANIC LAB, KAIST",
+  "role": "Ph.D. student, Biomimetic Organic Lab, KAIST",
   "timeline": [
    {
     "period": "2024 Mar.",
-    "role": "Ph.D. student in Chemistry, BIOMIMETIC ORGANIC LAB, KAIST"
+    "role": "Ph.D. student, Biomimetic Organic Lab, KAIST"
    },
    {
     "period": "2022 – 2024 Feb.",
@@ -486,11 +505,11 @@
    "Jin Woo Kim (김진우)",
    "Automated reaction prediction method, machine learning"
   ],
-  "role": "Samsung, SAIT (Samsung Advanced Institute of Technology)",
+  "role": "SAIT, Samsung Electronics",
   "timeline": [
    {
     "period": "Present",
-    "role": "Samsung, SAIT (Samsung Advanced Institute of Technology)"
+    "role": "SAIT, Samsung Electronics"
    },
    {
     "period": "2015 – 2020",
@@ -513,11 +532,11 @@
   "name_ko": "임재창",
   "topic": "",
   "extra_texts": [],
-  "role": "Co-founder, HITS Inc.",
+  "role": "Co-founder, HITS",
   "timeline": [
    {
     "period": "Present",
-    "role": "Co-founder, HITS Inc."
+    "role": "Co-founder, HITS"
    },
    {
     "period": "2020 Mar – 2020 July",
@@ -555,10 +574,14 @@
    "Seongok Ryu (류성옥)",
    "Development of algorithms for geometry optimization of molecules, Machine learning"
   ],
-  "role": "Galux",
+  "role": "Stealth Startup",
   "timeline": [
    {
     "period": "Present",
+    "role": "Stealth Startup"
+   },
+   {
+    "period": "",
     "role": "Galux"
    },
    {
@@ -589,11 +612,11 @@
    "Sang-Yeon Hwang (황상연)",
    "Charge transfer theory; Machine learning"
   ],
-  "role": "HITS Inc.",
+  "role": "HITS",
   "timeline": [
    {
     "period": "Present",
-    "role": "HITS Inc."
+    "role": "HITS"
    },
    {
     "period": "2020 – 2022",
@@ -657,10 +680,14 @@
    "Seung Hwan Hong (홍승환)",
    "Machine learning, Bioinformatics, Protein-ligand binding affinity"
   ],
-  "role": "Research Scientist, AITRICS",
+  "role": "Novelism",
   "timeline": [
    {
     "period": "Present",
+    "role": "Novelism"
+   },
+   {
+    "period": "",
     "role": "Research Scientist, AITRICS"
    },
    {
@@ -703,11 +730,11 @@
    "Kyung Yup Baek (백경엽)",
    "Theoretical investigation on CO2 conversion for highly valuable chemical feedstocks, Reaction dynamics of hydrated biomolecules using MM/QM calculations"
   ],
-  "role": "Postdoc, Chemistry, Chung-Ang Univ. (advisor: Prof. Hye Ran Kho)",
+  "role": "Postdoc, Chung-Ang University (2020–2023)",
   "timeline": [
    {
-    "period": "Present",
-    "role": "Postdoc, Chemistry, Chung-Ang Univ. (advisor: Prof. Hye Ran Kho)"
+    "period": "2020 – 2023",
+    "role": "Postdoc, Chemistry, Chung-Ang Univ. (advisor: Prof. Hye Ran Koh)"
    },
    {
     "period": "2015 – 2019",
@@ -749,11 +776,11 @@
    "Yeonjoon Kim (김연준)",
    "Automated prediction of reaction paths, Cheminformatics, Chemical graph theory"
   ],
-  "role": "Assistant Professor, Chemistry, Pukyong National University",
+  "role": "Assistant Professor, Pukyong National University",
   "timeline": [
    {
     "period": "Present",
-    "role": "Assistant Professor, Chemistry, Pukyong National University"
+    "role": "Assistant Professor, Pukyong National University"
    },
    {
     "period": "2018 Jun. – 2023 Aug",
@@ -782,11 +809,11 @@
   "name_ko": "김지효",
   "topic": "",
   "extra_texts": [],
-  "role": "M.Sc. student, GSCT, KAIST (Motion computing laboratory)",
+  "role": "M.S., GSCT, KAIST",
   "timeline": [
    {
-    "period": "Present",
-    "role": "M.Sc. student, GSCT, KAIST (Motion computing laboratory)"
+    "period": "",
+    "role": "M.Sc., GSCT, KAIST (Motion computing laboratory)"
    },
    {
     "period": "2016 Mar. – 2018 Feb.",
@@ -809,11 +836,11 @@
   "name_ko": "최성환",
   "topic": "",
   "extra_texts": [],
-  "role": "Assistant Professor, Dept. of Chemistry, Inha University",
+  "role": "Assistant Professor, Inha University",
   "timeline": [
    {
     "period": "2024 Mar. –",
-    "role": "Assistant Professor, Dept. of Chemistry, Inha University"
+    "role": "Assistant Professor, Inha University"
    },
    {
     "period": "2017 Sep. – 2024 Feb.",
@@ -881,11 +908,11 @@
   "name_ko": "안세환",
   "topic": "",
   "extra_texts": [],
-  "role": "Samsung display",
+  "role": "Samsung Display",
   "timeline": [
    {
     "period": "Present",
-    "role": "Samsung display"
+    "role": "Samsung Display"
    },
    {
     "period": "2015 – 2019",
@@ -915,11 +942,11 @@
    "Wonho Zhung (정원호)",
    "Predicting drug-target interaction using deep learning"
   ],
-  "role": "Researcher, HITS",
+  "role": "AI Researcher, HITS",
   "timeline": [
    {
     "period": "2026",
-    "role": "Researcher, HITS"
+    "role": "AI Researcher, HITS"
    },
    {
     "period": "2020 Sept. –",
@@ -982,10 +1009,14 @@
    "Seonghwan Kim (김성환)",
    "Algorithms and Machine learning for elucidating reaction network"
   ],
-  "role": "Postdoc, AI-CRED",
+  "role": "AI Researcher, HITS",
   "timeline": [
    {
-    "period": "2025",
+    "period": "2026 Oct. –",
+    "role": "AI Researcher, HITS"
+   },
+   {
+    "period": "2025 Aug. – 2026 Oct.",
     "role": "Postdoc, AI-CRED"
    },
    {
@@ -1014,10 +1045,14 @@
    "Jeheon Woo (우제헌)",
    "Density functional theory, AI for science"
   ],
-  "role": "Postdoc., KISTI",
+  "role": "AI Fellow, KIAS",
   "timeline": [
    {
-    "period": "2025-",
+    "period": "2026 May –",
+    "role": "AI Fellow, Korea Institute for Advanced Study (KIAS)"
+   },
+   {
+    "period": "2025 – 2026",
     "role": "Postdoc., KISTI"
    },
    {
@@ -1046,11 +1081,11 @@
    "YongJun Kim (김용준)",
    "Catalyst design, Development of Computer Software for DFT."
   ],
-  "role": "Ph.D. in Chemistry, KAIST",
+  "role": "Ph.D., Chemistry, KAIST",
   "timeline": [
    {
     "period": "2025",
-    "role": "Ph.D. in Chemistry, KAIST"
+    "role": "Ph.D., Chemistry, KAIST"
    },
    {
     "period": "2019 –",
@@ -1076,11 +1111,11 @@
    "Hyeonsu Kim (김현수)",
    "Catalyst design, Development of Computer Software for DFT."
   ],
-  "role": "Senior research scientist, Samsung SDI",
+  "role": "Senior Research Scientist, Samsung SDI",
   "timeline": [
    {
     "period": "2024 03. –",
-    "role": "Senior research scientist, Samsung SDI"
+    "role": "Senior Research Scientist, Samsung SDI"
    },
    {
     "period": "2018 – 2024 03.",

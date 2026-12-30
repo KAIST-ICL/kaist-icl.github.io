@@ -3,10 +3,10 @@ const { list, authors = false, num = true } = Astro.props as { list: any[]; auth
 ---
 <ol class="papers">
   {list.map((p) => (
-    <li data-k={p.preprint ? 'preprint' : 'published'} data-s={authors ? `${p.number} ${p.title} ${p.authors} ${p.venue} ${p.year}`.toLowerCase() : undefined}>
+    <li data-k={p.preprint ? 'preprint' : 'published'} data-s={authors ? `${p.number} ${p.title} ${p.authors} ${p.venue} ${p.year} ${p.extra}`.toLowerCase() : undefined}>
       {num && <b>{p.preprint ? '' : p.number}</b>}
       <div>{p.url ? <a href={p.url} target="_blank" rel="noopener">{p.title}</a> : <span class="t">{p.title}</span>}{p.code && <a class="code" href={p.code} target="_blank" rel="noopener">Code</a>}{authors && <p>{p.authors}</p>}</div>
-      <i>{authors ? p.venue.replace(/ \(Cold Spring Harbor Laboratory\)|\.+$/g, '') : p.short}{(!authors || !String(p.venue).includes(String(p.year))) && `, ${p.year}`}</i>
+      <i>{authors ? p.venue : p.short}{!(authors ? p.venue : p.short).includes(p.year) && `, ${p.year}`}{authors && p.extra && `, ${p.extra}`}</i>
     </li>
   ))}
 </ol>

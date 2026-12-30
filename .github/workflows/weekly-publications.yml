@@ -1,8 +1,8 @@
 name: Weekly publication check
 
-# Every Monday: query OpenAlex for lab papers that are not on the site yet, add them to
-# src/data/publications.json and commit straight to main (decision 2026-10-28: no review
-# gate; mistakes are fixed after the fact by editing the JSON or reverting the commit).
+# Every Monday: ask OpenAlex and arXiv for the lab's papers, bring src/data/publications.json up to
+# date (new papers, preprints that came out) and commit straight to main (decision 2026-10-28: no
+# review gate; mistakes are fixed after the fact by editing the JSON or reverting the commit).
 # Commits made with GITHUB_TOKEN do not trigger other workflows, so this workflow validates
 # and builds before committing and calls the Pages deploy itself once the site is live.
 on:
@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pages: read
 
 concurrency:
@@ -26,12 +27,20 @@ jobs:
       live: ${{ steps.live.outputs.live }}
     steps:
       - uses: actions/checkout@v4
-      - name: Find and apply candidates
+      - name: Find and apply changes
+        shell: bash # stops if the script fails, also in front of a pipe
         run: |
           mkdir -p .automation
-          python3 -I scripts/automation/fetch_publications.py --publications src/data/publications.json --people src/data/people.json --out-json .automation/candidates.json --out-md .automation/summary.md
-          python3 -I scripts/automation/apply_candidates.py publications .automation/candidates.json src/data/publications.json | tee .automation/apply.txt
+          python3 -I scripts/automation/update_publications.py --summary .automation/summary.md --doubt .automation/doubt.md | tee .automation/apply.txt
           cat .automation/summary.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Ask a person about papers that may be the same
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title='Are these the same paper?'
+          if [ -f .automation/doubt.md ] && ! gh issue list --state open --json title -q '.[].title' | grep -qxF "$title"; then
+            gh issue create --title "$title" --body-file .automation/doubt.md
+          fi
       - name: Detect changes
         id: diff
         run: |
@@ -57,11 +66,11 @@ jobs:
         id: commit
         if: steps.diff.outputs.changed == 'true'
         run: |
-          n=$(sed -n 's/^publications: \([0-9]*\) added.*/\1/p' .automation/apply.txt)
+          n=$(sed -n 's/^changed: //p' .automation/apply.txt)
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/data/publications.json
-          { printf 'data: %s new publication(s) (weekly OpenAlex check)\n\n' "${n:-?}"; cat .automation/summary.md; } | git commit -q -F -
+          { printf 'data: %s change(s) in the papers (weekly check)\n\n' "${n:-?}"; cat .automation/summary.md; } | git commit -q -F -
           git pull --rebase -q origin main
           git push -q origin HEAD:main
           echo "changed=true" >> "$GITHUB_OUTPUT"

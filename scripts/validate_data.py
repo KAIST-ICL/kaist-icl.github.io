@@ -2,10 +2,14 @@
 """Validate the JSON data files that the site is built from (run in CI before the build).
 Usage: python3 -I scripts/validate_data.py [src/data]
 """
+import itertools
 import json
 import pathlib
 import re
 import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from papers import NOT_A_PAPER, same_paper  # noqa: E402
 
 REQUIRED = {
     "publications.json": ["id", "number", "status", "title", "authors", "venue", "year", "url"],
@@ -51,6 +55,12 @@ def main():
             url = it.get("url")
             if url and not str(url).startswith(("http://", "https://")):
                 errors.append(f"{name}[{i}]: bad url {url!r}")
+        if name == "publications.json" and not errors:
+            errors += [f"{name}: not a paper: {p['title']}" for p in items if NOT_A_PAPER.match(p["title"])]
+            errors += [f"{name}: the same paper twice, keep the published one: {a['id']} and {b['id']} ({b['title'][:60]})" for a, b in itertools.combinations(items, 2) if same_paper(a, b)]
+            for status in ("published", "preprint"):
+                numbers = [p["number"] for p in items if p["status"] == status]
+                errors += [f"{name}: number {n} is used twice ({status})" for n in sorted(set(numbers)) if numbers.count(n) > 1]
         print(f"{name}: {len(items)} records")
     for e in errors[:50]:
         print("ERROR", e)

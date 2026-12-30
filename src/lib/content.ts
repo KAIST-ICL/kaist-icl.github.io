@@ -13,35 +13,13 @@ export const nav = [['/research/', 'Research'], ['/publications/', 'Papers'], ['
 
 // ---- papers
 const clean = (t: string) => t.replace(/<\/?(i|b|em|sub|sup|scp)>/gi, '').replace(/\s+/g, ' ').replace(/\.$/, '').trim();
-export const pubs = publications
-  .filter((p) => p.venue !== 'Submitted' && p.doi !== '10.26434/chemrxiv-2025-bh42x' && !/^(author response|decision letter|review for|reply on|correction|erratum|supplementary)/i.test(p.title))
-  .map((p) => ({ ...p, title: clean(p.title), authors: p.authors.replace(/[\s,.]*\+\s*equal contributions?\.?\s*$/i, ''), short: venue(p.venue), preprint: p.status === 'preprint' }));
+export const pubs = publications.map((p) => ({ ...p, title: clean(p.title), short: venue(p.venue), preprint: p.status === 'preprint' }));
+/** Only the journal or the meeting: 'Nature Communications 15, 2688 (2024)' -> 'Nature Communications' */
 export function venue(v: string) {
-  return v
-    .replace(/,?\s+(e?\d[\d\w]*\(.*|\d+, .*|e\d+.*|\d{3,}.*)$/, '')
-    .replace(', PMLR', '')
-    .replace('Journal of Chemical Information and Modeling', 'J. Chem. Inf. Model.')
-    .replace(' (ICML 2026) Poster', '')
-    .replace(/\s*20\d\d( Poster)?$|\s*\(20\d\d\)$/, '')
-    .replace(/ \(Cold Spring Harbor Laboratory\)/, '')
-    .replace(/^arXiv:.*/, 'arXiv')
-    .replace(/^bioRxiv.*/, 'bioRxiv')
-    .replace(/^Chem\. Sci\..*/, 'Chemical Science')
-    .replace(/^J\. Chem\. Theory Comput\..*/, 'J. Chem. Theory Comput.')
-    .replace(/^J\. Phys\. Chem\. A.*/, 'J. Phys. Chem. A')
-    .replace(/^J\. Chem\. Inf\. Model\..*/, 'J. Chem. Inf. Model.')
-    .replace(/^Chem\. Eur\. J\..*/, 'Chemistry, A European Journal')
-    .replace(/^Computer Physics Communications.*/, 'Computer Physics Communications')
-    .replace(/^ChemSystemsChem.*/, 'ChemSystemsChem')
-    .replace(/^Thirty-seventh Conference on Neural Information.*/, 'NeurIPS')
-    .replace(/^Advanced Science.*/, 'Advanced Science')
-    .replace(/^Digital Discovery.*/, 'Digital Discovery')
-    .replace(/^Nature Communications.*/, 'Nature Communications')
-    .replace(/^J\. Chem\. Phys\..*/, 'J. Chem. Phys.')
-    .trim();
+  return v.replace(/ \S+, \S+ \(\d{4}\)$| \(\d{4}\)$/, '').replace(/^arXiv:.*/, 'arXiv');
 }
-// by id: the number changes when a preprint is published. A missing paper is left out, not an error. Newest year first.
-const P = (...ids: string[]) => ids.flatMap((id) => pubs.find((p) => p.id === id) ?? []).sort((a, b) => b.year - a.year);
+// by id: the number changes when a preprint is published. A missing paper stops the build. Newest year first.
+const P = (...ids: string[]) => ids.map((id) => pubs.find((p) => p.id === id || (p as { also?: string[] }).also?.includes(id)) ?? (() => { throw new Error(`research: no paper ${id} in publications.json`); })()).sort((a, b) => b.year - a.year);
 // a hand-made crop from tools/prep.py if there is one, otherwise the photo itself
 const pic = (crop: string, photo = '') => (existsSync(`public${crop}`) ? crop : photo);
 
@@ -107,9 +85,8 @@ export const stories = [...S, [more, 'More coverage', ''] as (typeof S)[number]]
 
 // ---- people
 const role = (r: string) => r.replace('Postdoctoral researcher, Innocore AI', 'Postdoc, Innocore AI').replace('Postdoctoral researcher', 'Postdoc').replace(', Chemistry', '').replace(', AX', ', AX');
-const fix: Record<string, string> = { 'Automated reaction-pathway exploration representations, AI-driven molecular generation': 'Automated reaction-pathway exploration, AI-driven molecular generation' };
 const first = (p: { role: string }) => +p.role.startsWith('Professor,');
 export const lab = [...people].sort((a, b) => first(b) - first(a)).map((p, i) => ({
-  name: p.name, ko: p.name_ko, alum: p.group === 'alumni', role: i === 0 ? 'Professor of Chemistry, KAIST' : role(p.role), topic: (fix[p.topic] ?? p.topic ?? '').replace(/\.$/, ''),
+  name: p.name, ko: p.name_ko, alum: p.group === 'alumni', role: i === 0 ? 'Professor of Chemistry, KAIST' : role(p.role), topic: (p.topic ?? '').replace(/\.$/, ''),
   pic: p.name === 'Seung Hwan Hong' || !p.photo ? '' : pic(`/a/q-${p.photo.split('/').pop()!.split('.')[0].slice(-8)}.webp`, p.photo), link: (p.links?.[0] as string) ?? '', timeline: p.timeline as { period: string; role: string }[],
 }));

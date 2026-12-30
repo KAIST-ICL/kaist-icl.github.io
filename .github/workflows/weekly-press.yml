@@ -26,10 +26,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Find and apply candidates
+        shell: bash # stops if a script fails, also in front of a pipe
         run: |
           mkdir -p .automation
           python3 -I scripts/automation/fetch_press.py --press src/data/press.json --rules scripts/automation/press-rules.json --out-json .automation/candidates.json --out-md .automation/summary.md
-          python3 -I scripts/automation/apply_candidates.py press .automation/candidates.json src/data/press.json | tee .automation/apply.txt
+          python3 -I scripts/automation/apply_press.py .automation/candidates.json src/data/press.json | tee .automation/apply.txt
           cat .automation/summary.md >> "$GITHUB_STEP_SUMMARY"
       - name: Detect changes
         id: diff
