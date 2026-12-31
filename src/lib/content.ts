@@ -84,7 +84,7 @@ export const stories = [...S, [more, 'More coverage', ''] as (typeof S)[number]]
   .sort((a, b) => b.last.localeCompare(a.last)).map((s) => ({ ...s, when: month(s.last) }));
 
 // ---- people
-const role = (r: string) => r.replace('Postdoctoral researcher, Innocore AI', 'Postdoc, Innocore AI').replace('Postdoctoral researcher', 'Postdoc').replace(', Chemistry', '').replace(', AX', ', AX');
+const role = (r: string) => r.replace('Postdoctoral researcher', 'Postdoc').replace(', Chemistry', '').replace(', AX', ', AX');
 const first = (p: { role: string }) => +p.role.startsWith('Professor,');
 export const lab = [...people].sort((a, b) => first(b) - first(a)).map((p, i) => ({
   name: p.name, ko: p.name_ko, alum: p.group === 'alumni', role: i === 0 ? 'Professor of Chemistry, KAIST' : role(p.role), topic: (p.topic ?? '').replace(/\.$/, ''),
