@@ -192,7 +192,7 @@
   "group": "current",
   "name": "Joongwon Lee",
   "name_ko": "이중원",
-  "topic": "Molecule generation for drug design, toxicity prediction",
+  "topic": "AI-driven molecular design and representation learning",
   "extra_texts": [
    "Joongwon Lee (이중원)",
    "Drug discovery with AI"
@@ -474,7 +474,9 @@
   ],
   "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2026/09/wooyoun-shin-min-gyeong.png",
   "photo_alt": "wooyoun shin min gyeong",
-  "links": [],
+  "links": [
+   "https://scholar.google.com/citations?user=HTZWKFkAAAAJ"
+  ],
   "photo": "/images/people/wooyoun-shin-min-gyeong-2190037e.webp"
  },
  {
