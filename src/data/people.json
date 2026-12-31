@@ -282,7 +282,9 @@
   ],
   "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2023/12/IMG_6344-e1703501164388.jpeg",
   "photo_alt": "IMG 6344 e1703501164388",
-  "links": [],
+  "links": [
+   "https://scholar.google.com/citations?user=oKJQxVQAAAAJ"
+  ],
   "photo": "/images/people/img-6344-e1703501164388-a67e4568.webp"
  },
  {
