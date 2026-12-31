@@ -90,17 +90,19 @@
   ],
   "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2021/04/63cd38_066811f4f6f74c08a3e4ffa54ab07e17_mv2.png",
   "photo_alt": "63cd38 066811f4f6f74c08a3e4ffa54ab07e17 mv2",
-  "links": [],
+  "links": [
+   "https://scholar.google.com/citations?user=qC8twVQAAAAJ"
+  ],
   "photo": "/images/people/63cd38-066811f4f6f74c08a3e4ffa54ab07e17--4388a002.webp"
  },
  {
   "id": "wp-2021",
   "group": "current",
-  "name": "Hyeong Woo Kim",
+  "name": "Hyeongwoo Kim",
   "name_ko": "김형우",
   "topic": "Biomolecular structure prediction, drug discovery",
   "extra_texts": [
-   "Hyeong Woo Kim (김형우)",
+   "Hyeongwoo Kim (김형우)",
    "Reaction prediction method with AI"
   ],
   "role": "Postdoctoral researcher",
@@ -208,7 +210,9 @@
   ],
   "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2022/10/image-9.jpg",
   "photo_alt": "image 9",
-  "links": [],
+  "links": [
+   "https://scholar.google.com/citations?user=08ipygwAAAAJ"
+  ],
   "photo": "/images/people/image-9-d9f5a34f.webp"
  },
  {
@@ -304,7 +308,9 @@
   ],
   "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2024/03/증명사진-756x1024.jpg",
   "photo_alt": "증명사진",
-  "links": [],
+  "links": [
+   "https://scholar.google.com/citations?user=PzNuCUQAAAAJ"
+  ],
   "photo": "/images/people/image-3eb38659.webp"
  },
  {
@@ -330,7 +336,9 @@
   ],
   "photo_url": "https://wooyoun.kaist.ac.kr/wp-content/uploads/2024/03/프로필-사진-1024x683.jpg",
   "photo_alt": "프로필 사진",
-  "links": [],
+  "links": [
+   "https://scholar.google.com/citations?user=VDu_K5UAAAAJ"
+  ],
   "photo": "/images/people/image-3164dfc9.webp"
  },
  {
@@ -414,11 +422,11 @@
  {
   "id": "wp-4297",
   "group": "current",
-  "name": "Eunyoung Cho",
+  "name": "EunYeong Jo",
   "name_ko": "조은영",
   "topic": "AI4Science",
   "extra_texts": [
-   "Eunyoung Cho (조은영)",
+   "EunYeong Jo (조은영)",
    "AI4Science"
   ],
   "role": "M.S. student, AX",
@@ -1074,11 +1082,11 @@
  {
   "id": "wp-2014",
   "group": "alumni",
-  "name": "YongJun Kim",
+  "name": "Yongjun Kim",
   "name_ko": "김용준",
   "topic": "Catalyst design, Development of Computer Software for DFT.",
   "extra_texts": [
-   "YongJun Kim (김용준)",
+   "Yongjun Kim (김용준)",
    "Catalyst design, Development of Computer Software for DFT."
   ],
   "role": "KISTI",
