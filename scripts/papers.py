@@ -11,6 +11,8 @@ import unicodedata
 # things that journals publish next to a paper
 NOT_A_PAPER = re.compile(r'(author response|decision letter|reviewer report|reviews? for|review of:|reply on|correction( to\b|:)|erratum|corrigendum|supplementary)', re.I)
 
+REPORT = re.compile(r'/(review|response|decision)\d*$')  # a referee report has its own DOI, it is not another address of the paper
+
 
 def key(text):
     """Letters and digits only, so accents, case, tags and punctuation do not matter."""
@@ -28,7 +30,7 @@ def paper_id(address):
     if m:
         return '10.1038/' + m[1]
     m = re.search(r'10\.\d{4,9}/[^\s?#]+', a)
-    if not m:
+    if not m or REPORT.search(m[0]):
         return None
     doi = re.sub(r'/(full|abstract|pdf|epdf|meta)$', '', m[0].rstrip('.,;)/'))
     return re.sub(r'(?<=\d)/v\d+$|(?<=chemrxiv-\d{4}-\w{5})-v\d+$|(?<=\.\d{6})v\d+(\..*)?$', '', doi)  # versions of a preprint

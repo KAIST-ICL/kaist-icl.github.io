@@ -116,6 +116,8 @@ def remember(paper, ids):
     also = sorted((set(paper.get('also', [])) | ids) - known)
     if also:
         paper['also'] = also
+    else:
+        paper.pop('also', None)
 
 
 def rank(paper):
@@ -124,7 +126,8 @@ def rank(paper):
 
 def update(papers, found, lab, today, same_text=same_text):
     """Changes `papers` and returns what was done, and the pairs a person has to look at."""
-    done = {'added': [], 'published': [], 'merged': [], 'left out': [], 'doubt': []}
+    done = {'added': [], 'published': [], 'merged': [], 'address': [], 'left out': [], 'doubt': []}
+    also = {p['id']: p.get('also') for p in papers}
     number = lambda status: max((p['number'] for p in papers if p['status'] == status), default=0) + 1
     for new in found:
         if NOT_A_PAPER.match(new['title']):
@@ -154,12 +157,15 @@ def update(papers, found, lab, today, same_text=same_text):
             papers.remove(paper)
             papers.insert(0, paper)
             done['published'].append(paper)
-        remember(paper, paper_ids(new) - {own_id(p) for p in unsure})
+        # an address that belongs to another paper of the list stays there, a source may have mixed them up
+        remember(paper, paper_ids(new) - {i for p in papers if all(p is not s for s in [paper, *same]) for i in paper_ids(p)})
         for p in same:
             if p is not paper and p['status'] == 'preprint':
                 remember(paper, paper_ids(p) | {p['id']})  # research pages may use the id
                 papers.remove(p)
                 done['merged'].append(p)
+    counted = {p['id'] for k in ('added', 'published', 'merged') for p in done[k]}
+    done['address'] = [p for p in papers if p['id'] in also and p.get('also') != also[p['id']] and not counted & {p['id'], *p.get('also', [])}]
     return done
 
 
@@ -198,15 +204,16 @@ def main():
     found = alex + arxiv
 
     data = ROOT / 'src/data'
-    papers = json.loads((data / 'publications.json').read_text(encoding='utf-8'))
+    before = (data / 'publications.json').read_text(encoding='utf-8')
+    papers = json.loads(before)
     people = json.loads((data / 'people.json').read_text(encoding='utf-8'))
     lab = {key(p['name']) for p in people} - {key(n) for n in NAMES}
     done = update(papers, found, lab, today.isoformat())
     done['completed'] = complete(papers)
-    changed = sum(len(done[k]) for k in ('added', 'published', 'merged', 'completed'))
-    if changed:
+    changed = sum(len(done[k]) for k in ('added', 'published', 'merged', 'address', 'completed'))
+    if papers != json.loads(before):  # not `changed`: whatever is different has to be saved
         (data / 'publications.json').write_text(json.dumps(papers, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    head = {'added': 'New', 'published': 'Preprints that are now published', 'merged': 'Preprint records removed, the paper is in the list', 'completed': 'Volume and page filled in',
+    head = {'added': 'New', 'published': 'Preprints that are now published', 'merged': 'Preprint records removed, the paper is in the list', 'address': 'Another address of a paper in the list noted', 'completed': 'Volume and page filled in',
             'left out': 'Not added: no lab co-author except the professor'}
     lines = [f'{len(found)} records from OpenAlex and arXiv since {since}.']
     doubt = [f"- `{p['id']}` in the list: {p['title']} {p['url']}\n  found: {n['title']} ({n['venue']}, {n['year']}) {n['url']}, address `{own_id(n)}`" for p, n in done.pop('doubt')]

@@ -9,7 +9,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from papers import NOT_A_PAPER, same_paper  # noqa: E402
+from papers import NOT_A_PAPER, REPORT, own_id, paper_id, same_paper  # noqa: E402
 
 REQUIRED = {
     "publications.json": ["id", "number", "status", "title", "authors", "venue", "year", "url"],
@@ -57,6 +57,7 @@ def main():
                 errors.append(f"{name}[{i}]: bad url {url!r}")
         if name == "publications.json" and not errors:
             errors += [f"{name}: not a paper: {p['title']}" for p in items if NOT_A_PAPER.match(p["title"])]
+            errors += [f"{name}: {p['id']}: `also` is for other addresses of the paper, not {a}" for p in items for a in p.get("also", []) if REPORT.search(a) or paper_id(a) and paper_id(a) == own_id(p)]
             errors += [f"{name}: the same paper twice, keep the published one: {a['id']} and {b['id']} ({b['title'][:60]})" for a, b in itertools.combinations(items, 2) if same_paper(a, b)]
             for status in ("published", "preprint"):
                 numbers = [p["number"] for p in items if p["status"] == status]

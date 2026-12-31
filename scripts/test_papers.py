@@ -91,6 +91,21 @@ assert arxiv('Accepted to ICLR 2026, 32 pages')['venue'] == 'ICLR 2026'
 for comment in ('17 pages', 'NeurIPS 2026 Workshop GenAI4Health', 'Submitted to ICLR 2027', 'Under review at ICML 2027'):
     assert arxiv(comment)['status'] == 'preprint', comment
 
+# another address of a known paper counts as a change, otherwise it is never saved
+papers, done = run([rec('published', 'T', url='https://doi.org/10.1038/a1')], rec('preprint', 'T', url='https://doi.org/10.26434/chemrxiv-2026-abcde'))
+assert done == {'address': 1} and papers[0]['also'] == ['10.26434/chemrxiv-2026-abcde']
+papers, done = run(papers, rec('preprint', 'T', url='https://doi.org/10.26434/chemrxiv-2026-abcde'))
+assert done == {}
+# an address that another paper of the list has is not copied
+papers, done = run([rec('published', 'T', url='https://doi.org/10.1038/a1'), rec('published', 'Other title', url='https://doi.org/10.1038/b1', also=['arxiv:2601.00001'])],
+                   rec('preprint', 'T', url='https://doi.org/10.26434/chemrxiv-2026-abcde', also=['arxiv:2601.00001']), text=False)
+assert papers[0]['also'] == ['10.26434/chemrxiv-2026-abcde'] and papers[1]['also'] == ['arxiv:2601.00001'] and not same_paper(*papers)
+# a preprint that already knew the address of the journal does not keep it in `also` as its own
+papers, done = run([rec('preprint', 'T', also=['10.1038/a1'])], rec('published', 'T', url='https://doi.org/10.1038/a1'))
+assert done == {'published': 1} and 'also' not in papers[0]
+# the author response of a paper is not an address of the paper
+assert paper_id('10.1039/d5dd00463b/v2/response1') is None and paper_id('https://doi.org/10.1039/d5dd00463b') == '10.1039/d5dd00463b'
+
 # a paper that was online first gets its volume and page later, and only then
 early = rec('published', 'T', doi='10.1039/d2cp01810a', url='https://doi.org/10.1039/d2cp01810a')
 early['venue'] = 'Physical Chemistry Chemical Physics'
