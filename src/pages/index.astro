@@ -6,7 +6,11 @@ import Cards from '../components/Cards.astro';
 import { pubs, posts, stories } from '../lib/content';
 ---
 <Page path="/">
-  <section class="intro"><p class="big">The ultimate goal of chemistry is to design molecules with desired properties and synthesize them on demand.</p><p class="who"><a href="/people/">Prof. Woo Youn Kim</a>’s group at KAIST works toward it with artificial intelligence.</p><figure><img width="1900" height="881" src="/a/group.webp" alt="Lab members at the 2024 year-end party" /><figcaption>Year-end 2024</figcaption></figure></section>
+  <section class="intro">
+    <p class="big">Science changes the world. We change science with artificial intelligence.</p>
+    <p class="who">Led by <a href="/people/">Prof. Woo Youn Kim</a> at KAIST.</p>
+    <figure><img width="1900" height="881" src="/a/group.webp" alt="Lab members at the 2024 year-end party" /><figcaption>Year-end 2024</figcaption></figure>
+  </section>
   <section class="s-research"><h2><a href="/research/">Research</a></h2><Topics /></section>
   <section class="s-news"><h2><a href="/news/">News</a></h2><ul class="lines">{stories.slice(0, 2).map((s) => <li><a href="/press/">{s.title}</a><span>{s.when}</span></li>)}</ul><Cards list={posts.filter((p) => p.card).slice(0, 4)} /></section>
   <section class="s-papers"><h2><a href="/publications/">Papers</a></h2><div><Papers list={pubs.filter((p) => !p.preprint).slice(0, 5)} /><p class="more"><a href="/publications/">All papers</a></p></div></section>
